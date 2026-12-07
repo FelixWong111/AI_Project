@@ -1,0 +1,6 @@
+﻿mode,accuracy,coverage,pass_release,pass_review,false_pass,false_fail,id0_recall
+A frozen fresh,0.7875,0.8125,0.575,15,0,2,1.0
+B count-only archived,0.9875,1.0,0.975,0,0,1,1.0
+C archived caliper B,0.5,0.55,0.0,36,0,4,1.0
+C archived caliper C,0.775,0.8,0.55,16,0,2,1.0
+D Oracle,NOT_RUN,NOT_RUN,NOT_RUN,NOT_RUN,NOT_RUN,NOT_RUN,NOT_RUN

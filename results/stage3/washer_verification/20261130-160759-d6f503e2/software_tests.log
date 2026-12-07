@@ -1,0 +1,148 @@
+Output: C:\Users\王以乐\AppData\Local\Temp\tmp259v8hb8\results\live_benchmark\20261130T080958Z-86ee58ab
+baseline1: device=cpu, mode=image_level
+baseline1 TimeoutError: Camera initialization timeout within 30s budget: no 3 consecutive non-black fresh frames; SYNTHETIC read failure
+baseline1 {"model": "baseline1", "requested_frames": 1, "acquired_new_frames": 0, "successful_frames": 0, "failed_frames": 0, "processing_errors": 0, "capture_failures": 0, "capture_timeouts": 0, "coverage": 0.0, "processing_coverage": 0.0, "warmup_acquired": 0, "median_ms": null, "p95_ms": null, "mean_ms": null, "min_ms": null, "max_ms": null, "std_ms": null, "processing_fps": null, "repeated_pixel_hashes": 0, "geometry_measured_frames": 0, "geometry_attempted_frames": 0, "minimum_20_status": "INSUFFICIENT", "requested_protocol_complete": false, "initialization_skipped_black_frames": 0, "initialization_timeouts": 1, "live_median_ms": null, "live_p95_ms": null, "observed_sample_fps": null, "live_minimum_20_status": "NOT_MEASURED", "observed_processing_fps": null, "theoretical_serial_capacity_fps": null, "peak_rss_bytes": null}
+Saved: C:\Users\王以乐\AppData\Local\Temp\tmp259v8hb8\results\live_benchmark\20261130T080958Z-86ee58ab
+Output: C:\Users\王以乐\AppData\Local\Temp\tmpshifh7wy\results\live_benchmark\20261130T080958Z-7ac70128
+baseline1: device=cpu, mode=image_level
+Saved: C:\Users\王以乐\AppData\Local\Temp\tmpshifh7wy\results\live_benchmark\20261130T080958Z-7ac70128
+Output: C:\Users\王以乐\AppData\Local\Temp\tmpj__9u1hw\results\live_benchmark\20261130T080958Z-ea36abc6
+baseline1: device=cpu, mode=image_level
+baseline1: camera ready; skipped black frames=0, resolutions=[[2, 2]]
+baseline1: warmup 1 fresh camera reads
+baseline1: measure 2 fresh camera reads
+baseline1 {"model": "baseline1", "requested_frames": 2, "acquired_new_frames": 2, "successful_frames": 2, "failed_frames": 0, "processing_errors": 0, "capture_failures": 0, "capture_timeouts": 0, "coverage": 1.0, "processing_coverage": 1.0, "warmup_acquired": 1, "median_ms": 0.00549999822396785, "p95_ms": 0.007389999518636614, "mean_ms": 0.00549999822396785, "min_ms": 0.0033999967854470015, "max_ms": 0.007599999662488699, "std_ms": 0.0021000014385208488, "processing_fps": 12853.471134366744, "repeated_pixel_hashes": 0, "geometry_measured_frames": 0, "geometry_attempted_frames": 0, "minimum_20_status": "INSUFFICIENT", "requested_protocol_complete": true, "initialization_skipped_black_frames": 0, "initialization_timeouts": 0, "live_median_ms": null, "live_p95_ms": null, "observed_sample_fps": null, "live_minimum_20_status": "NOT_MEASURED", "observed_processing_fps": 12853.471134366744, "theoretical_serial_capacity_fps": 181818.24053000737, "peak_rss_bytes": 591319040}
+Saved: C:\Users\王以乐\AppData\Local\Temp\tmpj__9u1hw\results\live_benchmark\20261130T080958Z-ea36abc6
+Output: C:\Users\王以乐\AppData\Local\Temp\tmpt7lkma4q\results\live_benchmark\20261130T081000Z-67519b3c
+baseline1: device=cpu, mode=image_level
+baseline1: camera ready; skipped black frames=2, resolutions=[[4, 3]]
+baseline1: warmup 1 fresh camera reads
+baseline1: measure 2 fresh camera reads
+baseline1 {"model": "baseline1", "requested_frames": 2, "acquired_new_frames": 2, "successful_frames": 2, "failed_frames": 0, "processing_errors": 0, "capture_failures": 0, "capture_timeouts": 0, "coverage": 1.0, "processing_coverage": 1.0, "warmup_acquired": 1, "median_ms": 0.0075499992817640305, "p95_ms": 0.008495006477460265, "mean_ms": 0.0075499992817640305, "min_ms": 0.006499991286545992, "max_ms": 0.008600007276982069, "std_ms": 0.0010500079952180386, "processing_fps": 27739.252566768268, "repeated_pixel_hashes": 0, "geometry_measured_frames": 0, "geometry_attempted_frames": 0, "minimum_20_status": "INSUFFICIENT", "requested_protocol_complete": true, "initialization_skipped_black_frames": 2, "initialization_timeouts": 0, "live_median_ms": null, "live_p95_ms": null, "observed_sample_fps": null, "live_minimum_20_status": "NOT_MEASURED", "observed_processing_fps": 27739.252566768268, "theoretical_serial_capacity_fps": 132450.3437259074, "peak_rss_bytes": 592531456}
+baseline2: device=cpu, mode=image_level
+baseline2: camera ready; skipped black frames=0, resolutions=[[4, 3]]
+baseline2: warmup 1 fresh camera reads
+baseline2: measure 2 fresh camera reads
+baseline2 {"model": "baseline2", "requested_frames": 2, "acquired_new_frames": 2, "successful_frames": 2, "failed_frames": 0, "processing_errors": 0, "capture_failures": 0, "capture_timeouts": 0, "coverage": 1.0, "processing_coverage": 1.0, "warmup_acquired": 1, "median_ms": 0.006800008122809231, "p95_ms": 0.007339999137911946, "mean_ms": 0.006800008122809231, "min_ms": 0.006200018106028438, "max_ms": 0.007399998139590025, "std_ms": 0.0005999900167807937, "processing_fps": 27932.952572964827, "repeated_pixel_hashes": 0, "geometry_measured_frames": 0, "geometry_attempted_frames": 0, "minimum_20_status": "INSUFFICIENT", "requested_protocol_complete": true, "initialization_skipped_black_frames": 0, "initialization_timeouts": 0, "live_median_ms": null, "live_p95_ms": null, "observed_sample_fps": null, "live_minimum_20_status": "NOT_MEASURED", "observed_processing_fps": 27932.952572964827, "theoretical_serial_capacity_fps": 147058.647863332, "peak_rss_bytes": 592535552}
+Saved: C:\Users\王以乐\AppData\Local\Temp\tmpt7lkma4q\results\live_benchmark\20261130T081000Z-67519b3c
+正在运行 baseline1，请稍候……
+完成：baseline1，0 张图片参与 PASS/FAIL 评分。
+结果保存在：C:\Users\王以乐\AppData\Local\Temp\tmpeigcle3s\out\baseline1-20261130-161000-162369
+{
+  "ok": true,
+  "input_dir": "C:\\Users\\\u738b\u4ee5\u4e50\\AppData\\Local\\Temp\\tmp8_atybl7\\input",
+  "partition_verified": false,
+  "evidence": "SYNTHETIC_OR_USER_SUPPLIED_ANNOTATIONS_NOT_MODEL_PREDICTIONS",
+  "records": [
+    {
+      "image_id": "a.png",
+      "source_json": "C:\\Users\\\u738b\u4ee5\u4e50\\AppData\\Local\\Temp\\tmp8_atybl7\\input\\a.json",
+      "source_image": "C:\\Users\\\u738b\u4ee5\u4e50\\AppData\\Local\\Temp\\tmp8_atybl7\\input\\a.png",
+      "width": 200,
+      "height": 100,
+      "pixel_sha256": "58cc94612c882315b354eacb9b318ed9c921c8415769ebfb576bc56f8c0decb6",
+      "scene_id": null,
+      "split": null,
+      "objects": [
+        {
+          "object_id": 0,
+          "class_id": 1,
+          "xyxy": [
+            20,
+            10,
+            100,
+            60
+          ],
+          "ignore": 0
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
+{
+  "parameters": {
+    "epochs": 100,
+    "imgsz": 640,
+    "batch": 8,
+    "patience": 30,
+    "device": 0,
+    "seed": 42,
+    "workers": 4,
+    "cache": false,
+    "deterministic": true,
+    "amp": true,
+    "val": true,
+    "save": true,
+    "plots": true,
+    "pretrained": true
+  },
+  "run": "C:\\Users\\\u738b\u4ee5\u4e50\\Desktop\\\u5927\u4e09\u4e0a\\ai\\Project\\output\\p06_runs\\unit_check_data_nonexistent",
+  "smoke": false
+}
+{
+  "status": "PASS"
+}
+{
+  "parameters": {
+    "epochs": 1,
+    "imgsz": 640,
+    "batch": 8,
+    "patience": 30,
+    "device": 0,
+    "seed": 42,
+    "workers": 4,
+    "cache": false,
+    "deterministic": true,
+    "amp": true,
+    "val": true,
+    "save": true,
+    "plots": true,
+    "pretrained": true
+  },
+  "run": "C:\\Users\\\u738b\u4ee5\u4e50\\Desktop\\\u5927\u4e09\u4e0a\\ai\\Project\\output\\p06_runs\\test_dry_run_nonexistent",
+  "smoke": true
+}
+Creating new Ultralytics Settings v0.0.6 file  
+View Ultralytics Settings with 'yolo settings' or at 'C:\Users\\AppData\Local\Temp\tmpdmk8w4tt\config\Ultralytics\settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+Fast image access  (ping: 0.00.0 ms, read: 0.30.0 MB/s, size: 0.2 KB)
+
+[KScanning C:\Users\王以乐\AppData\Local\Temp\tmpdmk8w4tt\labels\train... 1 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 1/1 920.2it/s 0.0s
+[KScanning C:\Users\王以乐\AppData\Local\Temp\tmpdmk8w4tt\labels\train... 1 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 1/1 920.2it/s 0.0s
+New cache created: C:\Users\\AppData\Local\Temp\tmpdmk8w4tt\labels\train.cache
+Fast image access  (ping: 0.00.0 ms, read: 2.10.0 MB/s, size: 0.2 KB)
+
+[KScanning C:\Users\王以乐\AppData\Local\Temp\tmpdmk8w4tt\labels\train.cache... 1 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 1/1  0.0s
+[KScanning C:\Users\王以乐\AppData\Local\Temp\tmpdmk8w4tt\labels\train.cache... 1 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 1/1  0.0s
+Fast image access  (ping: 0.00.0 ms, read: 2.10.0 MB/s, size: 0.2 KB)
+
+[KScanning C:\Users\王以乐\AppData\Local\Temp\tmpdmk8w4tt\labels\train... 1 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 1/1 907.3it/s 0.0s
+[KScanning C:\Users\王以乐\AppData\Local\Temp\tmpdmk8w4tt\labels\train... 1 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 1/1 907.3it/s 0.0s
+New cache created: C:\Users\\AppData\Local\Temp\tmpdmk8w4tt\labels\train.cache
+usage: python.exe -m unittest [-h] [--camera CAMERA]
+                              [--mode {formal,computational}]
+                              [--frames FRAMES] [--warmup WARMUP]
+                              [--models {baseline1,baseline2,baseline3} [{baseline1,baseline2,baseline3} ...]]
+                              [--config CONFIG]
+                              [--frame-timeout FRAME_TIMEOUT]
+                              [--init-timeout INIT_TIMEOUT]
+                              [--ready-frames READY_FRAMES] [--display]
+                              [--no-display]
+python.exe -m unittest: error: Baseline3 benchmark requires full size verification; no YOLO-only mode
+OSError: injected disk failure after label write
+ERROR baseline1 unavailable (no MOCK fallback): baseline1 missing artifacts: C:\Users\王以乐\AppData\Local\Temp\tmpr_zgusdp\missing.joblib, C:\Users\王以乐\AppData\Local\Temp\tmpr_zgusdp\freeze.json
+INFO Session: C:\Users\王以乐\AppData\Local\Temp\tmpr_zgusdp\out\20261130T081007Z-0bf98ff9
+ERROR baseline1 unavailable (no MOCK fallback): baseline1 missing artifacts: C:\Users\王以乐\AppData\Local\Temp\tmpr_zgusdp\missing.joblib, C:\Users\王以乐\AppData\Local\Temp\tmpr_zgusdp\freeze.json
+ERROR baseline2 unavailable (no MOCK fallback): baseline2 missing artifacts: C:\Users\王以乐\AppData\Local\Temp\tmpr_zgusdp\missing-bundle\baseline2.json, C:\Users\王以乐\AppData\Local\Temp\tmpr_zgusdp\missing-bundle\resnet18-f37072fd.pth
+ERROR baseline3 unavailable (no MOCK fallback): [Errno 2] No such file or directory: 'C:\\Users\\王以乐\\AppData\\Local\\Temp\\tmpr_zgusdp\\missing-pipeline.json'
+INFO Session: C:\Users\王以乐\AppData\Local\Temp\tmpgq08_w1v\out\20261130T081009Z-0efd0676
+INFO Saved C:\Users\王以乐\AppData\Local\Temp\tmpgq08_w1v\out\20261130T081009Z-0efd0676\REAL-\1796026209434595200
+INFO Saved C:\Users\王以乐\AppData\Local\Temp\tmpgq08_w1v\out\20261130T081009Z-0efd0676\REAL-\1796026209714921500
+INFO Saved C:\Users\王以乐\AppData\Local\Temp\tmpgq08_w1v\out\20261130T081009Z-0efd0676\MOCK-\1796026209988438200
+INFO Saved C:\Users\王以乐\AppData\Local\Temp\tmpgq08_w1v\out\20261130T081009Z-0efd0676\MOCK-\1796026210263959000
+INFO Saved C:\Users\王以乐\AppData\Local\Temp\tmpgq08_w1v\out\20261130T081009Z-0efd0676\MOCK-\1796026210538725800
+----------------------------------------------------------------------
+Ran 318 tests in 14.070s
+
+OK

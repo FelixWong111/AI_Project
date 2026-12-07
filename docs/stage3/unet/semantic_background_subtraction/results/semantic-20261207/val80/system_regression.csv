@@ -1,0 +1,7 @@
+﻿variant,n,accuracy,correct_PASS,correct_FAIL,false_pass,false_fail,review,ID0_rejected,ID0_labelled,recovery_vs_v2,recovery_vs_H3,H3_recovery_lost,foreground_clear,support_blocked,total_residual_excluded,total_residual_remaining
+A,80,0.7875,23,40,0,2,15,25,25,0,0,4,37,40,0,379198
+B,80,0.8375,27,40,0,2,11,25,25,4,0,0,41,34,0,359840
+C1,80,0.85,28,40,0,2,10,25,25,5,1,0,42,34,129,359711
+C2,80,0.8375,27,40,0,2,11,25,25,4,0,0,41,34,0,359840
+C3,80,0.8375,27,40,0,2,11,25,25,4,0,0,41,34,3,359837
+Oracle,80,0.8625,29,40,0,2,9,25,25,6,2,0,43,34,225,359615

@@ -1,0 +1,67 @@
+{
+  "scope": "Stage 3 development diagnostic only",
+  "git_branch": "p07/system-integration",
+  "git_head": "718fe4f732797c7396bd6b3eb1014bb3eae13016",
+  "added_files": [
+    "scripts/stage3/oracle_contours.py",
+    "scripts/stage3/evaluate_geometry_oracle.py",
+    "tests/improvements/test_oracle_contours.py",
+    "docs/stage3/geometry_oracle/annotation_audit.md",
+    "docs/stage3/geometry_oracle/oracle_report.md",
+    "docs/stage3/geometry_oracle/README.md",
+    "docs/stage3/geometry_oracle/research_recommendation.md",
+    "docs/stage3/geometry_oracle/rollback.md",
+    "docs/stage3/geometry_oracle/change_manifest.json"
+  ],
+  "added_artifact_directories": {
+    "results/stage3/geometry_oracle/20261130-224428-1c3ef98f": {
+      "files": 111,
+      "bytes": 12336312
+    },
+    "outputs/stage3_geometry_oracle_reference/baseline3-20261130-223436-844944": {
+      "files": 12,
+      "bytes": 4258588
+    }
+  },
+  "modified_existing_files": [],
+  "deleted_existing_files": [],
+  "preexisting_tracked_changes_preserved": [
+    "docs/live_benchmark.md",
+    "scripts/benchmark_live.py",
+    "tests/test_benchmark_live.py"
+  ],
+  "script_sha256": {
+    "scripts/stage3/oracle_contours.py": "81b874aa657c61a2efab33a83a078b278ed6c974c69218863f39ccb8e20a2a33",
+    "scripts/stage3/evaluate_geometry_oracle.py": "56c9df0c5b3eb771fc16ca39c1e1227c6fcd7ca64209fb4bbd5f32d324a4f3e6",
+    "tests/improvements/test_oracle_contours.py": "7ea6b2d89e0ed62b805eb8bdb9175bc9f1a5f66461a8655c6c18abf58fa8c034"
+  },
+  "protected_registry_and_pipeline_files": 18,
+  "protected_image_and_json_files": 105,
+  "protected_sha256_unchanged": true,
+  "reference_parity": {
+    "images.csv": true,
+    "objects.csv": true,
+    "counts.csv": true
+  },
+  "automated_tests": {
+    "total": 323,
+    "passed": 323,
+    "log": "results/stage3/geometry_oracle/20261130-224428-1c3ef98f/software_tests.log"
+  },
+  "production_isolation": "results/stage3/geometry_oracle/20261130-224428-1c3ef98f/production_isolation.json",
+  "oracle": "ORACLE_SUPPORTED",
+  "automatic_candidate": "NOT_RUN",
+  "official_stage3": "NOT_RUN",
+  "trained_new_models": false,
+  "commands": [
+    ".venv311/Scripts/python.exe -B -u p08_run.py --evaluation-config datasets/mechanical_components_v2/configs/validation.json --model baseline3 --record-timing --output outputs/stage3_geometry_oracle_reference",
+    ".venv311/Scripts/python.exe -B -u scripts/stage3/evaluate_geometry_oracle.py --reference-run outputs/stage3_geometry_oracle_reference/baseline3-20261130-223436-844944",
+    ".venv311/Scripts/python.exe -B p08_object_observations.py --dataset datasets/mechanical_components_v2/public/validation --predictions-dir outputs/stage3_geometry_oracle_reference/baseline3-20261130-223436-844944/predictions --output results/stage3/geometry_oracle/20261130-224428-1c3ef98f/reference_object_observations.json --details-output results/stage3/geometry_oracle/20261130-224428-1c3ef98f/reference_object_details.json",
+    ".venv311/Scripts/python.exe -B -m unittest discover -s tests -v"
+  ],
+  "trial_history": [
+    "224252-8c6b708f: intake rejected a documented filename alias before inference; parser then matched canonical image_id and recorded original name.",
+    "224404-7283efdb: initial Oracle pass stopped on missing shared circle parameter; merged frozen defaults and per-class parameters.",
+    "224428-1c3ef98f: completed intake and all six variants, reusing the same single real Val80 reference run."
+  ]
+}

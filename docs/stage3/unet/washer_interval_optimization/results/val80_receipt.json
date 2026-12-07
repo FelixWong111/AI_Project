@@ -1,0 +1,30 @@
+{
+  "parity": {
+    "images.csv": true,
+    "objects.csv": true,
+    "counts.csv": true
+  },
+  "freeze_sha256": "bbb7f588707ec1187af405277c490b5d0e9cf12bc7e301b9f57ed3a9bf0b1000",
+  "rows": 80,
+  "labelled_washers": 74,
+  "labelled_ID0_all_subtypes": 25,
+  "true_ID5_with_size_review": 9,
+  "auxiliary_acceptance": {
+    "B3_C0_NEW": 9,
+    "B3_C5_ORIGINAL": 9,
+    "B3_C5_NEW": 8
+  },
+  "foreground_blocked": 9,
+  "other_part_blocked": 1,
+  "truth_used_only_for_post_decision_scoring": true,
+  "input_sha256": {
+    "results/stage3/unet_system_ablation/20261206T033045Z-948d8bd8/E0/predictions/images.csv": "c7ded450eb42230c43d899cf82beec196e847551cfb0f5843dd06efdab608601",
+    "results/stage3/unet_system_ablation/20261206T033045Z-948d8bd8/E0/predictions/counts.csv": "4305923e6ecbab653c2d2a8e68d45b862713be171cb3eb62f8ee8ef139faec3a",
+    "results/stage3/unet_system_ablation/20261206T033045Z-948d8bd8/E0/predictions/objects.csv": "3a32a23015e2cc211979d853c0c3922a8b9d8a529d4a42b74b0661192a02d729",
+    "results/stage3/unet_system_ablation/20261206T033045Z-948d8bd8/E0/predictions/diagnostics.json": "ca43a9cfe3629f1eb7801f93fafca067bc32e1f964dfddaca2ade5ff6ab1ffec",
+    "results/stage3/unet_system_ablation/20261206T033045Z-948d8bd8/E2/predictions/replacement_trace.json": "354e314e1a34d7afb14478b85599666dd3b467c7a9f82dffdc4e51c8cc5b97cc",
+    "results/stage3/unet_system_ablation/20261206T033045Z-948d8bd8/frozen_yolo.json": "d71b27c284cbc75c78f3fcfb529305a32aa2f09d24064410445f30087f6fbc99",
+    "datasets/mechanical_components_v2/public/validation/ground_truth_objects.csv": "743ebf595866bf2ac47878f9d105a968eca1699c54a243257a95dcbb706323c9"
+  },
+  "production_hashes_match": true
+}

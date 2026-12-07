@@ -1,0 +1,3373 @@
+{
+  "summary": {
+    "image_id": "H025.jpg",
+    "condition": "crowded",
+    "scene_id": "H025",
+    "ground_truth": "PASS",
+    "reference": "REVIEW",
+    "improved": "REVIEW",
+    "primary": "GEOMETRY_SUPPORT_FAILURE",
+    "secondary": [
+      "UNMATCHED_FOREGROUND",
+      "H3_REJECTED"
+    ],
+    "counts_gt": {
+      "0": 0,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "counts_yolo": {
+      "0": 0,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "counts_reference": {
+      "0": 0,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "counts_improved": {
+      "0": 0,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "yolo_no_match": [],
+    "yolo_duplicates": [],
+    "yolo_class_mismatches": [],
+    "yolo_unmatched": [],
+    "minimum_assigned_iou": 0.7058144871507558,
+    "overlapping_yolo_pairs": 4,
+    "boxes_matching_multiple_gt": 0,
+    "v2_size_exceptions": [
+      {
+        "det": 2,
+        "raw_id": 1,
+        "final_id": 1,
+        "conclusion": "UNMEASURABLE",
+        "reason": "SHAFT_EXTERIOR_EDGES_UNSUPPORTED",
+        "dimensions": []
+      },
+      {
+        "det": 4,
+        "raw_id": 5,
+        "final_id": 5,
+        "conclusion": "UNMEASURABLE",
+        "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW",
+        "dimensions": []
+      }
+    ],
+    "h3_trigger": true,
+    "h3_event_count": 2,
+    "h3_takeovers": 0,
+    "h3_event_reasons": [
+      "d2: GATE:PEER_INTERSECTION",
+      "d4: GATE:PEER_INTERSECTION"
+    ],
+    "p1_eligible": 0,
+    "p1_excluded_px": 0,
+    "ref_foreground_clear": false,
+    "imp_foreground_clear": false,
+    "ref_foreground_reason": "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; object 4: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "imp_foreground_reason": "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; object 4: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "ref_residual_px": 16806,
+    "imp_residual_px": 16806,
+    "ref_failures": "",
+    "ref_reviews": "object 2: SHAFT_EXTERIOR_EDGES_UNSUPPORTED [] | object 4: CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW [] | object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; object 4: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "imp_failures": "",
+    "imp_reviews": "object 2: SHAFT_EXTERIOR_EDGES_UNSUPPORTED [] | object 4: CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW [] | object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; object 4: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "raw_detection_error": false,
+    "raw_work_order_count_mismatch": false,
+    "final_count_mismatch": false,
+    "geometry_or_size_issue": true,
+    "foreground_blocks_review": true,
+    "residual_blocks_review": true,
+    "foreground_sole_block": false,
+    "conclusion": "已定位目标缺少可靠实测轮廓或尺寸，前景支持也随之受限。",
+    "original_image": "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H025.jpg",
+    "original_labelme": "数据集/困难工况/困难工况025.json",
+    "evidence": "evidence/H025.json",
+    "overlay": "overlays/H025.jpg"
+  },
+  "expected": {
+    "0": 0,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1
+  },
+  "gt_objects": [
+    {
+      "image_id": "H025.jpg",
+      "object_id": "1",
+      "class_id": "1",
+      "xmin": "1612.0",
+      "ymin": "1566.0",
+      "xmax": "2605.3333333333335",
+      "ymax": "2126.0",
+      "ignore": "0"
+    },
+    {
+      "image_id": "H025.jpg",
+      "object_id": "2",
+      "class_id": "4",
+      "xmin": "1612.0",
+      "ymin": "1959.3333333333333",
+      "xmax": "2005.3333333333335",
+      "ymax": "2246.0",
+      "ignore": "0"
+    },
+    {
+      "image_id": "H025.jpg",
+      "object_id": "3",
+      "class_id": "5",
+      "xmin": "1978.6666666666665",
+      "ymin": "2006.0",
+      "xmax": "2492.0",
+      "ymax": "2486.0",
+      "ignore": "0"
+    },
+    {
+      "image_id": "H025.jpg",
+      "object_id": "4",
+      "class_id": "2",
+      "xmin": "1025.3333333333333",
+      "ymin": "2259.3333333333335",
+      "xmax": "1558.6666666666665",
+      "ymax": "2686.0",
+      "ignore": "0"
+    },
+    {
+      "image_id": "H025.jpg",
+      "object_id": "5",
+      "class_id": "3",
+      "xmin": "992.0",
+      "ymin": "2599.3333333333335",
+      "xmax": "1498.6666666666665",
+      "ymax": "3139.3333333333335",
+      "ignore": "0"
+    }
+  ],
+  "raw_yolo_with_gt_alignment": [
+    {
+      "detection_id": 0,
+      "class_id": 4,
+      "xmin": 1696.6148681640625,
+      "ymin": 1954.4259033203125,
+      "xmax": 2012.395751953125,
+      "ymax": 2274.678955078125,
+      "score": 0.8875630497932434,
+      "assigned_gt_id": "2",
+      "assigned_gt_class": 4,
+      "assigned_iou": 0.7058144871507558,
+      "gt_at_iou50": [
+        {
+          "gt_id": "2",
+          "gt_class": 4,
+          "iou": 0.7058144871507558
+        }
+      ],
+      "best_gt_id": "2",
+      "best_iou": 0.7058144871507558,
+      "duplicate_candidate": false,
+      "peer_iou": [
+        {
+          "detection_id": 2,
+          "iou": 0.10259092632618382
+        },
+        {
+          "detection_id": 4,
+          "iou": 0.05790464618202109
+        }
+      ]
+    },
+    {
+      "detection_id": 1,
+      "class_id": 3,
+      "xmin": 981.188232421875,
+      "ymin": 2606.609619140625,
+      "xmax": 1443.5506591796875,
+      "ymax": 3077.45361328125,
+      "score": 0.8623452186584473,
+      "assigned_gt_id": "5",
+      "assigned_gt_class": 3,
+      "assigned_iou": 0.7628885700944751,
+      "gt_at_iou50": [
+        {
+          "gt_id": "5",
+          "gt_class": 3,
+          "iou": 0.7628885700944751
+        }
+      ],
+      "best_gt_id": "5",
+      "best_iou": 0.7628885700944751,
+      "duplicate_candidate": false,
+      "peer_iou": [
+        {
+          "detection_id": 3,
+          "iou": 0.09556217098856583
+        }
+      ]
+    },
+    {
+      "detection_id": 2,
+      "class_id": 1,
+      "xmin": 1642.0596923828125,
+      "ymin": 1563.11474609375,
+      "xmax": 2611.443359375,
+      "ymax": 2152.598388671875,
+      "score": 0.8339329361915588,
+      "assigned_gt_id": "1",
+      "assigned_gt_class": 1,
+      "assigned_iou": 0.9169835845178437,
+      "gt_at_iou50": [
+        {
+          "gt_id": "1",
+          "gt_class": 1,
+          "iou": 0.9169835845178437
+        }
+      ],
+      "best_gt_id": "1",
+      "best_iou": 0.9169835845178437,
+      "duplicate_candidate": false,
+      "peer_iou": [
+        {
+          "detection_id": 0,
+          "iou": 0.10259092632618382
+        },
+        {
+          "detection_id": 4,
+          "iou": 0.13807865583961898
+        }
+      ]
+    },
+    {
+      "detection_id": 3,
+      "class_id": 2,
+      "xmin": 1005.1975708007812,
+      "ymin": 2242.091552734375,
+      "xmax": 1570.5987548828125,
+      "ymax": 2701.630859375,
+      "score": 0.8334538340568542,
+      "assigned_gt_id": "4",
+      "assigned_gt_class": 2,
+      "assigned_iou": 0.8758062992916419,
+      "gt_at_iou50": [
+        {
+          "gt_id": "4",
+          "gt_class": 2,
+          "iou": 0.8758062992916419
+        }
+      ],
+      "best_gt_id": "4",
+      "best_iou": 0.8758062992916419,
+      "duplicate_candidate": false,
+      "peer_iou": [
+        {
+          "detection_id": 1,
+          "iou": 0.09556217098856583
+        }
+      ]
+    },
+    {
+      "detection_id": 4,
+      "class_id": 5,
+      "xmin": 1939.430908203125,
+      "ymin": 1965.409423828125,
+      "xmax": 2511.471923828125,
+      "ymax": 2509.325439453125,
+      "score": 0.8323541879653931,
+      "assigned_gt_id": "3",
+      "assigned_gt_class": 5,
+      "assigned_iou": 0.791920686333231,
+      "gt_at_iou50": [
+        {
+          "gt_id": "3",
+          "gt_class": 5,
+          "iou": 0.791920686333231
+        }
+      ],
+      "best_gt_id": "3",
+      "best_iou": 0.791920686333231,
+      "duplicate_candidate": false,
+      "peer_iou": [
+        {
+          "detection_id": 0,
+          "iou": 0.05790464618202109
+        },
+        {
+          "detection_id": 2,
+          "iou": 0.13807865583961898
+        }
+      ]
+    }
+  ],
+  "reference": {
+    "final": "REVIEW",
+    "foreground_clear": false,
+    "foreground_reason": "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; object 4: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "reasons": "object 2: SHAFT_EXTERIOR_EDGES_UNSUPPORTED [] | object 4: CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW [] | object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; object 4: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "failures": "",
+    "support_failures": "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT | object 4: NO_TRUSTED_GEOMETRIC_SUPPORT",
+    "observed_counts": {
+      "0": 0,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "difference": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "objects": [
+      {
+        "detection_id": 0,
+        "class_id": 4,
+        "xmin": 1696.6148681640625,
+        "ymin": 1954.4259033203125,
+        "xmax": 2012.395751953125,
+        "ymax": 2274.678955078125,
+        "score": 0.8875630497932434,
+        "detector_class_id": 4,
+        "size_evidence": {
+          "measurement": {
+            "status": "MEASURED_CANDIDATE",
+            "reason": "",
+            "class_id": 4,
+            "dimensions": {
+              "across_flats": {
+                "line_xy": [
+                  [
+                    387.90000702320606,
+                    341.80001936686887
+                  ],
+                  [
+                    167.64487988030805,
+                    286.71066540990705
+                  ]
+                ],
+                "pixels": 227.03999196645862,
+                "mm_estimate": 6.349268901276957,
+                "line_xy_original": [
+                  [
+                    1971.900007023206,
+                    2183.800019366869
+                  ],
+                  [
+                    1751.644879880308,
+                    2128.710665409907
+                  ]
+                ]
+              }
+            },
+            "dimension_status": {
+              "across_flats": {
+                "status": "CANDIDATE",
+                "reason": ""
+              }
+            },
+            "diagnostics": {
+              "background_intensity": 206.0,
+              "segmentation_threshold": 143.0,
+              "isolated_peer_boxes": 2,
+              "opposite_flats_mm": [
+                6.384828090667725,
+                6.3157501220703125,
+                6.349268913269043
+              ],
+              "opposite_flat_lines_xy": [
+                [
+                  [
+                    230.40000262866235,
+                    174.20000055175535
+                  ],
+                  [
+                    334.22103994143623,
+                    377.54049410351223
+                  ]
+                ],
+                [
+                  [
+                    347.10000211736065,
+                    182.7000044156325
+                  ],
+                  [
+                    211.8636185119486,
+                    363.5741583625611
+                  ]
+                ],
+                [
+                  [
+                    387.90000702320606,
+                    341.80001936686887
+                  ],
+                  [
+                    167.64487988030805,
+                    286.71066540990705
+                  ]
+                ]
+              ],
+              "hexagon_xy": [
+                [
+                  181.00000705304825,
+                  199.00000219640995
+                ],
+                [
+                  289.9999994307378,
+                  147.9999960641032
+                ],
+                [
+                  428.0000019820747,
+                  238.0000058828236
+                ],
+                [
+                  386.00001899788276,
+                  432.0000198483284
+                ],
+                [
+                  273.00000875393954,
+                  402.0000222590736
+                ],
+                [
+                  168.0000001405917,
+                  333.00002098340514
+                ]
+              ],
+              "warning": "Visible parallel-flat separation, not across-corners or thread-hole diameter.",
+              "quality_valid_for_rejection": true,
+              "measurement_uncertainty_mm": 0.05593084148994295,
+              "selected_contour_method": "DARK_SILHOUETTE",
+              "candidate_outlines": 2
+            },
+            "scale_px_per_mm": [
+              35.7584464442507,
+              35.7584464442507
+            ],
+            "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+          },
+          "conclusion": "WITHIN_DEVELOPMENT_BAND",
+          "details": [],
+          "provisional": true,
+          "reason": "",
+          "development_acceptance_bands": {
+            "across_flats": {
+              "min_mm": 6.296979775621256,
+              "max_mm": 7.712315561245787,
+              "observed_min": 6.791285490363669,
+              "observed_max": 7.189057866914979,
+              "n": 12
+            }
+          },
+          "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+          "quality": {
+            "background_intensity": 206.0,
+            "segmentation_threshold": 143.0,
+            "isolated_peer_boxes": 2,
+            "opposite_flats_mm": [
+              6.384828090667725,
+              6.3157501220703125,
+              6.349268913269043
+            ],
+            "opposite_flat_lines_xy": [
+              [
+                [
+                  230.40000262866235,
+                  174.20000055175535
+                ],
+                [
+                  334.22103994143623,
+                  377.54049410351223
+                ]
+              ],
+              [
+                [
+                  347.10000211736065,
+                  182.7000044156325
+                ],
+                [
+                  211.8636185119486,
+                  363.5741583625611
+                ]
+              ],
+              [
+                [
+                  387.90000702320606,
+                  341.80001936686887
+                ],
+                [
+                  167.64487988030805,
+                  286.71066540990705
+                ]
+              ]
+            ],
+            "hexagon_xy": [
+              [
+                181.00000705304825,
+                199.00000219640995
+              ],
+              [
+                289.9999994307378,
+                147.9999960641032
+              ],
+              [
+                428.0000019820747,
+                238.0000058828236
+              ],
+              [
+                386.00001899788276,
+                432.0000198483284
+              ],
+              [
+                273.00000875393954,
+                402.0000222590736
+              ],
+              [
+                168.0000001405917,
+                333.00002098340514
+              ]
+            ],
+            "warning": "Visible parallel-flat separation, not across-corners or thread-hole diameter.",
+            "quality_valid_for_rejection": true,
+            "measurement_uncertainty_mm": 0.05593084148994295,
+            "selected_contour_method": "DARK_SILHOUETTE",
+            "candidate_outlines": 2,
+            "independent_error_bound_mm": null,
+            "ruler_scale_envelope": 0.07278529454310165
+          },
+          "dimension_evidence": {
+            "across_flats": {
+              "local_repeatability_interval_mm": [
+                6.25981928058037,
+                6.440758932157667
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      {
+        "detection_id": 1,
+        "class_id": 3,
+        "xmin": 981.188232421875,
+        "ymin": 2606.609619140625,
+        "xmax": 1443.5506591796875,
+        "ymax": 3077.45361328125,
+        "score": 0.8623452186584473,
+        "detector_class_id": 3,
+        "size_evidence": {
+          "measurement": {
+            "status": "MEASURED_CANDIDATE",
+            "reason": "",
+            "class_id": 3,
+            "dimensions": {
+              "underhead_length": {
+                "line_xy": [
+                  [
+                    350.8633487635599,
+                    355.7197454867551
+                  ],
+                  [
+                    554.2410742489017,
+                    552.5102451975107
+                  ]
+                ],
+                "pixels": 282.9999999999999,
+                "mm_estimate": 7.914214070826924,
+                "line_xy_original": [
+                  [
+                    1166.8633487635598,
+                    2796.719745486755
+                  ],
+                  [
+                    1370.2410742489017,
+                    2993.510245197511
+                  ]
+                ]
+              },
+              "thread_major_diameter": {
+                "line_xy": [
+                  [
+                    477.5245212292835,
+                    381.5692597879604
+                  ],
+                  [
+                    380.86770335014904,
+                    481.4614995139764
+                  ]
+                ],
+                "pixels": 139.00000000000003,
+                "mm_estimate": 3.887193483551036,
+                "line_xy_original": [
+                  [
+                    1293.5245212292834,
+                    2822.5692597879606
+                  ],
+                  [
+                    1196.867703350149,
+                    2922.4614995139764
+                  ]
+                ]
+              }
+            },
+            "dimension_status": {
+              "underhead_length": {
+                "status": "CANDIDATE",
+                "reason": ""
+              },
+              "thread_major_diameter": {
+                "status": "CANDIDATE",
+                "reason": ""
+              }
+            },
+            "diagnostics": {
+              "background_intensity": 199.0,
+              "segmentation_threshold": 139.0,
+              "isolated_peer_boxes": 1,
+              "silhouette_method": "target-owned observed boundary; hull used for axis only",
+              "diameter_method": "90th-percentile envelope of repeated background-connected exterior edges",
+              "underhead_method": "observed silhouette shoulder transition",
+              "tip_method": "observed silhouette end",
+              "rough_contour_width_px": 140.03472900390625,
+              "diameter_sections": 151,
+              "eligible_sections": 156,
+              "exterior_rejected_internal_edges": 1268,
+              "diameter_p10_px": 132.0,
+              "diameter_p90_px": 139.0,
+              "diameter_repeatability_px": 2.0,
+              "shaft_line_fraction": 0.38515901060070673,
+              "axis_xy": [
+                0.7186492066619854,
+                0.6953727904973698
+              ],
+              "quality_valid_for_rejection": true,
+              "measurement_uncertainty_mm": 0.05593084148994295,
+              "selected_contour_method": "CLOSED_OBSERVED_EDGES",
+              "candidate_outlines": 2
+            },
+            "scale_px_per_mm": [
+              35.7584464442507,
+              35.7584464442507
+            ],
+            "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+          },
+          "conclusion": "WITHIN_DEVELOPMENT_BAND",
+          "details": [],
+          "provisional": true,
+          "reason": "",
+          "development_acceptance_bands": {
+            "thread_major_diameter": {
+              "min_mm": 3.3708934166735047,
+              "max_mm": 4.500133819637398,
+              "observed_min": 3.635504696846292,
+              "observed_max": 4.194813111745721,
+              "n": 13
+            },
+            "underhead_length": {
+              "min_mm": 6.81957668142409,
+              "max_mm": 10.290306000904181,
+              "observed_min": 7.354905655927498,
+              "observed_max": 9.592139315525214,
+              "n": 13
+            }
+          },
+          "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+          "quality": {
+            "background_intensity": 199.0,
+            "segmentation_threshold": 139.0,
+            "isolated_peer_boxes": 1,
+            "silhouette_method": "target-owned observed boundary; hull used for axis only",
+            "diameter_method": "90th-percentile envelope of repeated background-connected exterior edges",
+            "underhead_method": "observed silhouette shoulder transition",
+            "tip_method": "observed silhouette end",
+            "rough_contour_width_px": 140.03472900390625,
+            "diameter_sections": 151,
+            "eligible_sections": 156,
+            "exterior_rejected_internal_edges": 1268,
+            "diameter_p10_px": 132.0,
+            "diameter_p90_px": 139.0,
+            "diameter_repeatability_px": 2.0,
+            "shaft_line_fraction": 0.38515901060070673,
+            "axis_xy": [
+              0.7186492066619854,
+              0.6953727904973698
+            ],
+            "quality_valid_for_rejection": true,
+            "measurement_uncertainty_mm": 0.05593084148994295,
+            "selected_contour_method": "CLOSED_OBSERVED_EDGES",
+            "candidate_outlines": 2,
+            "independent_error_bound_mm": null,
+            "ruler_scale_envelope": 0.07278529454310165
+          },
+          "dimension_evidence": {
+            "thread_major_diameter": {
+              "local_repeatability_interval_mm": [
+                3.831262642061093,
+                3.943124325040979
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "underhead_length": {
+              "local_repeatability_interval_mm": [
+                7.8582832293369815,
+                7.970144912316867
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      {
+        "detection_id": 2,
+        "class_id": 1,
+        "xmin": 1642.0596923828125,
+        "ymin": 1563.11474609375,
+        "xmax": 2611.443359375,
+        "ymax": 2152.598388671875,
+        "score": 0.8339329361915588,
+        "detector_class_id": 1,
+        "size_evidence": {
+          "measurement": {
+            "status": "UNMEASURABLE",
+            "reason": "SHAFT_EXTERIOR_EDGES_UNSUPPORTED",
+            "class_id": 1,
+            "dimensions": {},
+            "dimension_status": {
+              "underhead_length": {
+                "status": "UNMEASURABLE",
+                "reason": "SHAFT_EXTERIOR_EDGES_UNSUPPORTED"
+              },
+              "thread_major_diameter": {
+                "status": "UNMEASURABLE",
+                "reason": "SHAFT_EXTERIOR_EDGES_UNSUPPORTED"
+              }
+            },
+            "diagnostics": {
+              "quality_valid_for_rejection": false
+            },
+            "scale_px_per_mm": [
+              35.7584464442507,
+              35.7584464442507
+            ],
+            "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+          },
+          "conclusion": "UNMEASURABLE",
+          "details": [],
+          "provisional": true,
+          "reason": "SHAFT_EXTERIOR_EDGES_UNSUPPORTED",
+          "development_acceptance_bands": {
+            "thread_major_diameter": {
+              "min_mm": 3.293103568596423,
+              "max_mm": 4.320128466851901,
+              "observed_min": 3.5516084346113765,
+              "observed_max": 4.027020587275891,
+              "n": 14
+            },
+            "underhead_length": {
+              "min_mm": 20.899539183375733,
+              "max_mm": 26.280781506682406,
+              "observed_min": 22.540129120447013,
+              "observed_max": 24.497708572595013,
+              "n": 14
+            }
+          },
+          "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+          "quality": {
+            "quality_valid_for_rejection": false,
+            "independent_error_bound_mm": null,
+            "ruler_scale_envelope": 0.07278529454310165
+          },
+          "dimension_evidence": {}
+        }
+      },
+      {
+        "detection_id": 3,
+        "class_id": 2,
+        "xmin": 1005.1975708007812,
+        "ymin": 2242.091552734375,
+        "xmax": 1570.5987548828125,
+        "ymax": 2701.630859375,
+        "score": 0.8334538340568542,
+        "detector_class_id": 2,
+        "size_evidence": {
+          "measurement": {
+            "status": "MEASURED_CANDIDATE",
+            "reason": "",
+            "class_id": 2,
+            "dimensions": {
+              "underhead_length": {
+                "line_xy": [
+                  [
+                    544.1176917437633,
+                    431.3015976023825
+                  ],
+                  [
+                    265.4360965655185,
+                    314.937649109265
+                  ]
+                ],
+                "pixels": 302.00000000000006,
+                "mm_estimate": 8.445557064981386,
+                "line_xy_original": [
+                  [
+                    1351.1176917437633,
+                    2475.3015976023826
+                  ],
+                  [
+                    1072.4360965655185,
+                    2358.937649109265
+                  ]
+                ]
+              },
+              "thread_major_diameter": {
+                "line_xy": [
+                  [
+                    379.7525657173877,
+                    456.40847606892385
+                  ],
+                  [
+                    446.41138389390863,
+                    296.76637022178363
+                  ]
+                ],
+                "pixels": 173.0,
+                "mm_estimate": 4.838017788880065,
+                "line_xy_original": [
+                  [
+                    1186.7525657173878,
+                    2500.408476068924
+                  ],
+                  [
+                    1253.4113838939086,
+                    2340.7663702217837
+                  ]
+                ]
+              }
+            },
+            "dimension_status": {
+              "underhead_length": {
+                "status": "CANDIDATE",
+                "reason": ""
+              },
+              "thread_major_diameter": {
+                "status": "CANDIDATE",
+                "reason": ""
+              }
+            },
+            "diagnostics": {
+              "background_intensity": 208.0,
+              "segmentation_threshold": 141.0,
+              "isolated_peer_boxes": 3,
+              "silhouette_method": "target-owned observed boundary; hull used for axis only",
+              "diameter_method": "90th-percentile envelope of repeated background-connected exterior edges",
+              "underhead_method": "observed silhouette shoulder transition",
+              "tip_method": "observed silhouette end",
+              "rough_contour_width_px": 173.4617156982422,
+              "diameter_sections": 131,
+              "eligible_sections": 155,
+              "exterior_rejected_internal_edges": 1543,
+              "diameter_p10_px": 159.0,
+              "diameter_p90_px": 173.0,
+              "diameter_repeatability_px": 5.9304,
+              "shaft_line_fraction": 0.47019867549668876,
+              "axis_xy": [
+                -0.9227867390008105,
+                -0.38531108772555467
+              ],
+              "quality_valid_for_rejection": true,
+              "measurement_uncertainty_mm": 0.16584613118597882,
+              "selected_contour_method": "DARK_SILHOUETTE",
+              "candidate_outlines": 2
+            },
+            "scale_px_per_mm": [
+              35.7584464442507,
+              35.7584464442507
+            ],
+            "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+          },
+          "conclusion": "WITHIN_DEVELOPMENT_BAND",
+          "details": [],
+          "provisional": true,
+          "reason": "",
+          "development_acceptance_bands": {
+            "thread_major_diameter": {
+              "min_mm": 4.589601036547772,
+              "max_mm": 6.390190023885105,
+              "observed_min": 4.949879471859951,
+              "observed_max": 5.956634618678924,
+              "n": 14
+            },
+            "underhead_length": {
+              "min_mm": 7.3122457192456,
+              "max_mm": 10.080299755987769,
+              "observed_min": 7.886248650081953,
+              "observed_max": 9.396381370310413,
+              "n": 14
+            }
+          },
+          "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+          "quality": {
+            "background_intensity": 208.0,
+            "segmentation_threshold": 141.0,
+            "isolated_peer_boxes": 3,
+            "silhouette_method": "target-owned observed boundary; hull used for axis only",
+            "diameter_method": "90th-percentile envelope of repeated background-connected exterior edges",
+            "underhead_method": "observed silhouette shoulder transition",
+            "tip_method": "observed silhouette end",
+            "rough_contour_width_px": 173.4617156982422,
+            "diameter_sections": 131,
+            "eligible_sections": 155,
+            "exterior_rejected_internal_edges": 1543,
+            "diameter_p10_px": 159.0,
+            "diameter_p90_px": 173.0,
+            "diameter_repeatability_px": 5.9304,
+            "shaft_line_fraction": 0.47019867549668876,
+            "axis_xy": [
+              -0.9227867390008105,
+              -0.38531108772555467
+            ],
+            "quality_valid_for_rejection": true,
+            "measurement_uncertainty_mm": 0.16584613118597882,
+            "selected_contour_method": "DARK_SILHOUETTE",
+            "candidate_outlines": 2,
+            "independent_error_bound_mm": null,
+            "ruler_scale_envelope": 0.07278529454310165
+          },
+          "dimension_evidence": {
+            "thread_major_diameter": {
+              "local_repeatability_interval_mm": [
+                4.672171657694086,
+                5.003863920066044
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "underhead_length": {
+              "local_repeatability_interval_mm": [
+                8.279710933795407,
+                8.611403196167366
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      {
+        "detection_id": 4,
+        "class_id": 5,
+        "xmin": 1939.430908203125,
+        "ymin": 1965.409423828125,
+        "xmax": 2511.471923828125,
+        "ymax": 2509.325439453125,
+        "score": 0.8323541879653931,
+        "detector_class_id": 5,
+        "size_evidence": {
+          "measurement": {
+            "status": "UNMEASURABLE",
+            "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW",
+            "class_id": 5,
+            "dimensions": {},
+            "dimension_status": {
+              "outer_diameter": {
+                "status": "UNMEASURABLE",
+                "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW"
+              },
+              "inner_diameter": {
+                "status": "UNMEASURABLE",
+                "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW"
+              }
+            },
+            "diagnostics": {
+              "quality_valid_for_rejection": false
+            },
+            "scale_px_per_mm": [
+              35.7584464442507,
+              35.7584464442507
+            ],
+            "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+          },
+          "conclusion": "UNMEASURABLE",
+          "details": [],
+          "provisional": true,
+          "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW",
+          "development_acceptance_bands": {
+            "inner_diameter": {
+              "min_mm": 4.669882798768669,
+              "max_mm": 5.629969196569283,
+              "observed_min": 5.036463260650636,
+              "observed_max": 5.247992515563967,
+              "n": 12
+            },
+            "outer_diameter": {
+              "min_mm": 12.810673361568805,
+              "max_mm": 16.245679443993232,
+              "observed_min": 13.816296577453613,
+              "observed_max": 15.143458366394047,
+              "n": 12
+            }
+          },
+          "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+          "quality": {
+            "quality_valid_for_rejection": false,
+            "independent_error_bound_mm": null,
+            "ruler_scale_envelope": 0.07278529454310165
+          },
+          "dimension_evidence": {}
+        }
+      }
+    ],
+    "foreground_support": [
+      {
+        "detection_id": 0,
+        "shape_pixels": 3394,
+        "foreground_pixels": 2346,
+        "support_fraction": 0.6912197996464349
+      },
+      {
+        "detection_id": 1,
+        "shape_pixels": 5887,
+        "foreground_pixels": 4508,
+        "support_fraction": 0.7657550535077289
+      },
+      {
+        "detection_id": 2,
+        "shape_pixels": 0,
+        "foreground_pixels": 0,
+        "support_fraction": null
+      },
+      {
+        "detection_id": 3,
+        "shape_pixels": 7628,
+        "foreground_pixels": 5904,
+        "support_fraction": 0.7739905610907184
+      },
+      {
+        "detection_id": 4,
+        "shape_pixels": 0,
+        "foreground_pixels": 0,
+        "support_fraction": null
+      }
+    ],
+    "calibration_compatible": true,
+    "residual_excluded": 0,
+    "residual_remaining": 16806,
+    "residual_before": 16806,
+    "auxiliary_ms": 0.0,
+    "semantic_ms": 0.0,
+    "processing_ms": 307.43800004711375
+  },
+  "improved": {
+    "final": "REVIEW",
+    "foreground_clear": false,
+    "foreground_reason": "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; object 4: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "reasons": "object 2: SHAFT_EXTERIOR_EDGES_UNSUPPORTED [] | object 4: CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW [] | object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; object 4: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "failures": "",
+    "support_failures": "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT | object 4: NO_TRUSTED_GEOMETRIC_SUPPORT",
+    "observed_counts": {
+      "0": 0,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "difference": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "objects": [
+      {
+        "detection_id": 0,
+        "class_id": 4,
+        "xmin": 1696.6148681640625,
+        "ymin": 1954.4259033203125,
+        "xmax": 2012.395751953125,
+        "ymax": 2274.678955078125,
+        "score": 0.8875630497932434,
+        "detector_class_id": 4,
+        "size_evidence": {
+          "measurement": {
+            "status": "MEASURED_CANDIDATE",
+            "reason": "",
+            "class_id": 4,
+            "dimensions": {
+              "across_flats": {
+                "line_xy": [
+                  [
+                    387.90000702320606,
+                    341.80001936686887
+                  ],
+                  [
+                    167.64487988030805,
+                    286.71066540990705
+                  ]
+                ],
+                "pixels": 227.03999196645862,
+                "mm_estimate": 6.349268901276957,
+                "line_xy_original": [
+                  [
+                    1971.900007023206,
+                    2183.800019366869
+                  ],
+                  [
+                    1751.644879880308,
+                    2128.710665409907
+                  ]
+                ]
+              }
+            },
+            "dimension_status": {
+              "across_flats": {
+                "status": "CANDIDATE",
+                "reason": ""
+              }
+            },
+            "diagnostics": {
+              "background_intensity": 206.0,
+              "segmentation_threshold": 143.0,
+              "isolated_peer_boxes": 2,
+              "opposite_flats_mm": [
+                6.384828090667725,
+                6.3157501220703125,
+                6.349268913269043
+              ],
+              "opposite_flat_lines_xy": [
+                [
+                  [
+                    230.40000262866235,
+                    174.20000055175535
+                  ],
+                  [
+                    334.22103994143623,
+                    377.54049410351223
+                  ]
+                ],
+                [
+                  [
+                    347.10000211736065,
+                    182.7000044156325
+                  ],
+                  [
+                    211.8636185119486,
+                    363.5741583625611
+                  ]
+                ],
+                [
+                  [
+                    387.90000702320606,
+                    341.80001936686887
+                  ],
+                  [
+                    167.64487988030805,
+                    286.71066540990705
+                  ]
+                ]
+              ],
+              "hexagon_xy": [
+                [
+                  181.00000705304825,
+                  199.00000219640995
+                ],
+                [
+                  289.9999994307378,
+                  147.9999960641032
+                ],
+                [
+                  428.0000019820747,
+                  238.0000058828236
+                ],
+                [
+                  386.00001899788276,
+                  432.0000198483284
+                ],
+                [
+                  273.00000875393954,
+                  402.0000222590736
+                ],
+                [
+                  168.0000001405917,
+                  333.00002098340514
+                ]
+              ],
+              "warning": "Visible parallel-flat separation, not across-corners or thread-hole diameter.",
+              "quality_valid_for_rejection": true,
+              "measurement_uncertainty_mm": 0.05593084148994295,
+              "selected_contour_method": "DARK_SILHOUETTE",
+              "candidate_outlines": 2
+            },
+            "scale_px_per_mm": [
+              35.7584464442507,
+              35.7584464442507
+            ],
+            "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+          },
+          "conclusion": "WITHIN_DEVELOPMENT_BAND",
+          "details": [],
+          "provisional": true,
+          "reason": "",
+          "development_acceptance_bands": {
+            "across_flats": {
+              "min_mm": 6.296979775621256,
+              "max_mm": 7.712315561245787,
+              "observed_min": 6.791285490363669,
+              "observed_max": 7.189057866914979,
+              "n": 12
+            }
+          },
+          "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+          "quality": {
+            "background_intensity": 206.0,
+            "segmentation_threshold": 143.0,
+            "isolated_peer_boxes": 2,
+            "opposite_flats_mm": [
+              6.384828090667725,
+              6.3157501220703125,
+              6.349268913269043
+            ],
+            "opposite_flat_lines_xy": [
+              [
+                [
+                  230.40000262866235,
+                  174.20000055175535
+                ],
+                [
+                  334.22103994143623,
+                  377.54049410351223
+                ]
+              ],
+              [
+                [
+                  347.10000211736065,
+                  182.7000044156325
+                ],
+                [
+                  211.8636185119486,
+                  363.5741583625611
+                ]
+              ],
+              [
+                [
+                  387.90000702320606,
+                  341.80001936686887
+                ],
+                [
+                  167.64487988030805,
+                  286.71066540990705
+                ]
+              ]
+            ],
+            "hexagon_xy": [
+              [
+                181.00000705304825,
+                199.00000219640995
+              ],
+              [
+                289.9999994307378,
+                147.9999960641032
+              ],
+              [
+                428.0000019820747,
+                238.0000058828236
+              ],
+              [
+                386.00001899788276,
+                432.0000198483284
+              ],
+              [
+                273.00000875393954,
+                402.0000222590736
+              ],
+              [
+                168.0000001405917,
+                333.00002098340514
+              ]
+            ],
+            "warning": "Visible parallel-flat separation, not across-corners or thread-hole diameter.",
+            "quality_valid_for_rejection": true,
+            "measurement_uncertainty_mm": 0.05593084148994295,
+            "selected_contour_method": "DARK_SILHOUETTE",
+            "candidate_outlines": 2,
+            "independent_error_bound_mm": null,
+            "ruler_scale_envelope": 0.07278529454310165
+          },
+          "dimension_evidence": {
+            "across_flats": {
+              "local_repeatability_interval_mm": [
+                6.25981928058037,
+                6.440758932157667
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      {
+        "detection_id": 1,
+        "class_id": 3,
+        "xmin": 981.188232421875,
+        "ymin": 2606.609619140625,
+        "xmax": 1443.5506591796875,
+        "ymax": 3077.45361328125,
+        "score": 0.8623452186584473,
+        "detector_class_id": 3,
+        "size_evidence": {
+          "measurement": {
+            "status": "MEASURED_CANDIDATE",
+            "reason": "",
+            "class_id": 3,
+            "dimensions": {
+              "underhead_length": {
+                "line_xy": [
+                  [
+                    350.8633487635599,
+                    355.7197454867551
+                  ],
+                  [
+                    554.2410742489017,
+                    552.5102451975107
+                  ]
+                ],
+                "pixels": 282.9999999999999,
+                "mm_estimate": 7.914214070826924,
+                "line_xy_original": [
+                  [
+                    1166.8633487635598,
+                    2796.719745486755
+                  ],
+                  [
+                    1370.2410742489017,
+                    2993.510245197511
+                  ]
+                ]
+              },
+              "thread_major_diameter": {
+                "line_xy": [
+                  [
+                    477.5245212292835,
+                    381.5692597879604
+                  ],
+                  [
+                    380.86770335014904,
+                    481.4614995139764
+                  ]
+                ],
+                "pixels": 139.00000000000003,
+                "mm_estimate": 3.887193483551036,
+                "line_xy_original": [
+                  [
+                    1293.5245212292834,
+                    2822.5692597879606
+                  ],
+                  [
+                    1196.867703350149,
+                    2922.4614995139764
+                  ]
+                ]
+              }
+            },
+            "dimension_status": {
+              "underhead_length": {
+                "status": "CANDIDATE",
+                "reason": ""
+              },
+              "thread_major_diameter": {
+                "status": "CANDIDATE",
+                "reason": ""
+              }
+            },
+            "diagnostics": {
+              "background_intensity": 199.0,
+              "segmentation_threshold": 139.0,
+              "isolated_peer_boxes": 1,
+              "silhouette_method": "target-owned observed boundary; hull used for axis only",
+              "diameter_method": "90th-percentile envelope of repeated background-connected exterior edges",
+              "underhead_method": "observed silhouette shoulder transition",
+              "tip_method": "observed silhouette end",
+              "rough_contour_width_px": 140.03472900390625,
+              "diameter_sections": 151,
+              "eligible_sections": 156,
+              "exterior_rejected_internal_edges": 1268,
+              "diameter_p10_px": 132.0,
+              "diameter_p90_px": 139.0,
+              "diameter_repeatability_px": 2.0,
+              "shaft_line_fraction": 0.38515901060070673,
+              "axis_xy": [
+                0.7186492066619854,
+                0.6953727904973698
+              ],
+              "quality_valid_for_rejection": true,
+              "measurement_uncertainty_mm": 0.05593084148994295,
+              "selected_contour_method": "CLOSED_OBSERVED_EDGES",
+              "candidate_outlines": 2
+            },
+            "scale_px_per_mm": [
+              35.7584464442507,
+              35.7584464442507
+            ],
+            "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+          },
+          "conclusion": "WITHIN_DEVELOPMENT_BAND",
+          "details": [],
+          "provisional": true,
+          "reason": "",
+          "development_acceptance_bands": {
+            "thread_major_diameter": {
+              "min_mm": 3.3708934166735047,
+              "max_mm": 4.500133819637398,
+              "observed_min": 3.635504696846292,
+              "observed_max": 4.194813111745721,
+              "n": 13
+            },
+            "underhead_length": {
+              "min_mm": 6.81957668142409,
+              "max_mm": 10.290306000904181,
+              "observed_min": 7.354905655927498,
+              "observed_max": 9.592139315525214,
+              "n": 13
+            }
+          },
+          "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+          "quality": {
+            "background_intensity": 199.0,
+            "segmentation_threshold": 139.0,
+            "isolated_peer_boxes": 1,
+            "silhouette_method": "target-owned observed boundary; hull used for axis only",
+            "diameter_method": "90th-percentile envelope of repeated background-connected exterior edges",
+            "underhead_method": "observed silhouette shoulder transition",
+            "tip_method": "observed silhouette end",
+            "rough_contour_width_px": 140.03472900390625,
+            "diameter_sections": 151,
+            "eligible_sections": 156,
+            "exterior_rejected_internal_edges": 1268,
+            "diameter_p10_px": 132.0,
+            "diameter_p90_px": 139.0,
+            "diameter_repeatability_px": 2.0,
+            "shaft_line_fraction": 0.38515901060070673,
+            "axis_xy": [
+              0.7186492066619854,
+              0.6953727904973698
+            ],
+            "quality_valid_for_rejection": true,
+            "measurement_uncertainty_mm": 0.05593084148994295,
+            "selected_contour_method": "CLOSED_OBSERVED_EDGES",
+            "candidate_outlines": 2,
+            "independent_error_bound_mm": null,
+            "ruler_scale_envelope": 0.07278529454310165
+          },
+          "dimension_evidence": {
+            "thread_major_diameter": {
+              "local_repeatability_interval_mm": [
+                3.831262642061093,
+                3.943124325040979
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "underhead_length": {
+              "local_repeatability_interval_mm": [
+                7.8582832293369815,
+                7.970144912316867
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      {
+        "detection_id": 2,
+        "class_id": 1,
+        "xmin": 1642.0596923828125,
+        "ymin": 1563.11474609375,
+        "xmax": 2611.443359375,
+        "ymax": 2152.598388671875,
+        "score": 0.8339329361915588,
+        "detector_class_id": 1,
+        "size_evidence": {
+          "measurement": {
+            "status": "UNMEASURABLE",
+            "reason": "SHAFT_EXTERIOR_EDGES_UNSUPPORTED",
+            "class_id": 1,
+            "dimensions": {},
+            "dimension_status": {
+              "underhead_length": {
+                "status": "UNMEASURABLE",
+                "reason": "SHAFT_EXTERIOR_EDGES_UNSUPPORTED"
+              },
+              "thread_major_diameter": {
+                "status": "UNMEASURABLE",
+                "reason": "SHAFT_EXTERIOR_EDGES_UNSUPPORTED"
+              }
+            },
+            "diagnostics": {
+              "quality_valid_for_rejection": false
+            },
+            "scale_px_per_mm": [
+              35.7584464442507,
+              35.7584464442507
+            ],
+            "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+          },
+          "conclusion": "UNMEASURABLE",
+          "details": [],
+          "provisional": true,
+          "reason": "SHAFT_EXTERIOR_EDGES_UNSUPPORTED",
+          "development_acceptance_bands": {
+            "thread_major_diameter": {
+              "min_mm": 3.293103568596423,
+              "max_mm": 4.320128466851901,
+              "observed_min": 3.5516084346113765,
+              "observed_max": 4.027020587275891,
+              "n": 14
+            },
+            "underhead_length": {
+              "min_mm": 20.899539183375733,
+              "max_mm": 26.280781506682406,
+              "observed_min": 22.540129120447013,
+              "observed_max": 24.497708572595013,
+              "n": 14
+            }
+          },
+          "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+          "quality": {
+            "quality_valid_for_rejection": false,
+            "independent_error_bound_mm": null,
+            "ruler_scale_envelope": 0.07278529454310165
+          },
+          "dimension_evidence": {}
+        }
+      },
+      {
+        "detection_id": 3,
+        "class_id": 2,
+        "xmin": 1005.1975708007812,
+        "ymin": 2242.091552734375,
+        "xmax": 1570.5987548828125,
+        "ymax": 2701.630859375,
+        "score": 0.8334538340568542,
+        "detector_class_id": 2,
+        "size_evidence": {
+          "measurement": {
+            "status": "MEASURED_CANDIDATE",
+            "reason": "",
+            "class_id": 2,
+            "dimensions": {
+              "underhead_length": {
+                "line_xy": [
+                  [
+                    544.1176917437633,
+                    431.3015976023825
+                  ],
+                  [
+                    265.4360965655185,
+                    314.937649109265
+                  ]
+                ],
+                "pixels": 302.00000000000006,
+                "mm_estimate": 8.445557064981386,
+                "line_xy_original": [
+                  [
+                    1351.1176917437633,
+                    2475.3015976023826
+                  ],
+                  [
+                    1072.4360965655185,
+                    2358.937649109265
+                  ]
+                ]
+              },
+              "thread_major_diameter": {
+                "line_xy": [
+                  [
+                    379.7525657173877,
+                    456.40847606892385
+                  ],
+                  [
+                    446.41138389390863,
+                    296.76637022178363
+                  ]
+                ],
+                "pixels": 173.0,
+                "mm_estimate": 4.838017788880065,
+                "line_xy_original": [
+                  [
+                    1186.7525657173878,
+                    2500.408476068924
+                  ],
+                  [
+                    1253.4113838939086,
+                    2340.7663702217837
+                  ]
+                ]
+              }
+            },
+            "dimension_status": {
+              "underhead_length": {
+                "status": "CANDIDATE",
+                "reason": ""
+              },
+              "thread_major_diameter": {
+                "status": "CANDIDATE",
+                "reason": ""
+              }
+            },
+            "diagnostics": {
+              "background_intensity": 208.0,
+              "segmentation_threshold": 141.0,
+              "isolated_peer_boxes": 3,
+              "silhouette_method": "target-owned observed boundary; hull used for axis only",
+              "diameter_method": "90th-percentile envelope of repeated background-connected exterior edges",
+              "underhead_method": "observed silhouette shoulder transition",
+              "tip_method": "observed silhouette end",
+              "rough_contour_width_px": 173.4617156982422,
+              "diameter_sections": 131,
+              "eligible_sections": 155,
+              "exterior_rejected_internal_edges": 1543,
+              "diameter_p10_px": 159.0,
+              "diameter_p90_px": 173.0,
+              "diameter_repeatability_px": 5.9304,
+              "shaft_line_fraction": 0.47019867549668876,
+              "axis_xy": [
+                -0.9227867390008105,
+                -0.38531108772555467
+              ],
+              "quality_valid_for_rejection": true,
+              "measurement_uncertainty_mm": 0.16584613118597882,
+              "selected_contour_method": "DARK_SILHOUETTE",
+              "candidate_outlines": 2
+            },
+            "scale_px_per_mm": [
+              35.7584464442507,
+              35.7584464442507
+            ],
+            "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+          },
+          "conclusion": "WITHIN_DEVELOPMENT_BAND",
+          "details": [],
+          "provisional": true,
+          "reason": "",
+          "development_acceptance_bands": {
+            "thread_major_diameter": {
+              "min_mm": 4.589601036547772,
+              "max_mm": 6.390190023885105,
+              "observed_min": 4.949879471859951,
+              "observed_max": 5.956634618678924,
+              "n": 14
+            },
+            "underhead_length": {
+              "min_mm": 7.3122457192456,
+              "max_mm": 10.080299755987769,
+              "observed_min": 7.886248650081953,
+              "observed_max": 9.396381370310413,
+              "n": 14
+            }
+          },
+          "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+          "quality": {
+            "background_intensity": 208.0,
+            "segmentation_threshold": 141.0,
+            "isolated_peer_boxes": 3,
+            "silhouette_method": "target-owned observed boundary; hull used for axis only",
+            "diameter_method": "90th-percentile envelope of repeated background-connected exterior edges",
+            "underhead_method": "observed silhouette shoulder transition",
+            "tip_method": "observed silhouette end",
+            "rough_contour_width_px": 173.4617156982422,
+            "diameter_sections": 131,
+            "eligible_sections": 155,
+            "exterior_rejected_internal_edges": 1543,
+            "diameter_p10_px": 159.0,
+            "diameter_p90_px": 173.0,
+            "diameter_repeatability_px": 5.9304,
+            "shaft_line_fraction": 0.47019867549668876,
+            "axis_xy": [
+              -0.9227867390008105,
+              -0.38531108772555467
+            ],
+            "quality_valid_for_rejection": true,
+            "measurement_uncertainty_mm": 0.16584613118597882,
+            "selected_contour_method": "DARK_SILHOUETTE",
+            "candidate_outlines": 2,
+            "independent_error_bound_mm": null,
+            "ruler_scale_envelope": 0.07278529454310165
+          },
+          "dimension_evidence": {
+            "thread_major_diameter": {
+              "local_repeatability_interval_mm": [
+                4.672171657694086,
+                5.003863920066044
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "underhead_length": {
+              "local_repeatability_interval_mm": [
+                8.279710933795407,
+                8.611403196167366
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      {
+        "detection_id": 4,
+        "class_id": 5,
+        "xmin": 1939.430908203125,
+        "ymin": 1965.409423828125,
+        "xmax": 2511.471923828125,
+        "ymax": 2509.325439453125,
+        "score": 0.8323541879653931,
+        "detector_class_id": 5,
+        "size_evidence": {
+          "measurement": {
+            "status": "UNMEASURABLE",
+            "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW",
+            "class_id": 5,
+            "dimensions": {},
+            "dimension_status": {
+              "outer_diameter": {
+                "status": "UNMEASURABLE",
+                "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW"
+              },
+              "inner_diameter": {
+                "status": "UNMEASURABLE",
+                "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW"
+              }
+            },
+            "diagnostics": {
+              "quality_valid_for_rejection": false
+            },
+            "scale_px_per_mm": [
+              35.7584464442507,
+              35.7584464442507
+            ],
+            "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+          },
+          "conclusion": "UNMEASURABLE",
+          "details": [],
+          "provisional": true,
+          "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW",
+          "development_acceptance_bands": {
+            "inner_diameter": {
+              "min_mm": 4.669882798768669,
+              "max_mm": 5.629969196569283,
+              "observed_min": 5.036463260650636,
+              "observed_max": 5.247992515563967,
+              "n": 12
+            },
+            "outer_diameter": {
+              "min_mm": 12.810673361568805,
+              "max_mm": 16.245679443993232,
+              "observed_min": 13.816296577453613,
+              "observed_max": 15.143458366394047,
+              "n": 12
+            }
+          },
+          "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+          "quality": {
+            "quality_valid_for_rejection": false,
+            "independent_error_bound_mm": null,
+            "ruler_scale_envelope": 0.07278529454310165
+          },
+          "dimension_evidence": {}
+        }
+      }
+    ],
+    "foreground_support": [
+      {
+        "detection_id": 0,
+        "shape_pixels": 3394,
+        "foreground_pixels": 2346,
+        "support_fraction": 0.6912197996464349
+      },
+      {
+        "detection_id": 1,
+        "shape_pixels": 5887,
+        "foreground_pixels": 4508,
+        "support_fraction": 0.7657550535077289
+      },
+      {
+        "detection_id": 2,
+        "shape_pixels": 0,
+        "foreground_pixels": 0,
+        "support_fraction": null
+      },
+      {
+        "detection_id": 3,
+        "shape_pixels": 7628,
+        "foreground_pixels": 5904,
+        "support_fraction": 0.7739905610907184
+      },
+      {
+        "detection_id": 4,
+        "shape_pixels": 0,
+        "foreground_pixels": 0,
+        "support_fraction": null
+      }
+    ],
+    "calibration_compatible": true,
+    "residual_excluded": 0,
+    "residual_remaining": 16806,
+    "residual_before": 16806,
+    "auxiliary_ms": 74.84899996779859,
+    "semantic_ms": 0.0,
+    "processing_ms": 382.28700001491234
+  },
+  "h3_events": [
+    {
+      "detection_id": 2,
+      "class_id": 1,
+      "selection": "NO_TRUSTED_REPLACEMENT",
+      "shape_gate": "GATE:PEER_INTERSECTION",
+      "business_gate": "GATE:PEER_INTERSECTION",
+      "shape_features": {
+        "outer_components": 1,
+        "child_components": 1,
+        "hole_count": 0,
+        "roi_clipped": false,
+        "child_outside_px": 0,
+        "box_fill": 0.21931071993397255,
+        "child_fraction": 0.7544285919471442,
+        "aspect": 0.6044600938967136,
+        "solidity": 0.657461375022952,
+        "outer_area": 125322.0,
+        "outer_perimeter": 2780.1909058094025,
+        "outer_minor_axis": 233.92169189453125,
+        "outer_major_axis": 1003.8916625976562,
+        "child_area": 94546.5,
+        "child_perimeter": 2257.6639944314957,
+        "child_minor_axis": 138.30258178710938,
+        "child_major_axis": 1055.37255859375,
+        "boundary_box_ownership": 1.0
+      },
+      "raw": null,
+      "business": null,
+      "original_status": "UNMEASURABLE",
+      "original_reason": "SHAFT_EXTERIOR_EDGES_UNSUPPORTED"
+    },
+    {
+      "detection_id": 4,
+      "class_id": 5,
+      "selection": "NO_TRUSTED_REPLACEMENT",
+      "shape_gate": "GATE:PEER_INTERSECTION",
+      "business_gate": "GATE:PEER_INTERSECTION",
+      "shape_features": {
+        "outer_components": 1,
+        "child_components": 1,
+        "hole_count": 1,
+        "roi_clipped": false,
+        "child_outside_px": 0,
+        "box_fill": 0.5780410357105947,
+        "child_fraction": 0.1272428038453626,
+        "aspect": 0.9917184265010351,
+        "solidity": 0.9830879981634025,
+        "outer_area": 179853.0,
+        "outer_perimeter": 1863.1614682674408,
+        "outer_minor_axis": 471.4884033203125,
+        "outer_major_axis": 486.4107971191406,
+        "child_area": 22885.0,
+        "child_perimeter": 643.6812393665314,
+        "child_minor_axis": 169.87818908691406,
+        "child_major_axis": 171.9287109375,
+        "boundary_box_ownership": 1.0
+      },
+      "raw": null,
+      "business": null,
+      "original_status": "UNMEASURABLE",
+      "original_reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW"
+    }
+  ],
+  "residuals": {
+    "reference_rle": {
+      "shape": [
+        1008,
+        756
+      ],
+      "runs": [
+        [
+          302101,
+          302855,
+          303609,
+          304363,
+          305117,
+          305872,
+          306627,
+          307381,
+          308135,
+          308890,
+          309645,
+          310400,
+          311155,
+          311911,
+          312665,
+          313421,
+          314176,
+          314931,
+          315687,
+          316442,
+          317197,
+          317953,
+          318708,
+          319463,
+          320219,
+          320975,
+          321733,
+          322489,
+          323245,
+          324001,
+          324757,
+          325507,
+          326263,
+          327019,
+          327775,
+          328530,
+          329286,
+          330042,
+          330077,
+          330798,
+          330834,
+          331554,
+          331590,
+          332310,
+          332346,
+          332351,
+          333066,
+          333107,
+          333822,
+          333863,
+          334578,
+          334624,
+          335333,
+          335380,
+          336089,
+          336136,
+          336845,
+          337601,
+          338357,
+          339113,
+          339869,
+          340625,
+          341381,
+          341449,
+          342138,
+          342205,
+          342209,
+          342894,
+          342961,
+          342966,
+          343650,
+          343722,
+          344406,
+          344433,
+          344483,
+          345162,
+          345189,
+          345239,
+          345918,
+          345950,
+          345995,
+          346000,
+          346674,
+          346706,
+          346751,
+          346756,
+          347431,
+          347463,
+          347512,
+          348187,
+          348223,
+          348943,
+          348980,
+          349699,
+          349740,
+          350456,
+          350497,
+          351212,
+          351257,
+          351968,
+          352014,
+          352725,
+          352774,
+          353481,
+          353531,
+          354238,
+          354287,
+          354995,
+          355048,
+          355804,
+          356565,
+          357321,
+          358082,
+          358132,
+          358838,
+          358888,
+          359595,
+          359644,
+          360355,
+          361112,
+          361872,
+          362629,
+          363389,
+          364146,
+          364906,
+          365663,
+          366419,
+          366469,
+          367179,
+          367225,
+          367936,
+          367981,
+          368696,
+          369453,
+          370213,
+          370259,
+          370970,
+          371015,
+          371727,
+          371771,
+          372487,
+          373243,
+          374003,
+          374760,
+          375516,
+          376272,
+          377028,
+          377779,
+          378532,
+          379288,
+          380044,
+          380800,
+          381545,
+          381554,
+          381585,
+          382301,
+          382308,
+          382341,
+          383057,
+          383097,
+          383114,
+          383813,
+          383870,
+          384568,
+          384620,
+          384626,
+          385323,
+          385376,
+          385387,
+          386078,
+          386132,
+          386137,
+          386143,
+          386832,
+          386893,
+          386899,
+          387588,
+          387649,
+          387654,
+          388344,
+          388410,
+          389099,
+          389166,
+          389853,
+          389922,
+          390609,
+          391365,
+          392117,
+          392873,
+          393627,
+          394383,
+          395139,
+          395232,
+          395895,
+          395989,
+          396651,
+          396749,
+          397407,
+          397506,
+          398163,
+          398266,
+          398919,
+          399023,
+          399675,
+          399783,
+          400430,
+          400540,
+          401186,
+          401942,
+          402698,
+          403453,
+          404209,
+          404253,
+          404965,
+          405009,
+          405721,
+          405765,
+          405775,
+          406476,
+          406511,
+          406524,
+          406532,
+          407232,
+          407267,
+          407288,
+          407988,
+          408044,
+          408744,
+          408800,
+          409499,
+          409558,
+          410255,
+          410315,
+          411011,
+          411074,
+          411767,
+          411830,
+          412522,
+          412586,
+          413278,
+          413342,
+          414034,
+          414099,
+          414790,
+          414855,
+          415545,
+          415612,
+          416301,
+          416368,
+          417057,
+          417125,
+          417813,
+          417881,
+          418568,
+          418637,
+          419324,
+          419393,
+          420080,
+          420149,
+          420836,
+          420906,
+          421591,
+          421662,
+          422347,
+          422418,
+          423103,
+          423174,
+          423859,
+          423930,
+          424614,
+          424685,
+          425370,
+          425441,
+          426126,
+          426197,
+          426882,
+          426958,
+          427637,
+          427714,
+          428393,
+          428470,
+          429149,
+          429226,
+          429905,
+          429981,
+          430660,
+          430736,
+          431416,
+          431492,
+          432172,
+          432247,
+          432928,
+          433003,
+          433684,
+          433758,
+          434441,
+          434513,
+          435197,
+          435267,
+          435953,
+          436022,
+          436709,
+          436775,
+          437465,
+          437523,
+          437531,
+          438221,
+          438978,
+          439734,
+          440491,
+          441247,
+          442003,
+          442758,
+          443514,
+          444270,
+          445026,
+          445785,
+          446541,
+          447297,
+          448053,
+          448809,
+          449566,
+          450328,
+          451084,
+          451840,
+          452595,
+          453351,
+          454107,
+          454113,
+          454870,
+          455627,
+          456385,
+          457142,
+          457900,
+          458657,
+          459413,
+          460169,
+          460925,
+          461681,
+          462437,
+          463195,
+          463953,
+          464712,
+          465470,
+          466229,
+          466990,
+          467752
+        ],
+        [
+          4,
+          7,
+          10,
+          13,
+          15,
+          16,
+          18,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          26,
+          28,
+          28,
+          29,
+          30,
+          30,
+          30,
+          31,
+          31,
+          32,
+          33,
+          34,
+          35,
+          34,
+          38,
+          39,
+          43,
+          44,
+          50,
+          55,
+          55,
+          60,
+          61,
+          62,
+          32,
+          31,
+          32,
+          31,
+          32,
+          35,
+          33,
+          2,
+          30,
+          38,
+          35,
+          38,
+          36,
+          43,
+          31,
+          44,
+          35,
+          44,
+          36,
+          87,
+          88,
+          92,
+          93,
+          93,
+          98,
+          65,
+          30,
+          64,
+          1,
+          30,
+          64,
+          1,
+          30,
+          68,
+          34,
+          23,
+          42,
+          30,
+          23,
+          45,
+          32,
+          22,
+          40,
+          1,
+          29,
+          21,
+          40,
+          1,
+          30,
+          20,
+          45,
+          34,
+          19,
+          80,
+          18,
+          80,
+          17,
+          80,
+          15,
+          80,
+          14,
+          80,
+          14,
+          80,
+          11,
+          80,
+          10,
+          80,
+          8,
+          84,
+          5,
+          80,
+          81,
+          79,
+          81,
+          47,
+          29,
+          47,
+          30,
+          46,
+          33,
+          80,
+          83,
+          80,
+          80,
+          79,
+          79,
+          79,
+          79,
+          47,
+          31,
+          43,
+          34,
+          42,
+          35,
+          79,
+          80,
+          43,
+          33,
+          42,
+          34,
+          41,
+          37,
+          79,
+          81,
+          79,
+          80,
+          83,
+          85,
+          87,
+          94,
+          98,
+          98,
+          101,
+          101,
+          3,
+          28,
+          73,
+          3,
+          30,
+          74,
+          37,
+          14,
+          57,
+          54,
+          58,
+          49,
+          3,
+          58,
+          50,
+          8,
+          54,
+          51,
+          2,
+          3,
+          54,
+          58,
+          3,
+          54,
+          58,
+          1,
+          56,
+          62,
+          56,
+          63,
+          56,
+          66,
+          56,
+          124,
+          124,
+          127,
+          127,
+          128,
+          127,
+          90,
+          33,
+          87,
+          32,
+          87,
+          27,
+          87,
+          25,
+          87,
+          20,
+          88,
+          18,
+          89,
+          13,
+          91,
+          9,
+          91,
+          97,
+          97,
+          99,
+          41,
+          55,
+          41,
+          55,
+          41,
+          7,
+          46,
+          32,
+          7,
+          4,
+          45,
+          30,
+          3,
+          46,
+          29,
+          46,
+          28,
+          46,
+          28,
+          45,
+          27,
+          44,
+          26,
+          41,
+          26,
+          42,
+          26,
+          42,
+          25,
+          42,
+          25,
+          41,
+          24,
+          42,
+          25,
+          41,
+          25,
+          41,
+          24,
+          40,
+          24,
+          40,
+          25,
+          40,
+          25,
+          40,
+          25,
+          40,
+          25,
+          40,
+          26,
+          40,
+          29,
+          40,
+          29,
+          40,
+          29,
+          40,
+          30,
+          41,
+          31,
+          41,
+          31,
+          41,
+          31,
+          35,
+          33,
+          35,
+          33,
+          35,
+          33,
+          35,
+          34,
+          36,
+          36,
+          37,
+          36,
+          37,
+          37,
+          38,
+          38,
+          37,
+          39,
+          38,
+          39,
+          39,
+          40,
+          41,
+          40,
+          41,
+          44,
+          44,
+          47,
+          5,
+          44,
+          109,
+          108,
+          107,
+          106,
+          105,
+          105,
+          106,
+          105,
+          105,
+          104,
+          101,
+          100,
+          100,
+          99,
+          98,
+          96,
+          90,
+          89,
+          88,
+          88,
+          88,
+          3,
+          81,
+          78,
+          76,
+          73,
+          71,
+          68,
+          66,
+          65,
+          64,
+          62,
+          60,
+          59,
+          55,
+          50,
+          45,
+          41,
+          35,
+          26,
+          13
+        ]
+      ]
+    },
+    "improved_rle": {
+      "shape": [
+        1008,
+        756
+      ],
+      "runs": [
+        [
+          302101,
+          302855,
+          303609,
+          304363,
+          305117,
+          305872,
+          306627,
+          307381,
+          308135,
+          308890,
+          309645,
+          310400,
+          311155,
+          311911,
+          312665,
+          313421,
+          314176,
+          314931,
+          315687,
+          316442,
+          317197,
+          317953,
+          318708,
+          319463,
+          320219,
+          320975,
+          321733,
+          322489,
+          323245,
+          324001,
+          324757,
+          325507,
+          326263,
+          327019,
+          327775,
+          328530,
+          329286,
+          330042,
+          330077,
+          330798,
+          330834,
+          331554,
+          331590,
+          332310,
+          332346,
+          332351,
+          333066,
+          333107,
+          333822,
+          333863,
+          334578,
+          334624,
+          335333,
+          335380,
+          336089,
+          336136,
+          336845,
+          337601,
+          338357,
+          339113,
+          339869,
+          340625,
+          341381,
+          341449,
+          342138,
+          342205,
+          342209,
+          342894,
+          342961,
+          342966,
+          343650,
+          343722,
+          344406,
+          344433,
+          344483,
+          345162,
+          345189,
+          345239,
+          345918,
+          345950,
+          345995,
+          346000,
+          346674,
+          346706,
+          346751,
+          346756,
+          347431,
+          347463,
+          347512,
+          348187,
+          348223,
+          348943,
+          348980,
+          349699,
+          349740,
+          350456,
+          350497,
+          351212,
+          351257,
+          351968,
+          352014,
+          352725,
+          352774,
+          353481,
+          353531,
+          354238,
+          354287,
+          354995,
+          355048,
+          355804,
+          356565,
+          357321,
+          358082,
+          358132,
+          358838,
+          358888,
+          359595,
+          359644,
+          360355,
+          361112,
+          361872,
+          362629,
+          363389,
+          364146,
+          364906,
+          365663,
+          366419,
+          366469,
+          367179,
+          367225,
+          367936,
+          367981,
+          368696,
+          369453,
+          370213,
+          370259,
+          370970,
+          371015,
+          371727,
+          371771,
+          372487,
+          373243,
+          374003,
+          374760,
+          375516,
+          376272,
+          377028,
+          377779,
+          378532,
+          379288,
+          380044,
+          380800,
+          381545,
+          381554,
+          381585,
+          382301,
+          382308,
+          382341,
+          383057,
+          383097,
+          383114,
+          383813,
+          383870,
+          384568,
+          384620,
+          384626,
+          385323,
+          385376,
+          385387,
+          386078,
+          386132,
+          386137,
+          386143,
+          386832,
+          386893,
+          386899,
+          387588,
+          387649,
+          387654,
+          388344,
+          388410,
+          389099,
+          389166,
+          389853,
+          389922,
+          390609,
+          391365,
+          392117,
+          392873,
+          393627,
+          394383,
+          395139,
+          395232,
+          395895,
+          395989,
+          396651,
+          396749,
+          397407,
+          397506,
+          398163,
+          398266,
+          398919,
+          399023,
+          399675,
+          399783,
+          400430,
+          400540,
+          401186,
+          401942,
+          402698,
+          403453,
+          404209,
+          404253,
+          404965,
+          405009,
+          405721,
+          405765,
+          405775,
+          406476,
+          406511,
+          406524,
+          406532,
+          407232,
+          407267,
+          407288,
+          407988,
+          408044,
+          408744,
+          408800,
+          409499,
+          409558,
+          410255,
+          410315,
+          411011,
+          411074,
+          411767,
+          411830,
+          412522,
+          412586,
+          413278,
+          413342,
+          414034,
+          414099,
+          414790,
+          414855,
+          415545,
+          415612,
+          416301,
+          416368,
+          417057,
+          417125,
+          417813,
+          417881,
+          418568,
+          418637,
+          419324,
+          419393,
+          420080,
+          420149,
+          420836,
+          420906,
+          421591,
+          421662,
+          422347,
+          422418,
+          423103,
+          423174,
+          423859,
+          423930,
+          424614,
+          424685,
+          425370,
+          425441,
+          426126,
+          426197,
+          426882,
+          426958,
+          427637,
+          427714,
+          428393,
+          428470,
+          429149,
+          429226,
+          429905,
+          429981,
+          430660,
+          430736,
+          431416,
+          431492,
+          432172,
+          432247,
+          432928,
+          433003,
+          433684,
+          433758,
+          434441,
+          434513,
+          435197,
+          435267,
+          435953,
+          436022,
+          436709,
+          436775,
+          437465,
+          437523,
+          437531,
+          438221,
+          438978,
+          439734,
+          440491,
+          441247,
+          442003,
+          442758,
+          443514,
+          444270,
+          445026,
+          445785,
+          446541,
+          447297,
+          448053,
+          448809,
+          449566,
+          450328,
+          451084,
+          451840,
+          452595,
+          453351,
+          454107,
+          454113,
+          454870,
+          455627,
+          456385,
+          457142,
+          457900,
+          458657,
+          459413,
+          460169,
+          460925,
+          461681,
+          462437,
+          463195,
+          463953,
+          464712,
+          465470,
+          466229,
+          466990,
+          467752
+        ],
+        [
+          4,
+          7,
+          10,
+          13,
+          15,
+          16,
+          18,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          26,
+          28,
+          28,
+          29,
+          30,
+          30,
+          30,
+          31,
+          31,
+          32,
+          33,
+          34,
+          35,
+          34,
+          38,
+          39,
+          43,
+          44,
+          50,
+          55,
+          55,
+          60,
+          61,
+          62,
+          32,
+          31,
+          32,
+          31,
+          32,
+          35,
+          33,
+          2,
+          30,
+          38,
+          35,
+          38,
+          36,
+          43,
+          31,
+          44,
+          35,
+          44,
+          36,
+          87,
+          88,
+          92,
+          93,
+          93,
+          98,
+          65,
+          30,
+          64,
+          1,
+          30,
+          64,
+          1,
+          30,
+          68,
+          34,
+          23,
+          42,
+          30,
+          23,
+          45,
+          32,
+          22,
+          40,
+          1,
+          29,
+          21,
+          40,
+          1,
+          30,
+          20,
+          45,
+          34,
+          19,
+          80,
+          18,
+          80,
+          17,
+          80,
+          15,
+          80,
+          14,
+          80,
+          14,
+          80,
+          11,
+          80,
+          10,
+          80,
+          8,
+          84,
+          5,
+          80,
+          81,
+          79,
+          81,
+          47,
+          29,
+          47,
+          30,
+          46,
+          33,
+          80,
+          83,
+          80,
+          80,
+          79,
+          79,
+          79,
+          79,
+          47,
+          31,
+          43,
+          34,
+          42,
+          35,
+          79,
+          80,
+          43,
+          33,
+          42,
+          34,
+          41,
+          37,
+          79,
+          81,
+          79,
+          80,
+          83,
+          85,
+          87,
+          94,
+          98,
+          98,
+          101,
+          101,
+          3,
+          28,
+          73,
+          3,
+          30,
+          74,
+          37,
+          14,
+          57,
+          54,
+          58,
+          49,
+          3,
+          58,
+          50,
+          8,
+          54,
+          51,
+          2,
+          3,
+          54,
+          58,
+          3,
+          54,
+          58,
+          1,
+          56,
+          62,
+          56,
+          63,
+          56,
+          66,
+          56,
+          124,
+          124,
+          127,
+          127,
+          128,
+          127,
+          90,
+          33,
+          87,
+          32,
+          87,
+          27,
+          87,
+          25,
+          87,
+          20,
+          88,
+          18,
+          89,
+          13,
+          91,
+          9,
+          91,
+          97,
+          97,
+          99,
+          41,
+          55,
+          41,
+          55,
+          41,
+          7,
+          46,
+          32,
+          7,
+          4,
+          45,
+          30,
+          3,
+          46,
+          29,
+          46,
+          28,
+          46,
+          28,
+          45,
+          27,
+          44,
+          26,
+          41,
+          26,
+          42,
+          26,
+          42,
+          25,
+          42,
+          25,
+          41,
+          24,
+          42,
+          25,
+          41,
+          25,
+          41,
+          24,
+          40,
+          24,
+          40,
+          25,
+          40,
+          25,
+          40,
+          25,
+          40,
+          25,
+          40,
+          26,
+          40,
+          29,
+          40,
+          29,
+          40,
+          29,
+          40,
+          30,
+          41,
+          31,
+          41,
+          31,
+          41,
+          31,
+          35,
+          33,
+          35,
+          33,
+          35,
+          33,
+          35,
+          34,
+          36,
+          36,
+          37,
+          36,
+          37,
+          37,
+          38,
+          38,
+          37,
+          39,
+          38,
+          39,
+          39,
+          40,
+          41,
+          40,
+          41,
+          44,
+          44,
+          47,
+          5,
+          44,
+          109,
+          108,
+          107,
+          106,
+          105,
+          105,
+          106,
+          105,
+          105,
+          104,
+          101,
+          100,
+          100,
+          99,
+          98,
+          96,
+          90,
+          89,
+          88,
+          88,
+          88,
+          3,
+          81,
+          78,
+          76,
+          73,
+          71,
+          68,
+          66,
+          65,
+          64,
+          62,
+          60,
+          59,
+          55,
+          50,
+          45,
+          41,
+          35,
+          26,
+          13
+        ]
+      ]
+    },
+    "reference_components": [
+      {
+        "x": 425,
+        "y": 399,
+        "width": 213,
+        "height": 220,
+        "area": 16806,
+        "inside_gt_rectangles": 16806,
+        "gt_rectangles": [
+          {
+            "gt_id": "1",
+            "class_id": "1",
+            "pixels": 10032
+          },
+          {
+            "gt_id": "2",
+            "class_id": "4",
+            "pixels": 12
+          },
+          {
+            "gt_id": "3",
+            "class_id": "5",
+            "pixels": 9833
+          }
+        ]
+      }
+    ],
+    "improved_components": [
+      {
+        "x": 425,
+        "y": 399,
+        "width": 213,
+        "height": 220,
+        "area": 16806,
+        "inside_gt_rectangles": 16806,
+        "gt_rectangles": [
+          {
+            "gt_id": "1",
+            "class_id": "1",
+            "pixels": 10032
+          },
+          {
+            "gt_id": "2",
+            "class_id": "4",
+            "pixels": 12
+          },
+          {
+            "gt_id": "3",
+            "class_id": "5",
+            "pixels": 9833
+          }
+        ]
+      }
+    ]
+  }
+}

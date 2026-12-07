@@ -1,0 +1,17 @@
+{
+  "freeze_sha256": "1e0a2afa41dfde1e68bec9df14e3253e06a0c36f7a495da874672462ac052d51",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "software": {
+    "torch": "2.7.1+cu126",
+    "opencv": "4.10.0"
+  },
+  "baseline_status_residual_count_and_yolo_parity": "PASS",
+  "mode_diagnostics": [
+    "F0",
+    "F1",
+    "F2",
+    "F3"
+  ],
+  "val_used_for_fitting": false,
+  "truth_loaded_after_decisions": true
+}

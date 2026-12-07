@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "software_tests": 39,
+  "pytest_seconds": 10.58,
+  "command": ".\\.venv311\\Scripts\\python.exe -B -m pytest -q -p no:cacheprovider docs/stage3/unet/geometry_assisted_recovery/scripts/test_recovery.py tests/test_baseline3_geometry_repair.py tests/test_baseline3_size_integration.py tests/improvements/test_unet_system_ablation.py",
+  "verified_predictions": 240,
+  "natural_val80_promotions": 0,
+  "development_injected_replays": 4,
+  "original_sources_verified": 9,
+  "diagnostic_images_verified": 63,
+  "protected_files_sha256": 30,
+  "independent_test": "NOT_AVAILABLE",
+  "reserved90": "NOT_ACCESSED"
+}

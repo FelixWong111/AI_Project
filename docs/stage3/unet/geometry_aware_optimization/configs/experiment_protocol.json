@@ -1,0 +1,11 @@
+{
+  "folds": ["leave_specimen_out", "leave_scene_out"],
+  "dimensions": {"W1": "outer_diameter", "W2": "inner_diameter", "S1": "underhead_length", "S2": "thread_major_diameter"},
+  "width_uncertainty_floor_px": 2.0,
+  "endpoint_center_lanes_fraction": 0.2,
+  "endpoint_consensus_max_grid_pixels": 2.5,
+  "nominal_mm": {"1": {"underhead_length": 25, "thread_major_diameter": 4}, "2": {"underhead_length": 10, "thread_major_diameter": 5}, "3": {"underhead_length": 10, "thread_major_diameter": 4}, "5": {"outer_diameter": 15, "inner_diameter": 5}},
+  "polygon_reference": "same original-coordinate geometry, known specimen and accepted polygon",
+  "selection": "nested CV within each outer training partition, one vote per specimen, choose only strictly better with complete coverage; default C0 on no evidence",
+  "classification": "fixed original acceptance bands; diagnosis only, no replacement of locked ID0 or production decision"
+}

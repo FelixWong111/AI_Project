@@ -1,0 +1,178 @@
+{
+  "run": "outputs\\stage3_review_diagnosis\\baseline3-20261130-153421-709014",
+  "matrix": {
+    "PASS/REVIEW": 15,
+    "PASS/PASS": 23,
+    "FAIL/FAIL": 40,
+    "PASS/FAIL": 2
+  },
+  "causes": [
+    {
+      "cause": "washer contour/aperture support",
+      "pass_review": 8,
+      "fail_review": 0,
+      "flagged_targets": 8,
+      "proportion": 0.5333333333333333,
+      "images": "A067.jpg A088.jpg A091.jpg A136.jpg A164.jpg A165.jpg A207.jpg A208.jpg"
+    },
+    {
+      "cause": "shaft exterior support",
+      "pass_review": 3,
+      "fail_review": 0,
+      "flagged_targets": 7,
+      "proportion": 0.2,
+      "images": "H018.jpg H020.jpg H021.jpg"
+    },
+    {
+      "cause": "borderline geometry evidence",
+      "pass_review": 2,
+      "fail_review": 0,
+      "flagged_targets": 3,
+      "proportion": 0.13333333333333333,
+      "images": "H039.jpg H040.jpg"
+    },
+    {
+      "cause": "specification evidence conflict",
+      "pass_review": 1,
+      "fail_review": 0,
+      "flagged_targets": 1,
+      "proportion": 0.06666666666666667,
+      "images": "A005.jpg"
+    },
+    {
+      "cause": "foreground residual, source unconfirmed",
+      "pass_review": 1,
+      "fail_review": 0,
+      "flagged_targets": 0,
+      "proportion": 0.06666666666666667,
+      "images": "H059.jpg"
+    }
+  ],
+  "categories": [
+    {
+      "class_id": 0,
+      "gt_instances": 25,
+      "detector_instances": 26,
+      "flagged_targets": 0,
+      "share": 0.0,
+      "reasons": {}
+    },
+    {
+      "class_id": 1,
+      "gt_instances": 72,
+      "detector_instances": 72,
+      "flagged_targets": 2,
+      "share": 0.027777777777777776,
+      "reasons": {
+        "SHAFT_EXTERIOR_TRACK_DISCONTINUOUS": 1,
+        "SHAFT_EXTERIOR_EDGES_UNSUPPORTED": 1
+      }
+    },
+    {
+      "class_id": 2,
+      "gt_instances": 77,
+      "detector_instances": 77,
+      "flagged_targets": 5,
+      "share": 0.06493506493506493,
+      "reasons": {
+        "SPEC_REFERENCE_CONFLICT": 1,
+        "BORDERLINE_MEASUREMENT": 4
+      }
+    },
+    {
+      "class_id": 3,
+      "gt_instances": 78,
+      "detector_instances": 82,
+      "flagged_targets": 1,
+      "share": 0.012195121951219513,
+      "reasons": {
+        "SHAFT_EXTERIOR_EDGES_UNSUPPORTED": 1
+      }
+    },
+    {
+      "class_id": 4,
+      "gt_instances": 73,
+      "detector_instances": 73,
+      "flagged_targets": 2,
+      "share": 0.0273972602739726,
+      "reasons": {
+        "BORDERLINE_MEASUREMENT": 2
+      }
+    },
+    {
+      "class_id": 5,
+      "gt_instances": 74,
+      "detector_instances": 74,
+      "flagged_targets": 9,
+      "share": 0.12162162162162163,
+      "reasons": {
+        "INNER_HOLE_NOT_UNAMBIGUOUS": 2,
+        "ELLIPSE_SUPPORT_DEGENERATE": 6,
+        "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW": 1
+      }
+    }
+  ],
+  "experiments": [
+    {
+      "mode": "A frozen fresh",
+      "accuracy": 0.7875,
+      "coverage": 0.8125,
+      "pass_release": 0.575,
+      "pass_review": 15,
+      "false_pass": 0,
+      "false_fail": 2,
+      "id0_recall": 1.0
+    },
+    {
+      "mode": "B count-only archived",
+      "accuracy": 0.9875,
+      "coverage": 1.0,
+      "pass_release": 0.975,
+      "pass_review": 0,
+      "false_pass": 0,
+      "false_fail": 1,
+      "id0_recall": 1.0
+    },
+    {
+      "mode": "C archived caliper B",
+      "accuracy": "0.5",
+      "coverage": "0.55",
+      "pass_release": "0.0",
+      "pass_review": 36,
+      "false_pass": "0",
+      "false_fail": "4",
+      "id0_recall": 1.0
+    },
+    {
+      "mode": "C archived caliper C",
+      "accuracy": "0.775",
+      "coverage": "0.8",
+      "pass_release": "0.55",
+      "pass_review": 16,
+      "false_pass": "0",
+      "false_fail": "2",
+      "id0_recall": 1.0
+    },
+    {
+      "mode": "D Oracle",
+      "accuracy": "NOT_RUN",
+      "coverage": "NOT_RUN",
+      "pass_release": "NOT_RUN",
+      "pass_review": "NOT_RUN",
+      "false_pass": "NOT_RUN",
+      "false_fail": "NOT_RUN",
+      "id0_recall": "NOT_RUN"
+    }
+  ],
+  "oracle": "NOT_RUN: no verified per-object physical sizes/endpoints",
+  "archived_yolo_correct_pass_to_review": 15,
+  "archived_yolo_false_pass_corrected": 0,
+  "visuals": [
+    "A005.jpg",
+    "A088.jpg",
+    "H018.jpg",
+    "H039.jpg",
+    "H059.jpg",
+    "E05.jpg"
+  ]
+}

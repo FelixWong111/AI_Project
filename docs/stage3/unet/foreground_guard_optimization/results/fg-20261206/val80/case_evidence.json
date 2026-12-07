@@ -1,0 +1,1654 @@
+[
+  {
+    "image_id": "A067.jpg",
+    "source": "datasets/mechanical_components_v2/public/validation/images/A067.jpg",
+    "image_sha256": "57a636e1a1c32a4aa0fe5c2f4531d1cf582b0f6eb2b399467fac029ba2dc1d14",
+    "status": "REVIEW",
+    "objects": [
+      {
+        "detection_id": 0,
+        "class_id": 1,
+        "xmin": 798.4694213867188,
+        "ymin": 2419.190673828125,
+        "xmax": 1967.4654541015625,
+        "ymax": 2865.235107421875,
+        "score": 0.7838824987411499
+      },
+      {
+        "detection_id": 1,
+        "class_id": 3,
+        "xmin": 2025.2042236328125,
+        "ymin": 445.112060546875,
+        "xmax": 2480.40380859375,
+        "ymax": 1043.970947265625,
+        "score": 0.7637031078338623
+      },
+      {
+        "detection_id": 2,
+        "class_id": 5,
+        "xmin": 1169.7462158203125,
+        "ymin": 1363.95458984375,
+        "xmax": 1849.6605224609375,
+        "ymax": 2008.648681640625,
+        "score": 0.7572497129440308
+      },
+      {
+        "detection_id": 3,
+        "class_id": 2,
+        "xmin": 361.57391357421875,
+        "ymin": 1510.7821044921875,
+        "xmax": 860.8885498046875,
+        "ymax": 2152.54736328125,
+        "score": 0.6729872822761536
+      },
+      {
+        "detection_id": 4,
+        "class_id": 4,
+        "xmin": 2277.578369140625,
+        "ymin": 1617.9686279296875,
+        "xmax": 2672.303466796875,
+        "ymax": 1983.411376953125,
+        "score": 0.6491667032241821
+      }
+    ],
+    "reasons": [
+      "object 2: INNER_HOLE_NOT_UNAMBIGUOUS []",
+      "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "foreground": "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "target_id": 2,
+    "mask_quality": "DEVELOPMENT_QUALITY_ENVELOPE:metal_foreground_fraction",
+    "quality_features": {
+      "outer_box_fraction": 0.4583987225012254,
+      "hole_outer_fraction": 0.13791164218918744,
+      "metal_foreground_fraction": 0.14750213290359276,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": {
+      "outer_diameter": 14.999340057373047,
+      "inner_diameter": 5.091130256652833,
+      "local_intervals": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.006135211742166,
+            5.1761253015635
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            14.892660030401773,
+            15.10602008434432
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    },
+    "c5_status": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 1634,
+      "explained_pixels": 1556,
+      "outside_box_px": 0,
+      "hole_residual_px": 62,
+      "retained_original_components": [
+        8
+      ],
+      "remaining_components": [
+        [
+          365,
+          395,
+          29,
+          7,
+          50
+        ]
+      ],
+      "regions": [
+        {
+          "component": 4,
+          "box": [
+            401,
+            374,
+            39,
+            70
+          ],
+          "original_px": 1062,
+          "explained_px": 1053,
+          "remaining_px": 9,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 8,
+          "box": [
+            365,
+            393,
+            29,
+            9
+          ],
+          "original_px": 98,
+          "explained_px": 48,
+          "remaining_px": 50,
+          "nonlocal_or_protected_px": 50
+        },
+        {
+          "component": 14,
+          "box": [
+            418,
+            436,
+            17,
+            25
+          ],
+          "original_px": 174,
+          "explained_px": 171,
+          "remaining_px": 3,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 17,
+          "box": [
+            399,
+            461,
+            13,
+            14
+          ],
+          "original_px": 99,
+          "explained_px": 98,
+          "remaining_px": 1,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    },
+    "original_residual_regions": [
+      {
+        "xmin": 401,
+        "ymin": 374,
+        "xmax": 440,
+        "ymax": 444,
+        "area_pixels": 1062,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 365,
+        "ymin": 393,
+        "xmax": 394,
+        "ymax": 402,
+        "area_pixels": 98,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 418,
+        "ymin": 436,
+        "xmax": 435,
+        "ymax": 461,
+        "area_pixels": 174,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 399,
+        "ymin": 461,
+        "xmax": 412,
+        "ymax": 475,
+        "area_pixels": 99,
+        "reason": "UNMATCHED_FOREGROUND"
+      }
+    ]
+  },
+  {
+    "image_id": "A088.jpg",
+    "source": "datasets/mechanical_components_v2/public/validation/images/A088.jpg",
+    "image_sha256": "a54ad3e60457ff7d0f0d5478266278e689316b9762e73db03003544cbbdf9593",
+    "status": "REVIEW",
+    "objects": [
+      {
+        "detection_id": 0,
+        "class_id": 2,
+        "xmin": 1846.0313720703125,
+        "ymin": 690.0142822265625,
+        "xmax": 2593.23388671875,
+        "ymax": 1240.8291015625,
+        "score": 0.7745830416679382
+      },
+      {
+        "detection_id": 1,
+        "class_id": 1,
+        "xmin": 812.3018188476562,
+        "ymin": 236.70982360839844,
+        "xmax": 1257.603759765625,
+        "ymax": 1415.431640625,
+        "score": 0.7369171380996704
+      },
+      {
+        "detection_id": 2,
+        "class_id": 5,
+        "xmin": 623.3838500976562,
+        "ymin": 2630.25146484375,
+        "xmax": 1451.921142578125,
+        "ymax": 3282.427978515625,
+        "score": 0.7336165904998779
+      },
+      {
+        "detection_id": 3,
+        "class_id": 4,
+        "xmin": 2176.826416015625,
+        "ymin": 2612.563720703125,
+        "xmax": 2570.246337890625,
+        "ymax": 2989.904296875,
+        "score": 0.7017481923103333
+      },
+      {
+        "detection_id": 4,
+        "class_id": 3,
+        "xmin": 1781.592529296875,
+        "ymin": 1836.6522216796875,
+        "xmax": 2371.947998046875,
+        "ymax": 2269.92626953125,
+        "score": 0.6782355904579163
+      }
+    ],
+    "reasons": [
+      "object 2: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "foreground": "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "target_id": 2,
+    "mask_quality": "DEVELOPMENT_QUALITY_ENVELOPE:hole_outer_fraction",
+    "quality_features": {
+      "outer_box_fraction": 0.3955658114580784,
+      "hole_outer_fraction": 0.11862733631196051,
+      "metal_foreground_fraction": 0.4034767492394611,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": {
+      "outer_diameter": 15.354455947875977,
+      "inner_diameter": 4.938634395599366,
+      "local_intervals": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.843368127687331,
+            5.033900663511401
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            15.236999160303792,
+            15.47191273544816
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    },
+    "c5_status": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 4793,
+      "explained_pixels": 4642,
+      "outside_box_px": 0,
+      "hole_residual_px": 45,
+      "retained_original_components": [
+        1,
+        5
+      ],
+      "remaining_components": [],
+      "regions": [
+        {
+          "component": 1,
+          "box": [
+            194,
+            674,
+            128,
+            107
+          ],
+          "original_px": 4504,
+          "explained_px": 4364,
+          "remaining_px": 140,
+          "nonlocal_or_protected_px": 35
+        },
+        {
+          "component": 5,
+          "box": [
+            253,
+            712,
+            9,
+            5
+          ],
+          "original_px": 35,
+          "explained_px": 25,
+          "remaining_px": 10,
+          "nonlocal_or_protected_px": 10
+        },
+        {
+          "component": 11,
+          "box": [
+            243,
+            794,
+            38,
+            11
+          ],
+          "original_px": 161,
+          "explained_px": 160,
+          "remaining_px": 1,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    },
+    "original_residual_regions": [
+      {
+        "xmin": 194,
+        "ymin": 674,
+        "xmax": 322,
+        "ymax": 781,
+        "area_pixels": 4504,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 253,
+        "ymin": 712,
+        "xmax": 262,
+        "ymax": 717,
+        "area_pixels": 35,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 243,
+        "ymin": 794,
+        "xmax": 281,
+        "ymax": 805,
+        "area_pixels": 161,
+        "reason": "UNMATCHED_FOREGROUND"
+      }
+    ]
+  },
+  {
+    "image_id": "A091.jpg",
+    "source": "datasets/mechanical_components_v2/public/validation/images/A091.jpg",
+    "image_sha256": "a111a6ac174d4b0d359313f3d0d2eabff87eb022ad269dd76f07359301769710",
+    "status": "REVIEW",
+    "objects": [
+      {
+        "detection_id": 0,
+        "class_id": 5,
+        "xmin": 699.6141967773438,
+        "ymin": 1697.1014404296875,
+        "xmax": 1383.297607421875,
+        "ymax": 2326.573486328125,
+        "score": 0.8372433185577393
+      },
+      {
+        "detection_id": 1,
+        "class_id": 2,
+        "xmin": 462.2563171386719,
+        "ymin": 1026.13134765625,
+        "xmax": 1024.0560302734375,
+        "ymax": 1650.40380859375,
+        "score": 0.7852043509483337
+      },
+      {
+        "detection_id": 2,
+        "class_id": 3,
+        "xmin": 1768.62109375,
+        "ymin": 1845.5775146484375,
+        "xmax": 2319.668701171875,
+        "ymax": 2264.18798828125,
+        "score": 0.7065557837486267
+      },
+      {
+        "detection_id": 3,
+        "class_id": 1,
+        "xmin": 739.83984375,
+        "ymin": 2418.1396484375,
+        "xmax": 1916.3358154296875,
+        "ymax": 2843.154541015625,
+        "score": 0.6929768919944763
+      },
+      {
+        "detection_id": 4,
+        "class_id": 4,
+        "xmin": 2144.98193359375,
+        "ymin": 2617.172607421875,
+        "xmax": 2554.958740234375,
+        "ymax": 2981.692138671875,
+        "score": 0.6919230222702026
+      }
+    ],
+    "reasons": [
+      "object 0: INNER_HOLE_NOT_UNAMBIGUOUS []",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "foreground": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "target_id": 0,
+    "mask_quality": "DEVELOPMENT_QUALITY_ENVELOPE:metal_foreground_fraction",
+    "quality_features": {
+      "outer_box_fraction": 0.48047029108801914,
+      "hole_outer_fraction": 0.13993954781767623,
+      "metal_foreground_fraction": 0.19070882108950132,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": {
+      "outer_diameter": 15.203767776489258,
+      "inner_diameter": 5.200073242187501,
+      "local_intervals": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.08593519779369,
+            5.314211286581312
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            15.10620898109527,
+            15.301326571883246
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    },
+    "c5_status": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 2151,
+      "explained_pixels": 2069,
+      "outside_box_px": 0,
+      "hole_residual_px": 72,
+      "retained_original_components": [
+        6
+      ],
+      "remaining_components": [
+        [
+          240,
+          479,
+          28,
+          9,
+          50
+        ]
+      ],
+      "regions": [
+        {
+          "component": 3,
+          "box": [
+            250,
+            455,
+            18,
+            9
+          ],
+          "original_px": 74,
+          "explained_px": 74,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 4,
+          "box": [
+            264,
+            459,
+            19,
+            14
+          ],
+          "original_px": 118,
+          "explained_px": 118,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 6,
+          "box": [
+            235,
+            477,
+            33,
+            16
+          ],
+          "original_px": 119,
+          "explained_px": 63,
+          "remaining_px": 56,
+          "nonlocal_or_protected_px": 56
+        },
+        {
+          "component": 11,
+          "box": [
+            218,
+            492,
+            8,
+            5
+          ],
+          "original_px": 30,
+          "explained_px": 30,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 13,
+          "box": [
+            211,
+            498,
+            8,
+            8
+          ],
+          "original_px": 31,
+          "explained_px": 31,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 14,
+          "box": [
+            194,
+            506,
+            9,
+            4
+          ],
+          "original_px": 31,
+          "explained_px": 28,
+          "remaining_px": 3,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 15,
+          "box": [
+            213,
+            507,
+            35,
+            43
+          ],
+          "original_px": 465,
+          "explained_px": 464,
+          "remaining_px": 1,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 18,
+          "box": [
+            309,
+            515,
+            12,
+            12
+          ],
+          "original_px": 64,
+          "explained_px": 61,
+          "remaining_px": 3,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 19,
+          "box": [
+            200,
+            519,
+            8,
+            11
+          ],
+          "original_px": 45,
+          "explained_px": 45,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 20,
+          "box": [
+            241,
+            525,
+            61,
+            39
+          ],
+          "original_px": 915,
+          "explained_px": 915,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 21,
+          "box": [
+            204,
+            533,
+            13,
+            10
+          ],
+          "original_px": 63,
+          "explained_px": 62,
+          "remaining_px": 1,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 24,
+          "box": [
+            237,
+            556,
+            12,
+            10
+          ],
+          "original_px": 46,
+          "explained_px": 46,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    },
+    "original_residual_regions": [
+      {
+        "xmin": 250,
+        "ymin": 455,
+        "xmax": 268,
+        "ymax": 464,
+        "area_pixels": 74,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 264,
+        "ymin": 459,
+        "xmax": 283,
+        "ymax": 473,
+        "area_pixels": 118,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 235,
+        "ymin": 477,
+        "xmax": 268,
+        "ymax": 493,
+        "area_pixels": 119,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 218,
+        "ymin": 492,
+        "xmax": 226,
+        "ymax": 497,
+        "area_pixels": 30,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 211,
+        "ymin": 498,
+        "xmax": 219,
+        "ymax": 506,
+        "area_pixels": 31,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 194,
+        "ymin": 506,
+        "xmax": 203,
+        "ymax": 510,
+        "area_pixels": 31,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 213,
+        "ymin": 507,
+        "xmax": 248,
+        "ymax": 550,
+        "area_pixels": 465,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 309,
+        "ymin": 515,
+        "xmax": 321,
+        "ymax": 527,
+        "area_pixels": 64,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 200,
+        "ymin": 519,
+        "xmax": 208,
+        "ymax": 530,
+        "area_pixels": 45,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 241,
+        "ymin": 525,
+        "xmax": 302,
+        "ymax": 564,
+        "area_pixels": 915,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 204,
+        "ymin": 533,
+        "xmax": 217,
+        "ymax": 543,
+        "area_pixels": 63,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 237,
+        "ymin": 556,
+        "xmax": 249,
+        "ymax": 566,
+        "area_pixels": 46,
+        "reason": "UNMATCHED_FOREGROUND"
+      }
+    ]
+  },
+  {
+    "image_id": "A136.jpg",
+    "source": "datasets/mechanical_components_v2/public/validation/images/A136.jpg",
+    "image_sha256": "ad65b4d49c253a32bbf822f6c2b8cf4b57413e6806945ce63b85c51c748fea56",
+    "status": "REVIEW",
+    "objects": [
+      {
+        "detection_id": 0,
+        "class_id": 1,
+        "xmin": 246.74136352539062,
+        "ymin": 1843.2890625,
+        "xmax": 1068.646484375,
+        "ymax": 2865.729248046875,
+        "score": 0.843879759311676
+      },
+      {
+        "detection_id": 1,
+        "class_id": 5,
+        "xmin": 1000.775390625,
+        "ymin": 1469.080078125,
+        "xmax": 1648.4705810546875,
+        "ymax": 2075.984375,
+        "score": 0.7828872799873352
+      },
+      {
+        "detection_id": 2,
+        "class_id": 3,
+        "xmin": 2110.427734375,
+        "ymin": 1419.5128173828125,
+        "xmax": 2715.61083984375,
+        "ymax": 1876.60205078125,
+        "score": 0.7611145973205566
+      },
+      {
+        "detection_id": 3,
+        "class_id": 2,
+        "xmin": 1349.2138671875,
+        "ymin": 459.6708984375,
+        "xmax": 1892.172119140625,
+        "ymax": 1076.6983642578125,
+        "score": 0.7591798901557922
+      },
+      {
+        "detection_id": 4,
+        "class_id": 4,
+        "xmin": 1339.9298095703125,
+        "ymin": 2296.179931640625,
+        "xmax": 1727.4210205078125,
+        "ymax": 2652.435302734375,
+        "score": 0.512531042098999
+      }
+    ],
+    "reasons": [
+      "object 1: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 1: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "foreground": "object 1: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "target_id": 1,
+    "mask_quality": "DEVELOPMENT_QUALITY_ENVELOPE:metal_foreground_fraction",
+    "quality_features": {
+      "outer_box_fraction": 0.5129907044146224,
+      "hole_outer_fraction": 0.13566508472559025,
+      "metal_foreground_fraction": 0.07050319188884717,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": {
+      "outer_diameter": 14.717280387878418,
+      "inner_diameter": 5.0853872299194345,
+      "local_intervals": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.004154927838321,
+            5.166619532000548
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            14.488273286420213,
+            14.946287489336623
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    },
+    "c5_status": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 751,
+      "explained_pixels": 751,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [
+        {
+          "component": 1,
+          "box": [
+            282,
+            387,
+            37,
+            22
+          ],
+          "original_px": 342,
+          "explained_px": 342,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 5,
+          "box": [
+            272,
+            409,
+            19,
+            19
+          ],
+          "original_px": 146,
+          "explained_px": 146,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 13,
+          "box": [
+            271,
+            457,
+            12,
+            14
+          ],
+          "original_px": 77,
+          "explained_px": 77,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": true
+    },
+    "original_residual_regions": [
+      {
+        "xmin": 282,
+        "ymin": 387,
+        "xmax": 319,
+        "ymax": 409,
+        "area_pixels": 342,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 272,
+        "ymin": 409,
+        "xmax": 291,
+        "ymax": 428,
+        "area_pixels": 146,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 271,
+        "ymin": 457,
+        "xmax": 283,
+        "ymax": 471,
+        "area_pixels": 77,
+        "reason": "UNMATCHED_FOREGROUND"
+      }
+    ]
+  },
+  {
+    "image_id": "A164.jpg",
+    "source": "datasets/mechanical_components_v2/public/validation/images/A164.jpg",
+    "image_sha256": "e069d5b499662f5b154681099988a6a763860132311adea99200ead5208bef3a",
+    "status": "REVIEW",
+    "objects": [
+      {
+        "detection_id": 0,
+        "class_id": 5,
+        "xmin": 1140.28857421875,
+        "ymin": 1490.1998291015625,
+        "xmax": 1760.1356201171875,
+        "ymax": 2107.537841796875,
+        "score": 0.8183780312538147
+      },
+      {
+        "detection_id": 1,
+        "class_id": 3,
+        "xmin": 373.5226135253906,
+        "ymin": 1706.097900390625,
+        "xmax": 951.344970703125,
+        "ymax": 2146.5048828125,
+        "score": 0.7891407012939453
+      },
+      {
+        "detection_id": 2,
+        "class_id": 2,
+        "xmin": 1407.6240234375,
+        "ymin": 2098.250244140625,
+        "xmax": 1885.4842529296875,
+        "ymax": 2703.180419921875,
+        "score": 0.7889429330825806
+      },
+      {
+        "detection_id": 3,
+        "class_id": 1,
+        "xmin": 2020.0797119140625,
+        "ymin": 1765.7996826171875,
+        "xmax": 2433.68701171875,
+        "ymax": 2886.884033203125,
+        "score": 0.7194566130638123
+      },
+      {
+        "detection_id": 4,
+        "class_id": 4,
+        "xmin": 486.498779296875,
+        "ymin": 1059.58203125,
+        "xmax": 841.5850219726562,
+        "ymax": 1401.0274658203125,
+        "score": 0.7045861482620239
+      }
+    ],
+    "reasons": [
+      "object 0: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "foreground": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "target_id": 0,
+    "mask_quality": "DEVELOPMENT_QUALITY_ENVELOPE:metal_foreground_fraction",
+    "quality_features": {
+      "outer_box_fraction": 0.5296178646695634,
+      "hole_outer_fraction": 0.1388328292073956,
+      "metal_foreground_fraction": 0.02058851179843941,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": {
+      "outer_diameter": 15.012882232666016,
+      "inner_diameter": 5.128672122955323,
+      "local_intervals": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.045383253304299,
+            5.211960992606348
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            14.878997765273649,
+            15.146766700058382
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    },
+    "c5_status": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 273,
+      "explained_pixels": 219,
+      "outside_box_px": 9,
+      "hole_residual_px": 37,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [
+        {
+          "component": 15,
+          "box": [
+            336,
+            506,
+            18,
+            7
+          ],
+          "original_px": 53,
+          "explained_px": 48,
+          "remaining_px": 5,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": true
+    },
+    "original_residual_regions": [
+      {
+        "xmin": 336,
+        "ymin": 506,
+        "xmax": 354,
+        "ymax": 513,
+        "area_pixels": 53,
+        "reason": "UNMATCHED_FOREGROUND"
+      }
+    ]
+  },
+  {
+    "image_id": "A165.jpg",
+    "source": "datasets/mechanical_components_v2/public/validation/images/A165.jpg",
+    "image_sha256": "aaa4556d2dc8df336688fe273fb196e1434a66d13ba6a55a6836868c781dc436",
+    "status": "REVIEW",
+    "objects": [
+      {
+        "detection_id": 0,
+        "class_id": 5,
+        "xmin": 1143.52587890625,
+        "ymin": 1479.0736083984375,
+        "xmax": 1736.7010498046875,
+        "ymax": 2105.1318359375,
+        "score": 0.8277862668037415
+      },
+      {
+        "detection_id": 1,
+        "class_id": 2,
+        "xmin": 1391.483642578125,
+        "ymin": 2091.80908203125,
+        "xmax": 1885.6044921875,
+        "ymax": 2710.0634765625,
+        "score": 0.7959703207015991
+      },
+      {
+        "detection_id": 2,
+        "class_id": 1,
+        "xmin": 2010.6138916015625,
+        "ymin": 1766.3780517578125,
+        "xmax": 2415.693359375,
+        "ymax": 2885.978271484375,
+        "score": 0.7415966987609863
+      },
+      {
+        "detection_id": 3,
+        "class_id": 3,
+        "xmin": 720.896240234375,
+        "ymin": 890.095458984375,
+        "xmax": 1368.2904052734375,
+        "ymax": 1336.22607421875,
+        "score": 0.7345933318138123
+      },
+      {
+        "detection_id": 4,
+        "class_id": 4,
+        "xmin": 1781.0626220703125,
+        "ymin": 970.9354248046875,
+        "xmax": 2147.152587890625,
+        "ymax": 1336.0439453125,
+        "score": 0.5238879919052124
+      }
+    ],
+    "reasons": [
+      "object 0: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "foreground": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "target_id": 0,
+    "mask_quality": "DEVELOPMENT_QUALITY_ENVELOPE:metal_foreground_fraction",
+    "quality_features": {
+      "outer_box_fraction": 0.5481252591961209,
+      "hole_outer_fraction": 0.13819496642152168,
+      "metal_foreground_fraction": 0.01879382889200561,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": {
+      "outer_diameter": 15.004633903503418,
+      "inner_diameter": 5.160342693328858,
+      "local_intervals": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.070871174969446,
+            5.24981421168827
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            14.881079526455325,
+            15.12818828055151
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    },
+    "c5_status": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 242,
+      "explained_pixels": 201,
+      "outside_box_px": 9,
+      "hole_residual_px": 18,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [
+        {
+          "component": 11,
+          "box": [
+            331,
+            506,
+            27,
+            8
+          ],
+          "original_px": 83,
+          "explained_px": 70,
+          "remaining_px": 13,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": true
+    },
+    "original_residual_regions": [
+      {
+        "xmin": 331,
+        "ymin": 506,
+        "xmax": 358,
+        "ymax": 514,
+        "area_pixels": 83,
+        "reason": "UNMATCHED_FOREGROUND"
+      }
+    ]
+  },
+  {
+    "image_id": "A207.jpg",
+    "source": "datasets/mechanical_components_v2/public/validation/images/A207.jpg",
+    "image_sha256": "7ce00cb01958e9891bf6e5783944984df8027324b0d18aa78039ba0d7564d1a6",
+    "status": "REVIEW",
+    "objects": [
+      {
+        "detection_id": 0,
+        "class_id": 5,
+        "xmin": 888.9930419921875,
+        "ymin": 1246.4796142578125,
+        "xmax": 1510.1156005859375,
+        "ymax": 1852.1649169921875,
+        "score": 0.8199048638343811
+      },
+      {
+        "detection_id": 1,
+        "class_id": 1,
+        "xmin": 292.5348815917969,
+        "ymin": 2658.752197265625,
+        "xmax": 1178.1883544921875,
+        "ymax": 3728.940673828125,
+        "score": 0.7865065932273865
+      },
+      {
+        "detection_id": 2,
+        "class_id": 2,
+        "xmin": 307.7448425292969,
+        "ymin": 845.1791381835938,
+        "xmax": 822.7282104492188,
+        "ymax": 1499.715576171875,
+        "score": 0.782780647277832
+      },
+      {
+        "detection_id": 3,
+        "class_id": 3,
+        "xmin": 1755.7720947265625,
+        "ymin": 2063.220703125,
+        "xmax": 2371.63330078125,
+        "ymax": 2577.094482421875,
+        "score": 0.752348005771637
+      },
+      {
+        "detection_id": 4,
+        "class_id": 4,
+        "xmin": 953.4569091796875,
+        "ymin": 1987.546875,
+        "xmax": 1316.2392578125,
+        "ymax": 2331.95361328125,
+        "score": 0.6866600513458252
+      }
+    ],
+    "reasons": [
+      "object 0: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "foreground": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "target_id": 0,
+    "mask_quality": "PASS",
+    "quality_features": {
+      "outer_box_fraction": 0.5636025835329352,
+      "hole_outer_fraction": 0.1370419280290525,
+      "metal_foreground_fraction": 0.4259325681492109,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": {
+      "outer_diameter": 15.398829460144043,
+      "inner_diameter": 5.359486103057862,
+      "local_intervals": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.268846291195685,
+            5.450125914920039
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            15.277797955593991,
+            15.519860964694095
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    },
+    "c5_status": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 4764,
+      "explained_pixels": 4750,
+      "outside_box_px": 0,
+      "hole_residual_px": 14,
+      "retained_original_components": [
+        1
+      ],
+      "remaining_components": [],
+      "regions": [
+        {
+          "component": 1,
+          "box": [
+            238,
+            330,
+            97,
+            98
+          ],
+          "original_px": 4288,
+          "explained_px": 4274,
+          "remaining_px": 14,
+          "nonlocal_or_protected_px": 14
+        },
+        {
+          "component": 2,
+          "box": [
+            338,
+            351,
+            23,
+            32
+          ],
+          "original_px": 206,
+          "explained_px": 206,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 4,
+          "box": [
+            330,
+            382,
+            7,
+            7
+          ],
+          "original_px": 31,
+          "explained_px": 31,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    },
+    "original_residual_regions": [
+      {
+        "xmin": 238,
+        "ymin": 330,
+        "xmax": 335,
+        "ymax": 428,
+        "area_pixels": 4288,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 338,
+        "ymin": 351,
+        "xmax": 361,
+        "ymax": 383,
+        "area_pixels": 206,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 330,
+        "ymin": 382,
+        "xmax": 337,
+        "ymax": 389,
+        "area_pixels": 31,
+        "reason": "UNMATCHED_FOREGROUND"
+      }
+    ]
+  },
+  {
+    "image_id": "A208.jpg",
+    "source": "datasets/mechanical_components_v2/public/validation/images/A208.jpg",
+    "image_sha256": "195096909aea1cee46cd6f288bb4dece9ce24b517bd101ca3e4270dec2757427",
+    "status": "REVIEW",
+    "objects": [
+      {
+        "detection_id": 0,
+        "class_id": 5,
+        "xmin": 882.9720458984375,
+        "ymin": 1254.351318359375,
+        "xmax": 1508.48486328125,
+        "ymax": 1854.9156494140625,
+        "score": 0.8368164300918579
+      },
+      {
+        "detection_id": 1,
+        "class_id": 1,
+        "xmin": 295.3761291503906,
+        "ymin": 2662.00439453125,
+        "xmax": 1173.0272216796875,
+        "ymax": 3740.599853515625,
+        "score": 0.7965953350067139
+      },
+      {
+        "detection_id": 2,
+        "class_id": 2,
+        "xmin": 1669.6348876953125,
+        "ymin": 934.3291015625,
+        "xmax": 2252.37255859375,
+        "ymax": 1568.613037109375,
+        "score": 0.779848575592041
+      },
+      {
+        "detection_id": 3,
+        "class_id": 3,
+        "xmin": 1750.5889892578125,
+        "ymin": 2063.849365234375,
+        "xmax": 2362.2138671875,
+        "ymax": 2581.79052734375,
+        "score": 0.779574453830719
+      },
+      {
+        "detection_id": 4,
+        "class_id": 4,
+        "xmin": 947.3053588867188,
+        "ymin": 1993.52978515625,
+        "xmax": 1312.1573486328125,
+        "ymax": 2335.17138671875,
+        "score": 0.7064895033836365
+      }
+    ],
+    "reasons": [
+      "object 0: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "foreground": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "target_id": 0,
+    "mask_quality": "PASS",
+    "quality_features": {
+      "outer_box_fraction": 0.5634552868392831,
+      "hole_outer_fraction": 0.13539599750552753,
+      "metal_foreground_fraction": 0.449176807444524,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": {
+      "outer_diameter": 15.392155647277832,
+      "inner_diameter": 5.318977355957032,
+      "local_intervals": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.228428521321854,
+            5.40952619059221
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            15.255887766097338,
+            15.528423528458326
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    },
+    "c5_status": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 5024,
+      "explained_pixels": 5020,
+      "outside_box_px": 0,
+      "hole_residual_px": 4,
+      "retained_original_components": [
+        1
+      ],
+      "remaining_components": [],
+      "regions": [
+        {
+          "component": 1,
+          "box": [
+            237,
+            327,
+            102,
+            103
+          ],
+          "original_px": 4554,
+          "explained_px": 4550,
+          "remaining_px": 4,
+          "nonlocal_or_protected_px": 4
+        },
+        {
+          "component": 3,
+          "box": [
+            337,
+            366,
+            23,
+            17
+          ],
+          "original_px": 159,
+          "explained_px": 159,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 5,
+          "box": [
+            332,
+            383,
+            10,
+            11
+          ],
+          "original_px": 54,
+          "explained_px": 54,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 15,
+          "box": [
+            266,
+            435,
+            7,
+            9
+          ],
+          "original_px": 32,
+          "explained_px": 32,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    },
+    "original_residual_regions": [
+      {
+        "xmin": 237,
+        "ymin": 327,
+        "xmax": 339,
+        "ymax": 430,
+        "area_pixels": 4554,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 337,
+        "ymin": 366,
+        "xmax": 360,
+        "ymax": 383,
+        "area_pixels": 159,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 332,
+        "ymin": 383,
+        "xmax": 342,
+        "ymax": 394,
+        "area_pixels": 54,
+        "reason": "UNMATCHED_FOREGROUND"
+      },
+      {
+        "xmin": 266,
+        "ymin": 435,
+        "xmax": 273,
+        "ymax": 444,
+        "area_pixels": 32,
+        "reason": "UNMATCHED_FOREGROUND"
+      }
+    ]
+  },
+  {
+    "image_id": "H018.jpg",
+    "source": "datasets/mechanical_components_v2/public/validation/images/H018.jpg",
+    "image_sha256": "feff4a07538b33b3274ede91a805d9e2c2f5de111e21fefe3ecb29484794179f",
+    "status": "REVIEW",
+    "objects": [
+      {
+        "detection_id": 0,
+        "class_id": 3,
+        "xmin": 1261.0577392578125,
+        "ymin": 2209.80615234375,
+        "xmax": 1627.0556640625,
+        "ymax": 2693.89404296875,
+        "score": 0.8978055119514465
+      },
+      {
+        "detection_id": 1,
+        "class_id": 5,
+        "xmin": 1490.8466796875,
+        "ymin": 2245.097900390625,
+        "xmax": 2047.681396484375,
+        "ymax": 2777.7177734375,
+        "score": 0.8631895184516907
+      },
+      {
+        "detection_id": 2,
+        "class_id": 2,
+        "xmin": 1956.05859375,
+        "ymin": 1604.6519775390625,
+        "xmax": 2384.898193359375,
+        "ymax": 2103.94140625,
+        "score": 0.852931797504425
+      },
+      {
+        "detection_id": 3,
+        "class_id": 4,
+        "xmin": 2056.708740234375,
+        "ymin": 2395.9921875,
+        "xmax": 2406.077392578125,
+        "ymax": 2751.82666015625,
+        "score": 0.8252372145652771
+      },
+      {
+        "detection_id": 4,
+        "class_id": 1,
+        "xmin": 1404.52734375,
+        "ymin": 1945.794189453125,
+        "xmax": 2397.4228515625,
+        "ymax": 2335.3251953125,
+        "score": 0.8228902816772461
+      }
+    ],
+    "reasons": [
+      "object 0: SHAFT_EXTERIOR_EDGES_UNSUPPORTED []",
+      "object 1: CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW []",
+      "object 2: BORDERLINE_MEASUREMENT ['thread_major_diameter']",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; object 1: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "foreground": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; object 1: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+    "target_id": 1,
+    "mask_quality": "PEER_INTERSECTION",
+    "quality_features": {
+      "outer_box_fraction": 0.6019497467419183,
+      "hole_outer_fraction": 0.13457348188229232,
+      "metal_foreground_fraction": 0.9688086642599278,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 2673
+    },
+    "c5": {
+      "outer_diameter": 13.952258110046387,
+      "inner_diameter": 4.72049379348755,
+      "local_intervals": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.64809296698163,
+            4.792894619993469
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            13.621367034823752,
+            14.283149185269021
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    },
+    "c5_status": "C5_ACCEPTANCE_EDGE",
+    "explanation": {
+      "total_pixels": 12739,
+      "explained_pixels": 6709,
+      "outside_box_px": 2347,
+      "hole_residual_px": 126,
+      "retained_original_components": [
+        1
+      ],
+      "remaining_components": [
+        [
+          323,
+          568,
+          102,
+          107,
+          5109
+        ],
+        [
+          416,
+          570,
+          79,
+          29,
+          734
+        ],
+        [
+          419,
+          605,
+          23,
+          42,
+          83
+        ]
+      ],
+      "regions": [
+        {
+          "component": 1,
+          "box": [
+            323,
+            568,
+            179,
+            118
+          ],
+          "original_px": 12727,
+          "explained_px": 6697,
+          "remaining_px": 6030,
+          "nonlocal_or_protected_px": 5952
+        }
+      ],
+      "clear": false
+    },
+    "original_residual_regions": [
+      {
+        "xmin": 323,
+        "ymin": 568,
+        "xmax": 502,
+        "ymax": 686,
+        "area_pixels": 12727,
+        "reason": "UNMATCHED_FOREGROUND"
+      }
+    ]
+  }
+]

@@ -1,0 +1,397 @@
+{
+  "status": "NOT_FIT_FOR_DEPLOYMENT",
+  "fit_image_ids": [
+    "D_2026_11_25_21_30_IMG_3342.png",
+    "D_2026_11_25_21_31_IMG_3353.png",
+    "D_2026_11_25_21_33_IMG_3362.png",
+    "D_2026_11_25_21_34_IMG_3374.png",
+    "D_2026_11_25_21_36_IMG_3382.png",
+    "D_2026_11_25_21_38_IMG_3404.png",
+    "D_2026_11_25_21_47_IMG_3444.png",
+    "D_2026_11_25_21_48_IMG_3450.png",
+    "D_2026_11_25_21_48_IMG_3451.png",
+    "D_2026_11_25_21_48_IMG_3452.png",
+    "D_2026_11_25_21_48_IMG_3455.png",
+    "D_2026_11_25_21_48_IMG_3457.png",
+    "D_2026_11_25_21_48_IMG_3459.png",
+    "D_2026_11_25_21_48_IMG_3462.png",
+    "D_2026_11_25_21_48_IMG_3464.png",
+    "D_2026_11_25_21_49_IMG_3472.png",
+    "D_2026_11_25_21_49_IMG_3474.png",
+    "D_2026_11_25_21_49_IMG_3478.png",
+    "D_2026_11_25_21_49_IMG_3480.png",
+    "D_2026_11_25_21_51_IMG_3489.png",
+    "D_2026_11_25_21_54_IMG_3508.png",
+    "D_2026_11_25_21_54_IMG_3510.png",
+    "D_2026_11_25_21_54_IMG_3512.png",
+    "D_2026_11_25_21_54_IMG_3513.png",
+    "D_2026_11_25_21_55_IMG_3515.png",
+    "D_2026_11_25_21_55_IMG_3516.png",
+    "D_2026_11_25_21_55_IMG_3517.png",
+    "D_2026_11_25_21_55_IMG_3518.png",
+    "D_2026_11_25_21_55_IMG_3521.png",
+    "D_2026_11_25_21_55_IMG_3523.png",
+    "D_2026_11_25_21_55_IMG_3524.png",
+    "D_2026_11_25_21_55_IMG_3525.png"
+  ],
+  "config_sha256": "d58d9965f0c99c7d1ddf9fdb322eba5c944f89bf8cf3b0f24961f41d25c4ba55",
+  "weights_sha256": "961a7b5211e2f812437af57a0b08f024a65fda2e09c0b3c38b49080577c93520",
+  "fit_source_sha256": "d8388b462c7c8fc89cb0057a6cd6064a1ed4c85bf89f5f1bdd9f52501520b182",
+  "polygon_manifest_sha256": "0c360667dbce3beeaa1918ed55b2469990521237ed0b5f08b1ed1fab4298a281",
+  "descriptive_full_development_coefficients": [
+    {
+      "method": "C0",
+      "cid": "1",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "method": "C0",
+      "cid": "1",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "method": "C0",
+      "cid": "2",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "method": "C0",
+      "cid": "2",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "method": "C0",
+      "cid": "3",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "method": "C0",
+      "cid": "3",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "method": "C0",
+      "cid": "5",
+      "dimension": "outer_diameter",
+      "coeff": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "method": "C0",
+      "cid": "5",
+      "dimension": "inner_diameter",
+      "coeff": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "method": "C1",
+      "cid": "1",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0,
+        0.8628497608171912
+      ]
+    },
+    {
+      "method": "C1",
+      "cid": "1",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0,
+        0.05757153091546341
+      ]
+    },
+    {
+      "method": "C1",
+      "cid": "2",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0,
+        0.8628497608171912
+      ]
+    },
+    {
+      "method": "C1",
+      "cid": "2",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0,
+        0.05757153091546341
+      ]
+    },
+    {
+      "method": "C1",
+      "cid": "3",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0,
+        0.8628497608171912
+      ]
+    },
+    {
+      "method": "C1",
+      "cid": "3",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0,
+        0.05757153091546341
+      ]
+    },
+    {
+      "method": "C1",
+      "cid": "5",
+      "dimension": "outer_diameter",
+      "coeff": [
+        1.0,
+        0.6560049057006854
+      ]
+    },
+    {
+      "method": "C1",
+      "cid": "5",
+      "dimension": "inner_diameter",
+      "coeff": [
+        1.0,
+        -0.17968177795410067
+      ]
+    },
+    {
+      "method": "C2",
+      "cid": "1",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0,
+        0.8628497608171912
+      ]
+    },
+    {
+      "method": "C2",
+      "cid": "1",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0,
+        0.26624615251139616
+      ]
+    },
+    {
+      "method": "C2",
+      "cid": "2",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0,
+        0.3344369285783628
+      ]
+    },
+    {
+      "method": "C2",
+      "cid": "2",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0,
+        -0.2688812159473706
+      ]
+    },
+    {
+      "method": "C2",
+      "cid": "3",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0,
+        1.0160776459483252
+      ]
+    },
+    {
+      "method": "C2",
+      "cid": "3",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0,
+        0.05757153091546341
+      ]
+    },
+    {
+      "method": "C2",
+      "cid": "5",
+      "dimension": "outer_diameter",
+      "coeff": [
+        1.0,
+        0.6560049057006854
+      ]
+    },
+    {
+      "method": "C2",
+      "cid": "5",
+      "dimension": "inner_diameter",
+      "coeff": [
+        1.0,
+        -0.17968177795410067
+      ]
+    },
+    {
+      "method": "C3",
+      "cid": "1",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0110587278970091,
+        0.580066191299999
+      ]
+    },
+    {
+      "method": "C3",
+      "cid": "1",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        0.6879396953041518,
+        1.3648589792483183
+      ]
+    },
+    {
+      "method": "C3",
+      "cid": "2",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0110587278970091,
+        0.580066191299999
+      ]
+    },
+    {
+      "method": "C3",
+      "cid": "2",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        0.6879396953041518,
+        1.3648589792483183
+      ]
+    },
+    {
+      "method": "C3",
+      "cid": "3",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0110587278970091,
+        0.580066191299999
+      ]
+    },
+    {
+      "method": "C3",
+      "cid": "3",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        0.6879396953041518,
+        1.3648589792483183
+      ]
+    },
+    {
+      "method": "C3",
+      "cid": "5",
+      "dimension": "outer_diameter",
+      "coeff": null
+    },
+    {
+      "method": "C3",
+      "cid": "5",
+      "dimension": "inner_diameter",
+      "coeff": null
+    },
+    {
+      "method": "C4",
+      "cid": "1",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0357477892902407,
+        0.0
+      ]
+    },
+    {
+      "method": "C4",
+      "cid": "1",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0146030629006775,
+        0.0
+      ]
+    },
+    {
+      "method": "C4",
+      "cid": "2",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0357477892902407,
+        0.0
+      ]
+    },
+    {
+      "method": "C4",
+      "cid": "2",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0146030629006775,
+        0.0
+      ]
+    },
+    {
+      "method": "C4",
+      "cid": "3",
+      "dimension": "underhead_length",
+      "coeff": [
+        1.0357477892902407,
+        0.0
+      ]
+    },
+    {
+      "method": "C4",
+      "cid": "3",
+      "dimension": "thread_major_diameter",
+      "coeff": [
+        1.0146030629006775,
+        0.0
+      ]
+    },
+    {
+      "method": "C4",
+      "cid": "5",
+      "dimension": "outer_diameter",
+      "coeff": [
+        1.0457337653413865,
+        0.0
+      ]
+    },
+    {
+      "method": "C4",
+      "cid": "5",
+      "dimension": "inner_diameter",
+      "coeff": [
+        0.9653102669899786,
+        0.0
+      ]
+    }
+  ]
+}

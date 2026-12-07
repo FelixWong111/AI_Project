@@ -1,0 +1,42 @@
+{
+  "software_tests": 11,
+  "failures": 0,
+  "command": [
+    "C:\\Users\\王以乐\\Desktop\\大三上\\ai\\Project\\.venv311\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_benchmark_live.py",
+    "-v"
+  ],
+  "cli_help": "PASS",
+  "real_camera_retest": "NOT_RUN",
+  "original_run": "results\\live_benchmark\\20261126T084556Z-4c0c8255",
+  "original_run_files_sha256": {
+    "capture_events.csv": "ee4457d350c2eac20d1da88ae9d358c6166233c444c779b7d1d4205b337b7528",
+    "frame_latency.csv": "5c65c0bb456a43516df84ece7081ab92ee356f15575215a2207ba9e71cc6601a",
+    "report.md": "74493b1473d1c1aff7361367366e22bb418f7c963621fbf9df436cb736a615cd",
+    "run_config.json": "5f1c4d2accaf713fdf278298046880b802159352784c65d0eb86084dc318545a",
+    "summary.csv": "3ffe80e8263349e8e5f4339c0a06161f8b536e9790e918435ac2968a20850e95"
+  },
+  "protected_model_code_config_and_weights_sha256": "PASS: unchanged against formal registry",
+  "modified_files": [
+    "scripts/benchmark_live.py",
+    "tests/test_benchmark_live.py",
+    "docs/live_benchmark.md"
+  ],
+  "cause": "Old script opened/closed FrameProvider separately per model and aborted on first near-black frame; Camo startup transients are plausible, not confirmed as sole hardware cause",
+  "changes": [
+    "One provider for all models; close once in outer finally",
+    "30s bounded readiness; 3 consecutive fresh non-black probes",
+    "Initialization black skips logged, not warmup or measurement",
+    "Existing process/display timing and size guards retained",
+    "Actual read resolution and capture FPS logged",
+    "Chinese run record only"
+  ],
+  "test_fixture_scope": "Temporary directories and synthetic packets only; no fake live performance results",
+  "next_command": "python scripts/benchmark_live.py --camera 0 --frames 100 --warmup 20 --models baseline1 baseline2 baseline3 --init-timeout 30 --ready-frames 3"
+}

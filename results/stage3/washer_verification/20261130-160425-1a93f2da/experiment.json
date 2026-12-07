@@ -1,0 +1,51 @@
+{
+  "command": [
+    "scripts/stage3/evaluate_washer_verification.py",
+    "--split",
+    "train",
+    "--limit",
+    "28",
+    "--modes",
+    "reference",
+    "candidate",
+    "least-squares"
+  ],
+  "split": "train",
+  "modes": [
+    "reference",
+    "candidate",
+    "least-squares"
+  ],
+  "inputs": 28,
+  "git_head": "718fe4f732797c7396bd6b3eb1014bb3eae13016",
+  "protected_sha256": {
+    "config/inspection.json": "9de1a1223fe2dda866c99d5f32f3b13c665b6417f185b2487748c0b98610d0fc",
+    "config/model_registry.json": "c7032745438eb3661b7bb6029e83cd9bbdd073e7d1c778fad930e2478eed7a5a",
+    "config/p06_part_specs_candidate.json": "01f402be54887c14bac7f6b9b86e2d8d30cab3e0c72a69e55c004e73a243002b",
+    "config\\p07.json": "715cf81436b415b11284b2c41a8b0e02efebfdb8d960b8cc3f7ed78ea3b2f287",
+    "models/release/baseline3/best.pt": "1c16259c7b18587d405171c90a749fbc7b594cabfe0bdda09ac71bef82d5867d",
+    "models/release/baseline3/calibration.json": "ab81185188cb002f0b23fa4d292be990d9dcc964b0512f634059caaf9be6f232",
+    "models/release/baseline3/detector.json": "6269179ca8dbb1d1e3c5e00dc65c47c6f75eb8caea5c5520923841470904b9a8",
+    "models/release/baseline3/selection.json": "b6dddfa931b787269ea3c7304e9e8a05f47dd335e1534b54e1bf4e48abc3377c",
+    "models/release/baseline3/size.json": "82c2b143c809f1a20b7e6c3decc8892d6826a6c04d3e9a5b907ef96037cc853b",
+    "models/release/baseline3/training_record.json": "cb43eb4b4546eafead85b249bc9c7c6e7a18115192fdeba8753aebe2c106285e",
+    "p08_object_observations.py": "ecfdb2efa5b890c9d581d41ac8c728cfc05c006423695e55007a61d2bbd9b89d",
+    "src/adapters/baseline3.py": "65804851f56d75bb088adfea4918ea61d6d0fd3c9fd319f0b062afb8490a05d8",
+    "src/evaluator.py": "f8c5330895a577c4cd80bc353aeb81f2e86579a51971a85370acca39a7533248",
+    "src/models/baseline3/candidate.py": "a78dbc752d9b16704c17bad61d7d17ccf8923938d9c30c83346ff2afe8721083",
+    "src/models/baseline3/geometry_repair.py": "7e768a97e6b8efc0a13402e98fdf29a008bbf144f0527cee470a3e72b1a7d042",
+    "src/models/baseline3/inference.py": "a4e1b2eab42e23b7a48c9e855cb407929b7394d4e234c6bfbaf5272e958ac342",
+    "src/models/baseline3/size_candidate.py": "a94e3f6dc3a982f7e2148c91390eaa31736dedcd1d6154870f08d963cad2f754",
+    "src/models/baseline3/size_repaired.py": "be330872842404e59ad3fc25d44cd0a9be409bdf6c09701ace1872ef1b476f88",
+    "src/p06_geometry.py": "148377289fb80d4077d657e0d0456f52709d1815aafdde570cbb474707df0e46",
+    "src/p07_bridge.py": "b83d750583ace0c77760dadb1f4391051d24240d55836acc3c6905804d29279c"
+  },
+  "candidate_sha256": "7c3868da30140946627d1fba7b28ed81573f9228e3b72cd78c02a0f46f98e77b",
+  "settings_sha256": "d9d7cdd3bb3be73f5017723fc2a532849e180a6bb3ceb8515bd9eee24aa5e621",
+  "evaluator": "src.evaluator + p08_object_observations.py",
+  "timing": "within batch adapter with pre/post CUDA synchronization; no decoding, export, GUI or camera",
+  "environment": {
+    "python": "3.11.14 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 18:30:03) [MSC v.1929 64 bit (AMD64)]"
+  },
+  "protected_sha256_after_match": true
+}

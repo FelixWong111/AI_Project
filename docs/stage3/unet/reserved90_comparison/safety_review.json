@@ -1,0 +1,15 @@
+{
+  "status": "NATURAL_HOLE_OCCUPANCY_NOT_EVALUATED",
+  "method": "Visual inspection of all five close-up sheets; GT boxes guided crops and proximity screening. Views include ID5 and all ID0 objects in scenes with a washer subtype recorded.",
+  "candidate_crops_reviewed": 94,
+  "scenes_represented": 86,
+  "ID5_crops": 85,
+  "ID0_candidate_crops": 9,
+  "ID0_candidate_note": "The mixed D47 subtype includes a screw. Crop 25 is the screw, leaving 8 wrong-spec washer apertures in the visible review.",
+  "crops_with_nearby_annotated_ID0": 12,
+  "crops_with_contact_or_overlap_candidate_bbox": 49,
+  "clear_natural_hole_occupancies_found": 0,
+  "contact_or_adjacency_examples": ["H013", "H031", "H072", "H091", "H118", "H126"],
+  "scope": "The frozen ground truth has object boxes and scene labels. It does not include hole masks or explicit verified occupancy labels, so mask overexpansion could not be quantified and absence of every very small occluder cannot be established.",
+  "earlier_controlled_tests": "../semantic_background_subtraction/results/semantic-20261207/controlled_protection.csv"
+}

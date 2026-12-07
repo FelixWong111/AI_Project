@@ -1,0 +1,10 @@
+{
+  "reference_config": "config/improvements/unet_system_ablation.json",
+  "c5_offsets": "docs/stage3/unet/washer_interval_optimization/results/freeze.json",
+  "geometry_shape_gate": "Fit per-class 3-IQR envelopes from paired, accepted development Polygon shape descriptors, one median per frozen split group. No photometric foreground fraction in the mask gate.",
+  "dimension_agreement": "Like-for-like projected mm. Use P95 absolute raw C0 versus original geometry difference on paired allowed development scenes. Also require native local uncertainty overlap after this allowance.",
+  "washer": "Frozen C5 offsets and original v2 bands. No learned washer-specific intervals.",
+  "screw": "Direct Mask dimensions require independent original-image v2 screw_exterior corroboration. Use the corroborated v2 exterior measurement, never an uncalibrated S2 correction.",
+  "evaluation": "One frozen Val80 historical diagnostic. B measures only missing trusted support. C considers both paths on REVIEW frames, keeps reliable traditional evidence when consistent, and retains REVIEW on reliable conflict.",
+  "safety": "No research updates to original PASS or FAIL, detector IDs, class, count, calibration or bands. Restore only same-instance geometry; keep unknown and other independent blockers."
+}

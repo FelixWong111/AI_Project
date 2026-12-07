@@ -1,0 +1,52 @@
+Output: C:\Users\王以乐\AppData\Local\Temp\tmpw9hww3i0\results\live_benchmark\20261126T091005Z-b977b5b8
+baseline1: device=cpu, mode=image_level
+baseline1 TimeoutError: Camera initialization timeout within 30s budget: no 3 consecutive non-black fresh frames; SYNTHETIC read failure
+baseline1 {"model": "baseline1", "requested_frames": 1, "acquired_new_frames": 0, "successful_frames": 0, "failed_frames": 0, "processing_errors": 0, "capture_failures": 0, "capture_timeouts": 0, "coverage": 0.0, "processing_coverage": 0.0, "warmup_acquired": 0, "median_ms": null, "p95_ms": null, "mean_ms": null, "min_ms": null, "max_ms": null, "std_ms": null, "processing_fps": null, "repeated_pixel_hashes": 0, "geometry_measured_frames": 0, "geometry_attempted_frames": 0, "minimum_20_status": "INSUFFICIENT", "requested_protocol_complete": false, "initialization_skipped_black_frames": 0, "initialization_timeouts": 1, "live_median_ms": null, "live_p95_ms": null, "observed_sample_fps": null, "live_minimum_20_status": "NOT_MEASURED", "observed_processing_fps": null, "theoretical_serial_capacity_fps": null, "peak_rss_bytes": null}
+Saved: C:\Users\王以乐\AppData\Local\Temp\tmpw9hww3i0\results\live_benchmark\20261126T091005Z-b977b5b8
+Output: C:\Users\王以乐\AppData\Local\Temp\tmpo6wdvopj\results\live_benchmark\20261126T091005Z-c27fa9ef
+baseline1: device=cpu, mode=image_level
+Saved: C:\Users\王以乐\AppData\Local\Temp\tmpo6wdvopj\results\live_benchmark\20261126T091005Z-c27fa9ef
+Output: C:\Users\王以乐\AppData\Local\Temp\tmpgxj26qcu\results\live_benchmark\20261126T091005Z-78ca46cf
+baseline1: device=cpu, mode=image_level
+baseline1: camera ready; skipped black frames=0, resolutions=[[2, 2]]
+baseline1: warmup 1 fresh camera reads
+baseline1: measure 2 fresh camera reads
+baseline1 {"model": "baseline1", "requested_frames": 2, "acquired_new_frames": 2, "successful_frames": 2, "failed_frames": 0, "processing_errors": 0, "capture_failures": 0, "capture_timeouts": 0, "coverage": 1.0, "processing_coverage": 1.0, "warmup_acquired": 1, "median_ms": 0.014600023860111833, "p95_ms": 0.017750021652318537, "mean_ms": 0.014600023860111833, "min_ms": 0.011100026313215494, "max_ms": 0.01810002140700817, "std_ms": 0.0034999975468963385, "processing_fps": 5927.68213580361, "repeated_pixel_hashes": 0, "geometry_measured_frames": 0, "geometry_attempted_frames": 0, "minimum_20_status": "INSUFFICIENT", "requested_protocol_complete": true, "initialization_skipped_black_frames": 0, "initialization_timeouts": 0, "live_median_ms": null, "live_p95_ms": null, "observed_sample_fps": null, "live_minimum_20_status": "NOT_MEASURED", "observed_processing_fps": 5927.68213580361, "theoretical_serial_capacity_fps": 68493.03874989286, "peak_rss_bytes": 464547840}
+Saved: C:\Users\王以乐\AppData\Local\Temp\tmpgxj26qcu\results\live_benchmark\20261126T091005Z-78ca46cf
+Output: C:\Users\王以乐\AppData\Local\Temp\tmp_2i9w7sm\results\live_benchmark\20261126T091010Z-a86ea51b
+baseline1: device=cpu, mode=image_level
+baseline1: camera ready; skipped black frames=2, resolutions=[[4, 3]]
+baseline1: warmup 1 fresh camera reads
+baseline1: measure 2 fresh camera reads
+baseline1 {"model": "baseline1", "requested_frames": 2, "acquired_new_frames": 2, "successful_frames": 2, "failed_frames": 0, "processing_errors": 0, "capture_failures": 0, "capture_timeouts": 0, "coverage": 1.0, "processing_coverage": 1.0, "warmup_acquired": 1, "median_ms": 0.01930000144056976, "p95_ms": 0.020559984841383994, "mean_ms": 0.01930000144056976, "min_ms": 0.017900019884109497, "max_ms": 0.02069998299703002, "std_ms": 0.0013999815564602613, "processing_fps": 13071.895350995997, "repeated_pixel_hashes": 0, "geometry_measured_frames": 0, "geometry_attempted_frames": 0, "minimum_20_status": "INSUFFICIENT", "requested_protocol_complete": true, "initialization_skipped_black_frames": 2, "initialization_timeouts": 0, "live_median_ms": null, "live_p95_ms": null, "observed_sample_fps": null, "live_minimum_20_status": "NOT_MEASURED", "observed_processing_fps": 13071.895350995997, "theoretical_serial_capacity_fps": 51813.46763518578, "peak_rss_bytes": 465305600}
+baseline2: device=cpu, mode=image_level
+baseline2: camera ready; skipped black frames=0, resolutions=[[4, 3]]
+baseline2: warmup 1 fresh camera reads
+baseline2: measure 2 fresh camera reads
+baseline2 {"model": "baseline2", "requested_frames": 2, "acquired_new_frames": 2, "successful_frames": 2, "failed_frames": 0, "processing_errors": 0, "capture_failures": 0, "capture_timeouts": 0, "coverage": 1.0, "processing_coverage": 1.0, "warmup_acquired": 1, "median_ms": 0.03684998955577612, "p95_ms": 0.04148497246205807, "mean_ms": 0.03684998955577612, "min_ms": 0.03170000854879618, "max_ms": 0.04199997056275606, "std_ms": 0.005149981006979942, "processing_fps": 6882.31243612881, "repeated_pixel_hashes": 0, "geometry_measured_frames": 0, "geometry_attempted_frames": 0, "minimum_20_status": "INSUFFICIENT", "requested_protocol_complete": true, "initialization_skipped_black_frames": 0, "initialization_timeouts": 0, "live_median_ms": null, "live_p95_ms": null, "observed_sample_fps": null, "live_minimum_20_status": "NOT_MEASURED", "observed_processing_fps": 6882.31243612881, "theoretical_serial_capacity_fps": 27137.049753742824, "peak_rss_bytes": 465305600}
+Saved: C:\Users\王以乐\AppData\Local\Temp\tmp_2i9w7sm\results\live_benchmark\20261126T091010Z-a86ea51b
+test_capture_failure_and_interrupt_export_partial_results_and_release (test_benchmark_live.BenchmarkTests.test_capture_failure_and_interrupt_export_partial_results_and_release) ... ok
+test_cli_exports_and_camera_release_in_temporary_workspace (test_benchmark_live.BenchmarkTests.test_cli_exports_and_camera_release_in_temporary_workspace) ... ok
+test_freshness_rejects_old_packet (test_benchmark_live.BenchmarkTests.test_freshness_rejects_old_packet) ... ok
+test_full_size_benchmark_rejects_incompatible_calibration (test_benchmark_live.BenchmarkTests.test_full_size_benchmark_rejects_incompatible_calibration) ... ok
+test_gpu_sync_boundaries_and_complete_infer (test_benchmark_live.BenchmarkTests.test_gpu_sync_boundaries_and_complete_infer) ... ok
+test_minimum_twenty_and_identical_stream_warning (test_benchmark_live.BenchmarkTests.test_minimum_twenty_and_identical_stream_warning) ... ok
+test_persistent_black_times_out_without_inference (test_benchmark_live.BenchmarkTests.test_persistent_black_times_out_without_inference) ... ok
+test_reject_yolo_only_before_environment_or_capture (test_benchmark_live.BenchmarkTests.test_reject_yolo_only_before_environment_or_capture) ... usage: python.exe -m unittest [-h] [--camera CAMERA] [--frames FRAMES]
+                              [--warmup WARMUP]
+                              [--models {baseline1,baseline2,baseline3} [{baseline1,baseline2,baseline3} ...]]
+                              [--config CONFIG]
+                              [--frame-timeout FRAME_TIMEOUT]
+                              [--init-timeout INIT_TIMEOUT]
+                              [--ready-frames READY_FRAMES] [--display]
+                              [--no-display]
+python.exe -m unittest: error: Baseline3 benchmark requires full size verification; no YOLO-only mode
+ok
+test_shared_camera_black_startup_is_not_warmup_or_measured (test_benchmark_live.BenchmarkTests.test_shared_camera_black_startup_is_not_warmup_or_measured) ... ok
+test_size_scope_check_does_not_invent_a_classifier_capability (test_benchmark_live.BenchmarkTests.test_size_scope_check_does_not_invent_a_classifier_capability) ... ok
+test_statistics_include_fail_review_exclude_warmup_errors (test_benchmark_live.BenchmarkTests.test_statistics_include_fail_review_exclude_warmup_errors) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 5.274s
+
+OK

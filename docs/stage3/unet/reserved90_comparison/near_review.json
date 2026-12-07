@@ -1,0 +1,16 @@
+{
+  "audit_sha256": "3c42894ec7af55d573cdb5ea01c6a7fc77e7af267294f41cc3bf4164aae0400a",
+  "pairs_reviewed": 41,
+  "confirmed_leakage": 0,
+  "method": "Side-by-side visual review of all 41 pHash-near pairs. Checked object presence, position and orientation against the whole-layout scene definition in Team Plan lines 73 and 111.",
+  "examples": {
+    "A142/A141/A143": "Nut moved to different position. Several screws stay in place.",
+    "H045/H044": "Nut moves from upper edge to lower-left. The rest of the layout is highly correlated.",
+    "H041/H040": "Nut moves near the washer and its type/pose differs.",
+    "B28/B29": "Washer is replaced by nut; remaining screws stay in place.",
+    "H024/H025": "Same-split near pair. The nut changes from lower-left cluster to near washer.",
+    "H092/H093": "Same-split near pair. One short screw replaces the upper long screw.",
+    "H031/size_special": "Several testcase objects versus a single reference part."
+  },
+  "limitation": "Full layout differs within all reviewed pairs. Several images have strongly correlated sub-layouts and possibly sequential captures. Source data history does not establish independence of every object pose or specimen. Retained the fixed 90-image denominator and all pre-existing scene groups."
+}

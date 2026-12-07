@@ -1,0 +1,4315 @@
+[
+  {
+    "image_id": "A067.jpg",
+    "detection_id": 2,
+    "raw_box": {
+      "detection_id": 2,
+      "class_id": 5,
+      "xmin": 1169.7462158203125,
+      "ymin": 1363.95458984375,
+      "xmax": 1849.6605224609375,
+      "ymax": 2008.648681640625,
+      "score": 0.7572497129440308
+    },
+    "candidate": {
+      "B3_C0_NEW": {
+        "image_id": "A067.jpg",
+        "scene_component": "A067.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C0",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 14.137552261352543,
+        "inner_mm": 5.270812034606935,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ID0_DISTRIBUTION_OVERLAP"
+          ],
+          "local_uncertainty_mm": [
+            0.10055072095038768,
+            0.08799478367533159
+          ]
+        }
+      },
+      "B3_C5_ORIGINAL": {
+        "image_id": "A067.jpg",
+        "scene_component": "A067.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "original",
+        "pred": "PASS",
+        "reason": "WITHIN_DEVELOPMENT_BAND",
+        "outer_mm": 14.999340057373047,
+        "inner_mm": 5.091130256652835,
+        "trace": {
+          "dimensions": [],
+          "uncertainty": {
+            "inner_diameter": {
+              "local_repeatability_interval_mm": [
+                5.006135211742167,
+                5.176125301563502
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "outer_diameter": {
+              "local_repeatability_interval_mm": [
+                14.892660030401773,
+                15.10602008434432
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      "B3_C5_NEW": {
+        "image_id": "A067.jpg",
+        "scene_component": "A067.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 14.999340057373047,
+        "inner_mm": 5.091130256652835,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ID0_DISTRIBUTION_OVERLAP"
+          ],
+          "local_uncertainty_mm": [
+            0.1066800269712743,
+            0.08499504491066719
+          ]
+        }
+      }
+    },
+    "gate": [
+      "NOT_FIT_FROM_DEVELOPMENT",
+      "FROZEN_FOREGROUND_UNRESOLVED"
+    ],
+    "original_size": {
+      "measurement": {
+        "status": "UNMEASURABLE",
+        "reason": "INNER_HOLE_NOT_UNAMBIGUOUS",
+        "class_id": 5,
+        "dimensions": {},
+        "dimension_status": {
+          "outer_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "INNER_HOLE_NOT_UNAMBIGUOUS"
+          },
+          "inner_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "INNER_HOLE_NOT_UNAMBIGUOUS"
+          }
+        },
+        "diagnostics": {
+          "quality_valid_for_rejection": false
+        },
+        "scale_px_per_mm": [
+          35.7584464442507,
+          35.7584464442507
+        ],
+        "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+      },
+      "conclusion": "UNMEASURABLE",
+      "details": [],
+      "provisional": true,
+      "reason": "INNER_HOLE_NOT_UNAMBIGUOUS",
+      "development_acceptance_bands": {
+        "inner_diameter": {
+          "min_mm": 4.669882798768669,
+          "max_mm": 5.629969196569283,
+          "observed_min": 5.036463260650636,
+          "observed_max": 5.247992515563967,
+          "n": 12
+        },
+        "outer_diameter": {
+          "min_mm": 12.810673361568805,
+          "max_mm": 16.245679443993232,
+          "observed_min": 13.816296577453613,
+          "observed_max": 15.143458366394047,
+          "n": 12
+        }
+      },
+      "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+      "quality": {
+        "quality_valid_for_rejection": false,
+        "independent_error_bound_mm": null,
+        "ruler_scale_envelope": 0.07278529454310165
+      },
+      "dimension_evidence": {}
+    },
+    "kept_foreground": {
+      "status": "REVIEW",
+      "background_reference_id": "G01.jpg",
+      "capture_geometry_id": "user-confirmed-fixed-new-collection-20261125",
+      "background_pixel_sha256": "da350a221e50498b6b82cafd8e7ffa62e06e35ff8acab372101ce51c6e493df7",
+      "frame_size": {
+        "width": 756,
+        "height": 1008
+      },
+      "roi": [
+        0,
+        0,
+        756,
+        1008
+      ],
+      "parameters": {
+        "difference_threshold": 40,
+        "minimum_area": 30,
+        "kernel_size": 3,
+        "association_fraction": 0.25,
+        "duplicate_iou": 0.8,
+        "maximum_foreground_fraction": 0.45
+      },
+      "foreground_fraction": 0.032244687998656256,
+      "background_usable": true,
+      "regions": [
+        {
+          "region_id": 0,
+          "component_label": 1,
+          "xmin": 521,
+          "ymin": 136,
+          "xmax": 601,
+          "ymax": 243,
+          "area_pixels": 5021,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 1,
+          "component_label": 5,
+          "xmin": 401,
+          "ymin": 374,
+          "xmax": 440,
+          "ymax": 444,
+          "area_pixels": 1062,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 2,
+          "component_label": 9,
+          "xmin": 365,
+          "ymin": 393,
+          "xmax": 394,
+          "ymax": 402,
+          "area_pixels": 98,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 3,
+          "component_label": 11,
+          "xmin": 103,
+          "ymin": 402,
+          "xmax": 202,
+          "ymax": 522,
+          "area_pixels": 6815,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 4,
+          "component_label": 15,
+          "xmin": 584,
+          "ymin": 415,
+          "xmax": 649,
+          "ymax": 481,
+          "area_pixels": 2456,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 5,
+          "component_label": 17,
+          "xmin": 418,
+          "ymin": 436,
+          "xmax": 435,
+          "ymax": 461,
+          "area_pixels": 174,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 6,
+          "component_label": 20,
+          "xmin": 399,
+          "ymin": 461,
+          "xmax": 412,
+          "ymax": 475,
+          "area_pixels": 99,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 7,
+          "component_label": 22,
+          "xmin": 226,
+          "ymin": 627,
+          "xmax": 468,
+          "ymax": 710,
+          "area_pixels": 8646,
+          "touches_roi_edge": false
+        }
+      ],
+      "associations": [
+        {
+          "region_id": 7,
+          "detection_id": 0,
+          "overlap_pixels": 8646,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 0,
+          "detection_id": 1,
+          "overlap_pixels": 5021,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 1,
+          "detection_id": 2,
+          "overlap_pixels": 1062,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 2,
+          "detection_id": 2,
+          "overlap_pixels": 98,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 5,
+          "detection_id": 2,
+          "overlap_pixels": 174,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 6,
+          "detection_id": 2,
+          "overlap_pixels": 99,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 3,
+          "detection_id": 3,
+          "overlap_pixels": 6815,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 4,
+          "detection_id": 4,
+          "overlap_pixels": 2456,
+          "association_fraction": 1.0
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "region_ids": [
+            0
+          ],
+          "detection_ids": [
+            1
+          ],
+          "class_id": 3,
+          "retained_detection_id": 1,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 1,
+          "region_ids": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "detection_ids": [
+            2
+          ],
+          "class_id": null,
+          "retained_detection_id": null,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ONE_DETECTION_OR_CHAIN_LINKS_MULTIPLE_REGIONS"
+        },
+        {
+          "candidate_id": 2,
+          "region_ids": [
+            3
+          ],
+          "detection_ids": [
+            3
+          ],
+          "class_id": 2,
+          "retained_detection_id": 3,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 3,
+          "region_ids": [
+            4
+          ],
+          "detection_ids": [
+            4
+          ],
+          "class_id": 4,
+          "retained_detection_id": 4,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 4,
+          "region_ids": [
+            7
+          ],
+          "detection_ids": [
+            0
+          ],
+          "class_id": 1,
+          "retained_detection_id": 0,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        }
+      ],
+      "raw_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "proposed_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "counts_complete": false,
+      "suppressed_detection_ids": [],
+      "scope": "foreground candidates and proposed counts; final classification and decision pending",
+      "coordinate_space": "756x1008 foreground diagnostic only; main objects remain original pixels",
+      "illumination_coefficients": [
+        -16.7125186920166,
+        -14.613397598266602,
+        -6.3623504638671875,
+        11.651097297668457,
+        -1.5905475616455078,
+        12.537830352783203
+      ],
+      "background_fit_rms": 5.208139419555664,
+      "reason": "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+      "physical_unknown_validation": false,
+      "original_component_association_complete": false,
+      "resolution_method": "Conserve foreground outside disjoint, image-measured part shapes; unchanged area/contrast limits",
+      "measured_shape_support": [
+        {
+          "detection_id": 0,
+          "shape_pixels": 14280,
+          "foreground_pixels": 8643
+        },
+        {
+          "detection_id": 1,
+          "shape_pixels": 6118,
+          "foreground_pixels": 5020
+        },
+        {
+          "detection_id": 2,
+          "shape_pixels": 0,
+          "foreground_pixels": 0
+        },
+        {
+          "detection_id": 3,
+          "shape_pixels": 8431,
+          "foreground_pixels": 6815
+        },
+        {
+          "detection_id": 4,
+          "shape_pixels": 3577,
+          "foreground_pixels": 2453
+        }
+      ],
+      "residual_regions": [
+        {
+          "xmin": 401,
+          "ymin": 374,
+          "xmax": 440,
+          "ymax": 444,
+          "area_pixels": 1062,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 365,
+          "ymin": 393,
+          "xmax": 394,
+          "ymax": 402,
+          "area_pixels": 98,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 418,
+          "ymin": 436,
+          "xmax": 435,
+          "ymax": 461,
+          "area_pixels": 174,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 399,
+          "ymin": 461,
+          "xmax": 412,
+          "ymax": 475,
+          "area_pixels": 99,
+          "reason": "UNMATCHED_FOREGROUND"
+        }
+      ],
+      "ambiguous_detection_ids": [],
+      "unexplained_foreground_pixels": 1433
+    },
+    "retained_status": "REVIEW"
+  },
+  {
+    "image_id": "A088.jpg",
+    "detection_id": 2,
+    "raw_box": {
+      "detection_id": 2,
+      "class_id": 5,
+      "xmin": 623.3838500976562,
+      "ymin": 2630.25146484375,
+      "xmax": 1451.921142578125,
+      "ymax": 3282.427978515625,
+      "score": 0.7336165904998779
+    },
+    "candidate": {
+      "B3_C0_NEW": {
+        "image_id": "A088.jpg",
+        "scene_component": "A088.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C0",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 14.67389011383057,
+        "inner_mm": 5.118316173553467,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ID0_DISTRIBUTION_OVERLAP"
+          ],
+          "local_uncertainty_mm": [
+            0.11225067171437003,
+            0.09873232978791276
+          ]
+        }
+      },
+      "B3_C5_ORIGINAL": {
+        "image_id": "A088.jpg",
+        "scene_component": "A088.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "original",
+        "pred": "PASS",
+        "reason": "WITHIN_DEVELOPMENT_BAND",
+        "outer_mm": 15.354455947875977,
+        "inner_mm": 4.938634395599366,
+        "trace": {
+          "dimensions": [],
+          "uncertainty": {
+            "inner_diameter": {
+              "local_repeatability_interval_mm": [
+                4.843368127687331,
+                5.033900663511401
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "outer_diameter": {
+              "local_repeatability_interval_mm": [
+                15.236999160303792,
+                15.47191273544816
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      "B3_C5_NEW": {
+        "image_id": "A088.jpg",
+        "scene_component": "A088.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 15.354455947875977,
+        "inner_mm": 4.938634395599366,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ID0_DISTRIBUTION_OVERLAP"
+          ],
+          "local_uncertainty_mm": [
+            0.11745678757218499,
+            0.09526626791203488
+          ]
+        }
+      }
+    },
+    "gate": [
+      "NOT_FIT_FROM_DEVELOPMENT",
+      "FROZEN_FOREGROUND_UNRESOLVED"
+    ],
+    "original_size": {
+      "measurement": {
+        "status": "UNMEASURABLE",
+        "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+        "class_id": 5,
+        "dimensions": {},
+        "dimension_status": {
+          "outer_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          },
+          "inner_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          }
+        },
+        "diagnostics": {
+          "quality_valid_for_rejection": false
+        },
+        "scale_px_per_mm": [
+          35.7584464442507,
+          35.7584464442507
+        ],
+        "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+      },
+      "conclusion": "UNMEASURABLE",
+      "details": [],
+      "provisional": true,
+      "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "development_acceptance_bands": {
+        "inner_diameter": {
+          "min_mm": 4.669882798768669,
+          "max_mm": 5.629969196569283,
+          "observed_min": 5.036463260650636,
+          "observed_max": 5.247992515563967,
+          "n": 12
+        },
+        "outer_diameter": {
+          "min_mm": 12.810673361568805,
+          "max_mm": 16.245679443993232,
+          "observed_min": 13.816296577453613,
+          "observed_max": 15.143458366394047,
+          "n": 12
+        }
+      },
+      "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+      "quality": {
+        "quality_valid_for_rejection": false,
+        "independent_error_bound_mm": null,
+        "ruler_scale_envelope": 0.07278529454310165
+      },
+      "dimension_evidence": {}
+    },
+    "kept_foreground": {
+      "status": "REVIEW",
+      "background_reference_id": "G01.jpg",
+      "capture_geometry_id": "user-confirmed-fixed-new-collection-20261125",
+      "background_pixel_sha256": "da350a221e50498b6b82cafd8e7ffa62e06e35ff8acab372101ce51c6e493df7",
+      "frame_size": {
+        "width": 756,
+        "height": 1008
+      },
+      "roi": [
+        0,
+        0,
+        756,
+        1008
+      ],
+      "parameters": {
+        "difference_threshold": 40,
+        "minimum_area": 30,
+        "kernel_size": 3,
+        "association_fraction": 0.25,
+        "duplicate_iou": 0.8,
+        "maximum_foreground_fraction": 0.45
+      },
+      "foreground_fraction": 0.03539934492315445,
+      "background_usable": true,
+      "regions": [
+        {
+          "region_id": 0,
+          "component_label": 1,
+          "xmin": 220,
+          "ymin": 83,
+          "xmax": 298,
+          "ymax": 331,
+          "area_pixels": 8358,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 1,
+          "component_label": 2,
+          "xmin": 488,
+          "ymin": 191,
+          "xmax": 609,
+          "ymax": 293,
+          "area_pixels": 6095,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 2,
+          "component_label": 3,
+          "xmin": 464,
+          "ymin": 467,
+          "xmax": 572,
+          "ymax": 553,
+          "area_pixels": 5143,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 3,
+          "component_label": 4,
+          "xmin": 554,
+          "ymin": 664,
+          "xmax": 619,
+          "ymax": 734,
+          "area_pixels": 2587,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 4,
+          "component_label": 5,
+          "xmin": 194,
+          "ymin": 674,
+          "xmax": 322,
+          "ymax": 781,
+          "area_pixels": 4504,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 5,
+          "component_label": 9,
+          "xmin": 253,
+          "ymin": 712,
+          "xmax": 262,
+          "ymax": 717,
+          "area_pixels": 35,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 6,
+          "component_label": 15,
+          "xmin": 243,
+          "ymin": 794,
+          "xmax": 281,
+          "ymax": 805,
+          "area_pixels": 161,
+          "touches_roi_edge": false
+        }
+      ],
+      "associations": [
+        {
+          "region_id": 1,
+          "detection_id": 0,
+          "overlap_pixels": 6095,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 0,
+          "detection_id": 1,
+          "overlap_pixels": 8358,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 4,
+          "detection_id": 2,
+          "overlap_pixels": 4504,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 5,
+          "detection_id": 2,
+          "overlap_pixels": 35,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 6,
+          "detection_id": 2,
+          "overlap_pixels": 161,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 3,
+          "detection_id": 3,
+          "overlap_pixels": 2587,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 2,
+          "detection_id": 4,
+          "overlap_pixels": 5143,
+          "association_fraction": 1.0
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "region_ids": [
+            0
+          ],
+          "detection_ids": [
+            1
+          ],
+          "class_id": 1,
+          "retained_detection_id": 1,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 1,
+          "region_ids": [
+            1
+          ],
+          "detection_ids": [
+            0
+          ],
+          "class_id": 2,
+          "retained_detection_id": 0,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 2,
+          "region_ids": [
+            2
+          ],
+          "detection_ids": [
+            4
+          ],
+          "class_id": 3,
+          "retained_detection_id": 4,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 3,
+          "region_ids": [
+            3
+          ],
+          "detection_ids": [
+            3
+          ],
+          "class_id": 4,
+          "retained_detection_id": 3,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 4,
+          "region_ids": [
+            4,
+            5,
+            6
+          ],
+          "detection_ids": [
+            2
+          ],
+          "class_id": null,
+          "retained_detection_id": null,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ONE_DETECTION_OR_CHAIN_LINKS_MULTIPLE_REGIONS"
+        }
+      ],
+      "raw_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "proposed_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "counts_complete": false,
+      "suppressed_detection_ids": [],
+      "scope": "foreground candidates and proposed counts; final classification and decision pending",
+      "coordinate_space": "756x1008 foreground diagnostic only; main objects remain original pixels",
+      "illumination_coefficients": [
+        -15.910332679748535,
+        -13.815081596374512,
+        -10.37144947052002,
+        9.736652374267578,
+        2.099618673324585,
+        13.315242767333984
+      ],
+      "background_fit_rms": 5.1685566902160645,
+      "reason": "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+      "physical_unknown_validation": false,
+      "original_component_association_complete": false,
+      "resolution_method": "Conserve foreground outside disjoint, image-measured part shapes; unchanged area/contrast limits",
+      "measured_shape_support": [
+        {
+          "detection_id": 0,
+          "shape_pixels": 8764,
+          "foreground_pixels": 6091
+        },
+        {
+          "detection_id": 1,
+          "shape_pixels": 13814,
+          "foreground_pixels": 8357
+        },
+        {
+          "detection_id": 2,
+          "shape_pixels": 0,
+          "foreground_pixels": 0
+        },
+        {
+          "detection_id": 3,
+          "shape_pixels": 3663,
+          "foreground_pixels": 2582
+        },
+        {
+          "detection_id": 4,
+          "shape_pixels": 6524,
+          "foreground_pixels": 5143
+        }
+      ],
+      "residual_regions": [
+        {
+          "xmin": 194,
+          "ymin": 674,
+          "xmax": 322,
+          "ymax": 781,
+          "area_pixels": 4504,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 253,
+          "ymin": 712,
+          "xmax": 262,
+          "ymax": 717,
+          "area_pixels": 35,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 243,
+          "ymin": 794,
+          "xmax": 281,
+          "ymax": 805,
+          "area_pixels": 161,
+          "reason": "UNMATCHED_FOREGROUND"
+        }
+      ],
+      "ambiguous_detection_ids": [],
+      "unexplained_foreground_pixels": 4700
+    },
+    "retained_status": "REVIEW"
+  },
+  {
+    "image_id": "A091.jpg",
+    "detection_id": 0,
+    "raw_box": {
+      "detection_id": 0,
+      "class_id": 5,
+      "xmin": 699.6141967773438,
+      "ymin": 1697.1014404296875,
+      "xmax": 1383.297607421875,
+      "ymax": 2326.573486328125,
+      "score": 0.8372433185577393
+    },
+    "candidate": {
+      "B3_C0_NEW": {
+        "image_id": "A091.jpg",
+        "scene_component": "A091.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C0",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 14.344129562377928,
+        "inner_mm": 5.3797550201416025,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ACCEPTANCE_EDGE"
+          ],
+          "local_uncertainty_mm": [
+            0.09187322592725379,
+            0.11808193629565962
+          ]
+        }
+      },
+      "B3_C5_ORIGINAL": {
+        "image_id": "A091.jpg",
+        "scene_component": "A091.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "original",
+        "pred": "PASS",
+        "reason": "WITHIN_DEVELOPMENT_BAND",
+        "outer_mm": 15.204598426818848,
+        "inner_mm": 5.200073242187502,
+        "trace": {
+          "dimensions": [],
+          "uncertainty": {
+            "inner_diameter": {
+              "local_repeatability_interval_mm": [
+                5.085935197793691,
+                5.314211286581313
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "outer_diameter": {
+              "local_repeatability_interval_mm": [
+                15.107213953238512,
+                15.301982900399183
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      "B3_C5_NEW": {
+        "image_id": "A091.jpg",
+        "scene_component": "A091.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 15.204598426818848,
+        "inner_mm": 5.200073242187502,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ACCEPTANCE_EDGE"
+          ],
+          "local_uncertainty_mm": [
+            0.097384473580335,
+            0.1141380443938108
+          ]
+        }
+      }
+    },
+    "gate": [
+      "NOT_FIT_FROM_DEVELOPMENT",
+      "FROZEN_FOREGROUND_UNRESOLVED"
+    ],
+    "original_size": {
+      "measurement": {
+        "status": "UNMEASURABLE",
+        "reason": "INNER_HOLE_NOT_UNAMBIGUOUS",
+        "class_id": 5,
+        "dimensions": {},
+        "dimension_status": {
+          "outer_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "INNER_HOLE_NOT_UNAMBIGUOUS"
+          },
+          "inner_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "INNER_HOLE_NOT_UNAMBIGUOUS"
+          }
+        },
+        "diagnostics": {
+          "quality_valid_for_rejection": false
+        },
+        "scale_px_per_mm": [
+          35.7584464442507,
+          35.7584464442507
+        ],
+        "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+      },
+      "conclusion": "UNMEASURABLE",
+      "details": [],
+      "provisional": true,
+      "reason": "INNER_HOLE_NOT_UNAMBIGUOUS",
+      "development_acceptance_bands": {
+        "inner_diameter": {
+          "min_mm": 4.669882798768669,
+          "max_mm": 5.629969196569283,
+          "observed_min": 5.036463260650636,
+          "observed_max": 5.247992515563967,
+          "n": 12
+        },
+        "outer_diameter": {
+          "min_mm": 12.810673361568805,
+          "max_mm": 16.245679443993232,
+          "observed_min": 13.816296577453613,
+          "observed_max": 15.143458366394047,
+          "n": 12
+        }
+      },
+      "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+      "quality": {
+        "quality_valid_for_rejection": false,
+        "independent_error_bound_mm": null,
+        "ruler_scale_envelope": 0.07278529454310165
+      },
+      "dimension_evidence": {}
+    },
+    "kept_foreground": {
+      "status": "REVIEW",
+      "background_reference_id": "G01.jpg",
+      "capture_geometry_id": "user-confirmed-fixed-new-collection-20261125",
+      "background_pixel_sha256": "da350a221e50498b6b82cafd8e7ffa62e06e35ff8acab372101ce51c6e493df7",
+      "frame_size": {
+        "width": 756,
+        "height": 1008
+      },
+      "roi": [
+        0,
+        0,
+        756,
+        1008
+      ],
+      "parameters": {
+        "difference_threshold": 40,
+        "minimum_area": 30,
+        "kernel_size": 3,
+        "association_fraction": 0.25,
+        "duplicate_iou": 0.8,
+        "maximum_foreground_fraction": 0.45
+      },
+      "foreground_fraction": 0.034190759637188206,
+      "background_usable": true,
+      "regions": [
+        {
+          "region_id": 0,
+          "component_label": 1,
+          "xmin": 134,
+          "ymin": 277,
+          "xmax": 235,
+          "ymax": 397,
+          "area_pixels": 7045,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 1,
+          "component_label": 4,
+          "xmin": 250,
+          "ymin": 455,
+          "xmax": 268,
+          "ymax": 464,
+          "area_pixels": 74,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 2,
+          "component_label": 5,
+          "xmin": 264,
+          "ymin": 459,
+          "xmax": 283,
+          "ymax": 473,
+          "area_pixels": 118,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 3,
+          "component_label": 6,
+          "xmin": 455,
+          "ymin": 466,
+          "xmax": 563,
+          "ymax": 552,
+          "area_pixels": 5129,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 4,
+          "component_label": 8,
+          "xmin": 235,
+          "ymin": 477,
+          "xmax": 268,
+          "ymax": 493,
+          "area_pixels": 119,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 5,
+          "component_label": 13,
+          "xmin": 218,
+          "ymin": 492,
+          "xmax": 226,
+          "ymax": 497,
+          "area_pixels": 30,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 6,
+          "component_label": 15,
+          "xmin": 211,
+          "ymin": 498,
+          "xmax": 219,
+          "ymax": 506,
+          "area_pixels": 31,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 7,
+          "component_label": 16,
+          "xmin": 194,
+          "ymin": 506,
+          "xmax": 203,
+          "ymax": 510,
+          "area_pixels": 31,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 8,
+          "component_label": 17,
+          "xmin": 213,
+          "ymin": 507,
+          "xmax": 248,
+          "ymax": 550,
+          "area_pixels": 465,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 9,
+          "component_label": 20,
+          "xmin": 309,
+          "ymin": 515,
+          "xmax": 321,
+          "ymax": 527,
+          "area_pixels": 64,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 10,
+          "component_label": 21,
+          "xmin": 200,
+          "ymin": 519,
+          "xmax": 208,
+          "ymax": 530,
+          "area_pixels": 45,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 11,
+          "component_label": 22,
+          "xmin": 241,
+          "ymin": 525,
+          "xmax": 302,
+          "ymax": 564,
+          "area_pixels": 915,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 12,
+          "component_label": 23,
+          "xmin": 204,
+          "ymin": 533,
+          "xmax": 217,
+          "ymax": 543,
+          "area_pixels": 63,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 13,
+          "component_label": 26,
+          "xmin": 237,
+          "ymin": 556,
+          "xmax": 249,
+          "ymax": 566,
+          "area_pixels": 46,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 14,
+          "component_label": 27,
+          "xmin": 216,
+          "ymin": 619,
+          "xmax": 458,
+          "ymax": 704,
+          "area_pixels": 9046,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 15,
+          "component_label": 28,
+          "xmin": 546,
+          "ymin": 662,
+          "xmax": 612,
+          "ymax": 733,
+          "area_pixels": 2684,
+          "touches_roi_edge": false
+        }
+      ],
+      "associations": [
+        {
+          "region_id": 1,
+          "detection_id": 0,
+          "overlap_pixels": 74,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 2,
+          "detection_id": 0,
+          "overlap_pixels": 118,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 4,
+          "detection_id": 0,
+          "overlap_pixels": 119,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 5,
+          "detection_id": 0,
+          "overlap_pixels": 30,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 6,
+          "detection_id": 0,
+          "overlap_pixels": 31,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 7,
+          "detection_id": 0,
+          "overlap_pixels": 31,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 8,
+          "detection_id": 0,
+          "overlap_pixels": 465,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 9,
+          "detection_id": 0,
+          "overlap_pixels": 64,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 10,
+          "detection_id": 0,
+          "overlap_pixels": 45,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 11,
+          "detection_id": 0,
+          "overlap_pixels": 915,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 12,
+          "detection_id": 0,
+          "overlap_pixels": 63,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 13,
+          "detection_id": 0,
+          "overlap_pixels": 46,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 0,
+          "detection_id": 1,
+          "overlap_pixels": 7045,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 3,
+          "detection_id": 2,
+          "overlap_pixels": 5129,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 14,
+          "detection_id": 3,
+          "overlap_pixels": 9046,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 15,
+          "detection_id": 4,
+          "overlap_pixels": 2684,
+          "association_fraction": 1.0
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "region_ids": [
+            0
+          ],
+          "detection_ids": [
+            1
+          ],
+          "class_id": 2,
+          "retained_detection_id": 1,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 1,
+          "region_ids": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "detection_ids": [
+            0
+          ],
+          "class_id": null,
+          "retained_detection_id": null,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ONE_DETECTION_OR_CHAIN_LINKS_MULTIPLE_REGIONS"
+        },
+        {
+          "candidate_id": 2,
+          "region_ids": [
+            3
+          ],
+          "detection_ids": [
+            2
+          ],
+          "class_id": 3,
+          "retained_detection_id": 2,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 3,
+          "region_ids": [
+            14
+          ],
+          "detection_ids": [
+            3
+          ],
+          "class_id": 1,
+          "retained_detection_id": 3,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 4,
+          "region_ids": [
+            15
+          ],
+          "detection_ids": [
+            4
+          ],
+          "class_id": 4,
+          "retained_detection_id": 4,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        }
+      ],
+      "raw_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "proposed_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "counts_complete": false,
+      "suppressed_detection_ids": [],
+      "scope": "foreground candidates and proposed counts; final classification and decision pending",
+      "coordinate_space": "756x1008 foreground diagnostic only; main objects remain original pixels",
+      "illumination_coefficients": [
+        -16.111230850219727,
+        -16.11600685119629,
+        -5.323498725891113,
+        10.00875473022461,
+        2.891925573348999,
+        15.382061958312988
+      ],
+      "background_fit_rms": 5.181692123413086,
+      "reason": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+      "physical_unknown_validation": false,
+      "original_component_association_complete": false,
+      "resolution_method": "Conserve foreground outside disjoint, image-measured part shapes; unchanged area/contrast limits",
+      "measured_shape_support": [
+        {
+          "detection_id": 0,
+          "shape_pixels": 0,
+          "foreground_pixels": 0
+        },
+        {
+          "detection_id": 1,
+          "shape_pixels": 8387,
+          "foreground_pixels": 7034
+        },
+        {
+          "detection_id": 2,
+          "shape_pixels": 6312,
+          "foreground_pixels": 5103
+        },
+        {
+          "detection_id": 3,
+          "shape_pixels": 14467,
+          "foreground_pixels": 9041
+        },
+        {
+          "detection_id": 4,
+          "shape_pixels": 3663,
+          "foreground_pixels": 2678
+        }
+      ],
+      "residual_regions": [
+        {
+          "xmin": 250,
+          "ymin": 455,
+          "xmax": 268,
+          "ymax": 464,
+          "area_pixels": 74,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 264,
+          "ymin": 459,
+          "xmax": 283,
+          "ymax": 473,
+          "area_pixels": 118,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 235,
+          "ymin": 477,
+          "xmax": 268,
+          "ymax": 493,
+          "area_pixels": 119,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 218,
+          "ymin": 492,
+          "xmax": 226,
+          "ymax": 497,
+          "area_pixels": 30,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 211,
+          "ymin": 498,
+          "xmax": 219,
+          "ymax": 506,
+          "area_pixels": 31,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 194,
+          "ymin": 506,
+          "xmax": 203,
+          "ymax": 510,
+          "area_pixels": 31,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 213,
+          "ymin": 507,
+          "xmax": 248,
+          "ymax": 550,
+          "area_pixels": 465,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 309,
+          "ymin": 515,
+          "xmax": 321,
+          "ymax": 527,
+          "area_pixels": 64,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 200,
+          "ymin": 519,
+          "xmax": 208,
+          "ymax": 530,
+          "area_pixels": 45,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 241,
+          "ymin": 525,
+          "xmax": 302,
+          "ymax": 564,
+          "area_pixels": 915,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 204,
+          "ymin": 533,
+          "xmax": 217,
+          "ymax": 543,
+          "area_pixels": 63,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 237,
+          "ymin": 556,
+          "xmax": 249,
+          "ymax": 566,
+          "area_pixels": 46,
+          "reason": "UNMATCHED_FOREGROUND"
+        }
+      ],
+      "ambiguous_detection_ids": [],
+      "unexplained_foreground_pixels": 2001
+    },
+    "retained_status": "REVIEW"
+  },
+  {
+    "image_id": "A136.jpg",
+    "detection_id": 1,
+    "raw_box": {
+      "detection_id": 1,
+      "class_id": 5,
+      "xmin": 1000.775390625,
+      "ymin": 1469.080078125,
+      "xmax": 1648.4705810546875,
+      "ymax": 2075.984375,
+      "score": 0.7828872799873352
+    },
+    "candidate": {
+      "B3_C0_NEW": {
+        "image_id": "A136.jpg",
+        "scene_component": "A136.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C0",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 14.513532638549803,
+        "inner_mm": 5.265069007873536,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ID0_DISTRIBUTION_OVERLAP"
+          ],
+          "local_uncertainty_mm": [
+            0.22583670038731068,
+            0.0841024796713995
+          ]
+        }
+      },
+      "B3_C5_ORIGINAL": {
+        "image_id": "A136.jpg",
+        "scene_component": "A136.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "original",
+        "pred": "PASS",
+        "reason": "WITHIN_DEVELOPMENT_BAND",
+        "outer_mm": 14.717280387878418,
+        "inner_mm": 5.085387229919435,
+        "trace": {
+          "dimensions": [],
+          "uncertainty": {
+            "inner_diameter": {
+              "local_repeatability_interval_mm": [
+                5.0041549278383215,
+                5.166619532000549
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "outer_diameter": {
+              "local_repeatability_interval_mm": [
+                14.488273286420213,
+                14.946287489336623
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      "B3_C5_NEW": {
+        "image_id": "A136.jpg",
+        "scene_component": "A136.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 14.717280387878418,
+        "inner_mm": 5.085387229919435,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ID0_DISTRIBUTION_OVERLAP"
+          ],
+          "local_uncertainty_mm": [
+            0.22900710145820483,
+            0.08123230208111393
+          ]
+        }
+      }
+    },
+    "gate": [
+      "NOT_FIT_FROM_DEVELOPMENT",
+      "FROZEN_FOREGROUND_UNRESOLVED"
+    ],
+    "original_size": {
+      "measurement": {
+        "status": "UNMEASURABLE",
+        "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+        "class_id": 5,
+        "dimensions": {},
+        "dimension_status": {
+          "outer_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          },
+          "inner_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          }
+        },
+        "diagnostics": {
+          "quality_valid_for_rejection": false
+        },
+        "scale_px_per_mm": [
+          35.7584464442507,
+          35.7584464442507
+        ],
+        "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+      },
+      "conclusion": "UNMEASURABLE",
+      "details": [],
+      "provisional": true,
+      "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "development_acceptance_bands": {
+        "inner_diameter": {
+          "min_mm": 4.669882798768669,
+          "max_mm": 5.629969196569283,
+          "observed_min": 5.036463260650636,
+          "observed_max": 5.247992515563967,
+          "n": 12
+        },
+        "outer_diameter": {
+          "min_mm": 12.810673361568805,
+          "max_mm": 16.245679443993232,
+          "observed_min": 13.816296577453613,
+          "observed_max": 15.143458366394047,
+          "n": 12
+        }
+      },
+      "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+      "quality": {
+        "quality_valid_for_rejection": false,
+        "independent_error_bound_mm": null,
+        "ruler_scale_envelope": 0.07278529454310165
+      },
+      "dimension_evidence": {}
+    },
+    "kept_foreground": {
+      "status": "REVIEW",
+      "background_reference_id": "G01.jpg",
+      "capture_geometry_id": "user-confirmed-fixed-new-collection-20261125",
+      "background_pixel_sha256": "da350a221e50498b6b82cafd8e7ffa62e06e35ff8acab372101ce51c6e493df7",
+      "frame_size": {
+        "width": 756,
+        "height": 1008
+      },
+      "roi": [
+        0,
+        0,
+        756,
+        1008
+      ],
+      "parameters": {
+        "difference_threshold": 40,
+        "minimum_area": 30,
+        "kernel_size": 3,
+        "association_fraction": 0.25,
+        "duplicate_iou": 0.8,
+        "maximum_foreground_fraction": 0.45
+      },
+      "foreground_fraction": 0.028971928277483832,
+      "background_usable": true,
+      "regions": [
+        {
+          "region_id": 0,
+          "component_label": 1,
+          "xmin": 358,
+          "ymin": 133,
+          "xmax": 455,
+          "ymax": 253,
+          "area_pixels": 5786,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 1,
+          "component_label": 2,
+          "xmin": 546,
+          "ymin": 374,
+          "xmax": 652,
+          "ymax": 458,
+          "area_pixels": 4979,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 2,
+          "component_label": 3,
+          "xmin": 282,
+          "ymin": 387,
+          "xmax": 319,
+          "ymax": 409,
+          "area_pixels": 342,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 3,
+          "component_label": 7,
+          "xmin": 272,
+          "ymin": 409,
+          "xmax": 291,
+          "ymax": 428,
+          "area_pixels": 146,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 4,
+          "component_label": 15,
+          "xmin": 271,
+          "ymin": 457,
+          "xmax": 283,
+          "ymax": 471,
+          "area_pixels": 77,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 5,
+          "component_label": 20,
+          "xmin": 79,
+          "ymin": 485,
+          "xmax": 250,
+          "ymax": 697,
+          "area_pixels": 7995,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 6,
+          "component_label": 21,
+          "xmin": 347,
+          "ymin": 585,
+          "xmax": 409,
+          "ymax": 651,
+          "area_pixels": 2567,
+          "touches_roi_edge": false
+        }
+      ],
+      "associations": [
+        {
+          "region_id": 5,
+          "detection_id": 0,
+          "overlap_pixels": 7995,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 2,
+          "detection_id": 1,
+          "overlap_pixels": 342,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 3,
+          "detection_id": 1,
+          "overlap_pixels": 146,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 4,
+          "detection_id": 1,
+          "overlap_pixels": 77,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 1,
+          "detection_id": 2,
+          "overlap_pixels": 4979,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 0,
+          "detection_id": 3,
+          "overlap_pixels": 5786,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 6,
+          "detection_id": 4,
+          "overlap_pixels": 2567,
+          "association_fraction": 1.0
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "region_ids": [
+            0
+          ],
+          "detection_ids": [
+            3
+          ],
+          "class_id": 2,
+          "retained_detection_id": 3,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 1,
+          "region_ids": [
+            1
+          ],
+          "detection_ids": [
+            2
+          ],
+          "class_id": 3,
+          "retained_detection_id": 2,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 2,
+          "region_ids": [
+            2,
+            3,
+            4
+          ],
+          "detection_ids": [
+            1
+          ],
+          "class_id": null,
+          "retained_detection_id": null,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ONE_DETECTION_OR_CHAIN_LINKS_MULTIPLE_REGIONS"
+        },
+        {
+          "candidate_id": 3,
+          "region_ids": [
+            5
+          ],
+          "detection_ids": [
+            0
+          ],
+          "class_id": 1,
+          "retained_detection_id": 0,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 4,
+          "region_ids": [
+            6
+          ],
+          "detection_ids": [
+            4
+          ],
+          "class_id": 4,
+          "retained_detection_id": 4,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        }
+      ],
+      "raw_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "proposed_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "counts_complete": false,
+      "suppressed_detection_ids": [],
+      "scope": "foreground candidates and proposed counts; final classification and decision pending",
+      "coordinate_space": "756x1008 foreground diagnostic only; main objects remain original pixels",
+      "illumination_coefficients": [
+        -20.757457733154297,
+        -13.832122802734375,
+        -8.268620491027832,
+        8.372437477111816,
+        -0.8632274270057678,
+        13.592486381530762
+      ],
+      "background_fit_rms": 5.371588706970215,
+      "reason": "object 1: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+      "physical_unknown_validation": false,
+      "original_component_association_complete": false,
+      "resolution_method": "Conserve foreground outside disjoint, image-measured part shapes; unchanged area/contrast limits",
+      "measured_shape_support": [
+        {
+          "detection_id": 0,
+          "shape_pixels": 14054,
+          "foreground_pixels": 7995
+        },
+        {
+          "detection_id": 1,
+          "shape_pixels": 0,
+          "foreground_pixels": 0
+        },
+        {
+          "detection_id": 2,
+          "shape_pixels": 6106,
+          "foreground_pixels": 4970
+        },
+        {
+          "detection_id": 3,
+          "shape_pixels": 8073,
+          "foreground_pixels": 5784
+        },
+        {
+          "detection_id": 4,
+          "shape_pixels": 3414,
+          "foreground_pixels": 2567
+        }
+      ],
+      "residual_regions": [
+        {
+          "xmin": 282,
+          "ymin": 387,
+          "xmax": 319,
+          "ymax": 409,
+          "area_pixels": 342,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 272,
+          "ymin": 409,
+          "xmax": 291,
+          "ymax": 428,
+          "area_pixels": 146,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 271,
+          "ymin": 457,
+          "xmax": 283,
+          "ymax": 471,
+          "area_pixels": 77,
+          "reason": "UNMATCHED_FOREGROUND"
+        }
+      ],
+      "ambiguous_detection_ids": [],
+      "unexplained_foreground_pixels": 565
+    },
+    "retained_status": "REVIEW"
+  },
+  {
+    "image_id": "A164.jpg",
+    "detection_id": 0,
+    "raw_box": {
+      "detection_id": 0,
+      "class_id": 5,
+      "xmin": 1140.28857421875,
+      "ymin": 1490.1998291015625,
+      "xmax": 1760.1356201171875,
+      "ymax": 2107.537841796875,
+      "score": 0.8183780312538147
+    },
+    "candidate": {
+      "B3_C0_NEW": {
+        "image_id": "A164.jpg",
+        "scene_component": "A164.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C0",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 14.247326850891112,
+        "inner_mm": 5.3083539009094265,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ID0_DISTRIBUTION_OVERLAP"
+          ],
+          "local_uncertainty_mm": [
+            0.1270572657291658,
+            0.08620687490148662
+          ]
+        }
+      },
+      "B3_C5_ORIGINAL": {
+        "image_id": "A164.jpg",
+        "scene_component": "A164.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "original",
+        "pred": "PASS",
+        "reason": "WITHIN_DEVELOPMENT_BAND",
+        "outer_mm": 15.012882232666016,
+        "inner_mm": 5.128672122955326,
+        "trace": {
+          "dimensions": [],
+          "uncertainty": {
+            "inner_diameter": {
+              "local_repeatability_interval_mm": [
+                5.045383253304301,
+                5.21196099260635
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "outer_diameter": {
+              "local_repeatability_interval_mm": [
+                14.878997765273649,
+                15.146766700058382
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      "B3_C5_NEW": {
+        "image_id": "A164.jpg",
+        "scene_component": "A164.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 15.012882232666016,
+        "inner_mm": 5.128672122955326,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ID0_DISTRIBUTION_OVERLAP"
+          ],
+          "local_uncertainty_mm": [
+            0.13388446739236645,
+            0.08328886965102429
+          ]
+        }
+      }
+    },
+    "gate": [
+      "NOT_FIT_FROM_DEVELOPMENT",
+      "FROZEN_FOREGROUND_UNRESOLVED"
+    ],
+    "original_size": {
+      "measurement": {
+        "status": "UNMEASURABLE",
+        "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+        "class_id": 5,
+        "dimensions": {},
+        "dimension_status": {
+          "outer_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          },
+          "inner_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          }
+        },
+        "diagnostics": {
+          "quality_valid_for_rejection": false
+        },
+        "scale_px_per_mm": [
+          35.7584464442507,
+          35.7584464442507
+        ],
+        "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+      },
+      "conclusion": "UNMEASURABLE",
+      "details": [],
+      "provisional": true,
+      "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "development_acceptance_bands": {
+        "inner_diameter": {
+          "min_mm": 4.669882798768669,
+          "max_mm": 5.629969196569283,
+          "observed_min": 5.036463260650636,
+          "observed_max": 5.247992515563967,
+          "n": 12
+        },
+        "outer_diameter": {
+          "min_mm": 12.810673361568805,
+          "max_mm": 16.245679443993232,
+          "observed_min": 13.816296577453613,
+          "observed_max": 15.143458366394047,
+          "n": 12
+        }
+      },
+      "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+      "quality": {
+        "quality_valid_for_rejection": false,
+        "independent_error_bound_mm": null,
+        "ruler_scale_envelope": 0.07278529454310165
+      },
+      "dimension_evidence": {}
+    },
+    "kept_foreground": {
+      "status": "REVIEW",
+      "background_reference_id": "G01.jpg",
+      "capture_geometry_id": "user-confirmed-fixed-new-collection-20261125",
+      "background_pixel_sha256": "da350a221e50498b6b82cafd8e7ffa62e06e35ff8acab372101ce51c6e493df7",
+      "frame_size": {
+        "width": 756,
+        "height": 1008
+      },
+      "roi": [
+        0,
+        0,
+        756,
+        1008
+      ],
+      "parameters": {
+        "difference_threshold": 40,
+        "minimum_area": 30,
+        "kernel_size": 3,
+        "association_fraction": 0.25,
+        "duplicate_iou": 0.8,
+        "maximum_foreground_fraction": 0.45
+      },
+      "foreground_fraction": 0.029130710926345848,
+      "background_usable": true,
+      "regions": [
+        {
+          "region_id": 0,
+          "component_label": 1,
+          "xmin": 135,
+          "ymin": 277,
+          "xmax": 200,
+          "ymax": 340,
+          "area_pixels": 2069,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 1,
+          "component_label": 10,
+          "xmin": 112,
+          "ymin": 435,
+          "xmax": 222,
+          "ymax": 519,
+          "area_pixels": 4505,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 2,
+          "component_label": 14,
+          "xmin": 517,
+          "ymin": 460,
+          "xmax": 597,
+          "ymax": 702,
+          "area_pixels": 8922,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 3,
+          "component_label": 18,
+          "xmin": 336,
+          "ymin": 506,
+          "xmax": 354,
+          "ymax": 513,
+          "area_pixels": 53,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 4,
+          "component_label": 20,
+          "xmin": 362,
+          "ymin": 536,
+          "xmax": 461,
+          "ymax": 658,
+          "area_pixels": 6430,
+          "touches_roi_edge": false
+        }
+      ],
+      "associations": [
+        {
+          "region_id": 3,
+          "detection_id": 0,
+          "overlap_pixels": 53,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 1,
+          "detection_id": 1,
+          "overlap_pixels": 4505,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 4,
+          "detection_id": 2,
+          "overlap_pixels": 6430,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 2,
+          "detection_id": 3,
+          "overlap_pixels": 8922,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 0,
+          "detection_id": 4,
+          "overlap_pixels": 2069,
+          "association_fraction": 1.0
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "region_ids": [
+            0
+          ],
+          "detection_ids": [
+            4
+          ],
+          "class_id": 4,
+          "retained_detection_id": 4,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 1,
+          "region_ids": [
+            1
+          ],
+          "detection_ids": [
+            1
+          ],
+          "class_id": 3,
+          "retained_detection_id": 1,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 2,
+          "region_ids": [
+            2
+          ],
+          "detection_ids": [
+            3
+          ],
+          "class_id": 1,
+          "retained_detection_id": 3,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 3,
+          "region_ids": [
+            3
+          ],
+          "detection_ids": [
+            0
+          ],
+          "class_id": 5,
+          "retained_detection_id": 0,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 4,
+          "region_ids": [
+            4
+          ],
+          "detection_ids": [
+            2
+          ],
+          "class_id": 2,
+          "retained_detection_id": 2,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        }
+      ],
+      "raw_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "proposed_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "counts_complete": false,
+      "suppressed_detection_ids": [],
+      "scope": "foreground candidates and proposed counts; final classification and decision pending",
+      "coordinate_space": "756x1008 foreground diagnostic only; main objects remain original pixels",
+      "illumination_coefficients": [
+        -20.97631072998047,
+        -13.324362754821777,
+        -3.0683515071868896,
+        12.148741722106934,
+        4.626907825469971,
+        11.485200881958008
+      ],
+      "background_fit_rms": 5.159051895141602,
+      "reason": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+      "physical_unknown_validation": false,
+      "original_component_association_complete": true,
+      "resolution_method": "Conserve foreground outside disjoint, image-measured part shapes; unchanged area/contrast limits",
+      "measured_shape_support": [
+        {
+          "detection_id": 0,
+          "shape_pixels": 0,
+          "foreground_pixels": 0
+        },
+        {
+          "detection_id": 1,
+          "shape_pixels": 6498,
+          "foreground_pixels": 4505
+        },
+        {
+          "detection_id": 2,
+          "shape_pixels": 8762,
+          "foreground_pixels": 6430
+        },
+        {
+          "detection_id": 3,
+          "shape_pixels": 13918,
+          "foreground_pixels": 8912
+        },
+        {
+          "detection_id": 4,
+          "shape_pixels": 3383,
+          "foreground_pixels": 2056
+        }
+      ],
+      "residual_regions": [
+        {
+          "xmin": 336,
+          "ymin": 506,
+          "xmax": 354,
+          "ymax": 513,
+          "area_pixels": 53,
+          "reason": "UNMATCHED_FOREGROUND"
+        }
+      ],
+      "ambiguous_detection_ids": [],
+      "unexplained_foreground_pixels": 53
+    },
+    "retained_status": "REVIEW"
+  },
+  {
+    "image_id": "A165.jpg",
+    "detection_id": 0,
+    "raw_box": {
+      "detection_id": 0,
+      "class_id": 5,
+      "xmin": 1143.52587890625,
+      "ymin": 1479.0736083984375,
+      "xmax": 1736.7010498046875,
+      "ymax": 2105.1318359375,
+      "score": 0.8277862668037415
+    },
+    "candidate": {
+      "B3_C0_NEW": {
+        "image_id": "A165.jpg",
+        "scene_component": "A165.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C0",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 14.318522453308102,
+        "inner_mm": 5.340024471282959,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ID0_DISTRIBUTION_OVERLAP"
+          ],
+          "local_uncertainty_mm": [
+            0.11790465087952248,
+            0.09258689314176005
+          ]
+        }
+      },
+      "B3_C5_ORIGINAL": {
+        "image_id": "A165.jpg",
+        "scene_component": "A165.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "original",
+        "pred": "PASS",
+        "reason": "WITHIN_DEVELOPMENT_BAND",
+        "outer_mm": 15.004633903503418,
+        "inner_mm": 5.160342693328858,
+        "trace": {
+          "dimensions": [],
+          "uncertainty": {
+            "inner_diameter": {
+              "local_repeatability_interval_mm": [
+                5.070871174969446,
+                5.24981421168827
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "outer_diameter": {
+              "local_repeatability_interval_mm": [
+                14.881079526455325,
+                15.12818828055151
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      "B3_C5_NEW": {
+        "image_id": "A165.jpg",
+        "scene_component": "A165.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 15.004633903503418,
+        "inner_mm": 5.160342693328858,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ID0_DISTRIBUTION_OVERLAP"
+          ],
+          "local_uncertainty_mm": [
+            0.12355437704809316,
+            0.08947151835941174
+          ]
+        }
+      }
+    },
+    "gate": [
+      "NOT_FIT_FROM_DEVELOPMENT",
+      "FROZEN_FOREGROUND_UNRESOLVED"
+    ],
+    "original_size": {
+      "measurement": {
+        "status": "UNMEASURABLE",
+        "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+        "class_id": 5,
+        "dimensions": {},
+        "dimension_status": {
+          "outer_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          },
+          "inner_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          }
+        },
+        "diagnostics": {
+          "quality_valid_for_rejection": false
+        },
+        "scale_px_per_mm": [
+          35.7584464442507,
+          35.7584464442507
+        ],
+        "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+      },
+      "conclusion": "UNMEASURABLE",
+      "details": [],
+      "provisional": true,
+      "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "development_acceptance_bands": {
+        "inner_diameter": {
+          "min_mm": 4.669882798768669,
+          "max_mm": 5.629969196569283,
+          "observed_min": 5.036463260650636,
+          "observed_max": 5.247992515563967,
+          "n": 12
+        },
+        "outer_diameter": {
+          "min_mm": 12.810673361568805,
+          "max_mm": 16.245679443993232,
+          "observed_min": 13.816296577453613,
+          "observed_max": 15.143458366394047,
+          "n": 12
+        }
+      },
+      "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+      "quality": {
+        "quality_valid_for_rejection": false,
+        "independent_error_bound_mm": null,
+        "ruler_scale_envelope": 0.07278529454310165
+      },
+      "dimension_evidence": {}
+    },
+    "kept_foreground": {
+      "status": "REVIEW",
+      "background_reference_id": "G01.jpg",
+      "capture_geometry_id": "user-confirmed-fixed-new-collection-20261125",
+      "background_pixel_sha256": "da350a221e50498b6b82cafd8e7ffa62e06e35ff8acab372101ce51c6e493df7",
+      "frame_size": {
+        "width": 756,
+        "height": 1008
+      },
+      "roi": [
+        0,
+        0,
+        756,
+        1008
+      ],
+      "parameters": {
+        "difference_threshold": 40,
+        "minimum_area": 30,
+        "kernel_size": 3,
+        "association_fraction": 0.25,
+        "duplicate_iou": 0.8,
+        "maximum_foreground_fraction": 0.45
+      },
+      "foreground_fraction": 0.02987869530528261,
+      "background_usable": true,
+      "regions": [
+        {
+          "region_id": 0,
+          "component_label": 1,
+          "xmin": 204,
+          "ymin": 243,
+          "xmax": 311,
+          "ymax": 325,
+          "area_pixels": 4585,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 1,
+          "component_label": 2,
+          "xmin": 457,
+          "ymin": 255,
+          "xmax": 522,
+          "ymax": 320,
+          "area_pixels": 2577,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 2,
+          "component_label": 11,
+          "xmin": 514,
+          "ymin": 460,
+          "xmax": 594,
+          "ymax": 702,
+          "area_pixels": 8904,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 3,
+          "component_label": 14,
+          "xmin": 331,
+          "ymin": 506,
+          "xmax": 358,
+          "ymax": 514,
+          "area_pixels": 83,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 4,
+          "component_label": 16,
+          "xmin": 359,
+          "ymin": 536,
+          "xmax": 458,
+          "ymax": 659,
+          "area_pixels": 6461,
+          "touches_roi_edge": false
+        }
+      ],
+      "associations": [
+        {
+          "region_id": 3,
+          "detection_id": 0,
+          "overlap_pixels": 83,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 4,
+          "detection_id": 1,
+          "overlap_pixels": 6461,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 2,
+          "detection_id": 2,
+          "overlap_pixels": 8904,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 0,
+          "detection_id": 3,
+          "overlap_pixels": 4585,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 1,
+          "detection_id": 4,
+          "overlap_pixels": 2577,
+          "association_fraction": 1.0
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "region_ids": [
+            0
+          ],
+          "detection_ids": [
+            3
+          ],
+          "class_id": 3,
+          "retained_detection_id": 3,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 1,
+          "region_ids": [
+            1
+          ],
+          "detection_ids": [
+            4
+          ],
+          "class_id": 4,
+          "retained_detection_id": 4,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 2,
+          "region_ids": [
+            2
+          ],
+          "detection_ids": [
+            2
+          ],
+          "class_id": 1,
+          "retained_detection_id": 2,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 3,
+          "region_ids": [
+            3
+          ],
+          "detection_ids": [
+            0
+          ],
+          "class_id": 5,
+          "retained_detection_id": 0,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 4,
+          "region_ids": [
+            4
+          ],
+          "detection_ids": [
+            1
+          ],
+          "class_id": 2,
+          "retained_detection_id": 1,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        }
+      ],
+      "raw_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "proposed_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "counts_complete": false,
+      "suppressed_detection_ids": [],
+      "scope": "foreground candidates and proposed counts; final classification and decision pending",
+      "coordinate_space": "756x1008 foreground diagnostic only; main objects remain original pixels",
+      "illumination_coefficients": [
+        -21.205827713012695,
+        -11.998483657836914,
+        -4.053483009338379,
+        10.164390563964844,
+        4.2933759689331055,
+        13.273356437683105
+      ],
+      "background_fit_rms": 5.220518589019775,
+      "reason": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+      "physical_unknown_validation": false,
+      "original_component_association_complete": true,
+      "resolution_method": "Conserve foreground outside disjoint, image-measured part shapes; unchanged area/contrast limits",
+      "measured_shape_support": [
+        {
+          "detection_id": 0,
+          "shape_pixels": 0,
+          "foreground_pixels": 0
+        },
+        {
+          "detection_id": 1,
+          "shape_pixels": 8728,
+          "foreground_pixels": 6461
+        },
+        {
+          "detection_id": 2,
+          "shape_pixels": 13835,
+          "foreground_pixels": 8895
+        },
+        {
+          "detection_id": 3,
+          "shape_pixels": 6283,
+          "foreground_pixels": 4585
+        },
+        {
+          "detection_id": 4,
+          "shape_pixels": 3447,
+          "foreground_pixels": 2576
+        }
+      ],
+      "residual_regions": [
+        {
+          "xmin": 331,
+          "ymin": 506,
+          "xmax": 358,
+          "ymax": 514,
+          "area_pixels": 83,
+          "reason": "UNMATCHED_FOREGROUND"
+        }
+      ],
+      "ambiguous_detection_ids": [],
+      "unexplained_foreground_pixels": 83
+    },
+    "retained_status": "REVIEW"
+  },
+  {
+    "image_id": "A207.jpg",
+    "detection_id": 0,
+    "raw_box": {
+      "detection_id": 0,
+      "class_id": 5,
+      "xmin": 888.9930419921875,
+      "ymin": 1246.4796142578125,
+      "xmax": 1510.1156005859375,
+      "ymax": 1852.1649169921875,
+      "score": 0.8199048638343811
+    },
+    "candidate": {
+      "B3_C0_NEW": {
+        "image_id": "A207.jpg",
+        "scene_component": "A207.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C0",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 14.511499404907223,
+        "inner_mm": 5.539167881011963,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "FAIL",
+            "OUTSIDE_LEGAL_ENVELOPE"
+          ],
+          "local_uncertainty_mm": [
+            0.11405728018476755,
+            0.09367859622240261
+          ]
+        }
+      },
+      "B3_C5_ORIGINAL": {
+        "image_id": "A207.jpg",
+        "scene_component": "A207.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "original",
+        "pred": "PASS",
+        "reason": "WITHIN_DEVELOPMENT_BAND",
+        "outer_mm": 15.398829460144043,
+        "inner_mm": 5.359486103057862,
+        "trace": {
+          "dimensions": [],
+          "uncertainty": {
+            "inner_diameter": {
+              "local_repeatability_interval_mm": [
+                5.268846291195685,
+                5.450125914920039
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "outer_diameter": {
+              "local_repeatability_interval_mm": [
+                15.277797955593991,
+                15.519860964694095
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      "B3_C5_NEW": {
+        "image_id": "A207.jpg",
+        "scene_component": "A207.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 15.398829460144043,
+        "inner_mm": 5.359486103057862,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "FAIL",
+            "OUTSIDE_LEGAL_ENVELOPE"
+          ],
+          "local_uncertainty_mm": [
+            0.12103150455005175,
+            0.09063981186217657
+          ]
+        }
+      }
+    },
+    "gate": [
+      "NOT_FIT_FROM_DEVELOPMENT",
+      "FROZEN_FOREGROUND_UNRESOLVED"
+    ],
+    "original_size": {
+      "measurement": {
+        "status": "UNMEASURABLE",
+        "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+        "class_id": 5,
+        "dimensions": {},
+        "dimension_status": {
+          "outer_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          },
+          "inner_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          }
+        },
+        "diagnostics": {
+          "quality_valid_for_rejection": false
+        },
+        "scale_px_per_mm": [
+          35.7584464442507,
+          35.7584464442507
+        ],
+        "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+      },
+      "conclusion": "UNMEASURABLE",
+      "details": [],
+      "provisional": true,
+      "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "development_acceptance_bands": {
+        "inner_diameter": {
+          "min_mm": 4.669882798768669,
+          "max_mm": 5.629969196569283,
+          "observed_min": 5.036463260650636,
+          "observed_max": 5.247992515563967,
+          "n": 12
+        },
+        "outer_diameter": {
+          "min_mm": 12.810673361568805,
+          "max_mm": 16.245679443993232,
+          "observed_min": 13.816296577453613,
+          "observed_max": 15.143458366394047,
+          "n": 12
+        }
+      },
+      "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+      "quality": {
+        "quality_valid_for_rejection": false,
+        "independent_error_bound_mm": null,
+        "ruler_scale_envelope": 0.07278529454310165
+      },
+      "dimension_evidence": {}
+    },
+    "kept_foreground": {
+      "status": "REVIEW",
+      "background_reference_id": "G01.jpg",
+      "capture_geometry_id": "user-confirmed-fixed-new-collection-20261125",
+      "background_pixel_sha256": "da350a221e50498b6b82cafd8e7ffa62e06e35ff8acab372101ce51c6e493df7",
+      "frame_size": {
+        "width": 756,
+        "height": 1008
+      },
+      "roi": [
+        0,
+        0,
+        756,
+        1008
+      ],
+      "parameters": {
+        "difference_threshold": 40,
+        "minimum_area": 30,
+        "kernel_size": 3,
+        "association_fraction": 0.25,
+        "duplicate_iou": 0.8,
+        "maximum_foreground_fraction": 0.45
+      },
+      "foreground_fraction": 0.036750965818426136,
+      "background_usable": true,
+      "regions": [
+        {
+          "region_id": 0,
+          "component_label": 1,
+          "xmin": 93,
+          "ymin": 234,
+          "xmax": 192,
+          "ymax": 357,
+          "area_pixels": 7201,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 1,
+          "component_label": 2,
+          "xmin": 238,
+          "ymin": 330,
+          "xmax": 335,
+          "ymax": 428,
+          "area_pixels": 4288,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 2,
+          "component_label": 3,
+          "xmin": 338,
+          "ymin": 351,
+          "xmax": 361,
+          "ymax": 383,
+          "area_pixels": 206,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 3,
+          "component_label": 5,
+          "xmin": 330,
+          "ymin": 382,
+          "xmax": 337,
+          "ymax": 389,
+          "area_pixels": 31,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 4,
+          "component_label": 20,
+          "xmin": 250,
+          "ymin": 510,
+          "xmax": 315,
+          "ymax": 575,
+          "area_pixels": 2503,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 5,
+          "component_label": 21,
+          "xmin": 452,
+          "ymin": 528,
+          "xmax": 564,
+          "ymax": 627,
+          "area_pixels": 4454,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 6,
+          "component_label": 22,
+          "xmin": 88,
+          "ymin": 685,
+          "xmax": 268,
+          "ymax": 911,
+          "area_pixels": 9084,
+          "touches_roi_edge": false
+        }
+      ],
+      "associations": [
+        {
+          "region_id": 1,
+          "detection_id": 0,
+          "overlap_pixels": 4288,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 2,
+          "detection_id": 0,
+          "overlap_pixels": 206,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 3,
+          "detection_id": 0,
+          "overlap_pixels": 31,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 6,
+          "detection_id": 1,
+          "overlap_pixels": 9084,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 0,
+          "detection_id": 2,
+          "overlap_pixels": 7201,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 5,
+          "detection_id": 3,
+          "overlap_pixels": 4454,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 4,
+          "detection_id": 4,
+          "overlap_pixels": 2503,
+          "association_fraction": 1.0
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "region_ids": [
+            0
+          ],
+          "detection_ids": [
+            2
+          ],
+          "class_id": 2,
+          "retained_detection_id": 2,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 1,
+          "region_ids": [
+            1,
+            2,
+            3
+          ],
+          "detection_ids": [
+            0
+          ],
+          "class_id": null,
+          "retained_detection_id": null,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ONE_DETECTION_OR_CHAIN_LINKS_MULTIPLE_REGIONS"
+        },
+        {
+          "candidate_id": 2,
+          "region_ids": [
+            4
+          ],
+          "detection_ids": [
+            4
+          ],
+          "class_id": 4,
+          "retained_detection_id": 4,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 3,
+          "region_ids": [
+            5
+          ],
+          "detection_ids": [
+            3
+          ],
+          "class_id": 3,
+          "retained_detection_id": 3,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 4,
+          "region_ids": [
+            6
+          ],
+          "detection_ids": [
+            1
+          ],
+          "class_id": 1,
+          "retained_detection_id": 1,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        }
+      ],
+      "raw_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "proposed_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "counts_complete": false,
+      "suppressed_detection_ids": [],
+      "scope": "foreground candidates and proposed counts; final classification and decision pending",
+      "coordinate_space": "756x1008 foreground diagnostic only; main objects remain original pixels",
+      "illumination_coefficients": [
+        -19.56631851196289,
+        -15.425165176391602,
+        -5.92753791809082,
+        10.367655754089355,
+        4.2176713943481445,
+        17.394590377807617
+      ],
+      "background_fit_rms": 4.848306655883789,
+      "reason": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+      "physical_unknown_validation": false,
+      "original_component_association_complete": false,
+      "resolution_method": "Conserve foreground outside disjoint, image-measured part shapes; unchanged area/contrast limits",
+      "measured_shape_support": [
+        {
+          "detection_id": 0,
+          "shape_pixels": 0,
+          "foreground_pixels": 0
+        },
+        {
+          "detection_id": 1,
+          "shape_pixels": 15411,
+          "foreground_pixels": 9081
+        },
+        {
+          "detection_id": 2,
+          "shape_pixels": 8848,
+          "foreground_pixels": 7200
+        },
+        {
+          "detection_id": 3,
+          "shape_pixels": 6757,
+          "foreground_pixels": 4454
+        },
+        {
+          "detection_id": 4,
+          "shape_pixels": 3462,
+          "foreground_pixels": 2503
+        }
+      ],
+      "residual_regions": [
+        {
+          "xmin": 238,
+          "ymin": 330,
+          "xmax": 335,
+          "ymax": 428,
+          "area_pixels": 4288,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 338,
+          "ymin": 351,
+          "xmax": 361,
+          "ymax": 383,
+          "area_pixels": 206,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 330,
+          "ymin": 382,
+          "xmax": 337,
+          "ymax": 389,
+          "area_pixels": 31,
+          "reason": "UNMATCHED_FOREGROUND"
+        }
+      ],
+      "ambiguous_detection_ids": [],
+      "unexplained_foreground_pixels": 4525
+    },
+    "retained_status": "REVIEW"
+  },
+  {
+    "image_id": "A208.jpg",
+    "detection_id": 0,
+    "raw_box": {
+      "detection_id": 0,
+      "class_id": 5,
+      "xmin": 882.9720458984375,
+      "ymin": 1254.351318359375,
+      "xmax": 1508.48486328125,
+      "ymax": 1854.9156494140625,
+      "score": 0.8368164300918579
+    },
+    "candidate": {
+      "B3_C0_NEW": {
+        "image_id": "A208.jpg",
+        "scene_component": "A208.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C0",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 14.494683265686037,
+        "inner_mm": 5.498659133911131,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ACCEPTANCE_EDGE"
+          ],
+          "local_uncertainty_mm": [
+            0.12832249246041832,
+            0.09360768871747571
+          ]
+        }
+      },
+      "B3_C5_ORIGINAL": {
+        "image_id": "A208.jpg",
+        "scene_component": "A208.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "original",
+        "pred": "PASS",
+        "reason": "WITHIN_DEVELOPMENT_BAND",
+        "outer_mm": 15.392155647277832,
+        "inner_mm": 5.31897735595703,
+        "trace": {
+          "dimensions": [],
+          "uncertainty": {
+            "inner_diameter": {
+              "local_repeatability_interval_mm": [
+                5.228428521321852,
+                5.409526190592208
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "outer_diameter": {
+              "local_repeatability_interval_mm": [
+                15.255887766097338,
+                15.528423528458326
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      "B3_C5_NEW": {
+        "image_id": "A208.jpg",
+        "scene_component": "A208.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 15.392155647277832,
+        "inner_mm": 5.31897735595703,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ACCEPTANCE_EDGE"
+          ],
+          "local_uncertainty_mm": [
+            0.13626788118049368,
+            0.09054883463517756
+          ]
+        }
+      }
+    },
+    "gate": [
+      "NOT_FIT_FROM_DEVELOPMENT",
+      "FROZEN_FOREGROUND_UNRESOLVED"
+    ],
+    "original_size": {
+      "measurement": {
+        "status": "UNMEASURABLE",
+        "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+        "class_id": 5,
+        "dimensions": {},
+        "dimension_status": {
+          "outer_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          },
+          "inner_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "ELLIPSE_SUPPORT_DEGENERATE"
+          }
+        },
+        "diagnostics": {
+          "quality_valid_for_rejection": false
+        },
+        "scale_px_per_mm": [
+          35.7584464442507,
+          35.7584464442507
+        ],
+        "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+      },
+      "conclusion": "UNMEASURABLE",
+      "details": [],
+      "provisional": true,
+      "reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "development_acceptance_bands": {
+        "inner_diameter": {
+          "min_mm": 4.669882798768669,
+          "max_mm": 5.629969196569283,
+          "observed_min": 5.036463260650636,
+          "observed_max": 5.247992515563967,
+          "n": 12
+        },
+        "outer_diameter": {
+          "min_mm": 12.810673361568805,
+          "max_mm": 16.245679443993232,
+          "observed_min": 13.816296577453613,
+          "observed_max": 15.143458366394047,
+          "n": 12
+        }
+      },
+      "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+      "quality": {
+        "quality_valid_for_rejection": false,
+        "independent_error_bound_mm": null,
+        "ruler_scale_envelope": 0.07278529454310165
+      },
+      "dimension_evidence": {}
+    },
+    "kept_foreground": {
+      "status": "REVIEW",
+      "background_reference_id": "G01.jpg",
+      "capture_geometry_id": "user-confirmed-fixed-new-collection-20261125",
+      "background_pixel_sha256": "da350a221e50498b6b82cafd8e7ffa62e06e35ff8acab372101ce51c6e493df7",
+      "frame_size": {
+        "width": 756,
+        "height": 1008
+      },
+      "roi": [
+        0,
+        0,
+        756,
+        1008
+      ],
+      "parameters": {
+        "difference_threshold": 40,
+        "minimum_area": 30,
+        "kernel_size": 3,
+        "association_fraction": 0.25,
+        "duplicate_iou": 0.8,
+        "maximum_foreground_fraction": 0.45
+      },
+      "foreground_fraction": 0.03731392248257328,
+      "background_usable": true,
+      "regions": [
+        {
+          "region_id": 0,
+          "component_label": 1,
+          "xmin": 434,
+          "ymin": 256,
+          "xmax": 539,
+          "ymax": 374,
+          "area_pixels": 7387,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 1,
+          "component_label": 2,
+          "xmin": 237,
+          "ymin": 327,
+          "xmax": 339,
+          "ymax": 430,
+          "area_pixels": 4554,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 2,
+          "component_label": 4,
+          "xmin": 337,
+          "ymin": 366,
+          "xmax": 360,
+          "ymax": 383,
+          "area_pixels": 159,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 3,
+          "component_label": 6,
+          "xmin": 332,
+          "ymin": 383,
+          "xmax": 342,
+          "ymax": 394,
+          "area_pixels": 54,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 4,
+          "component_label": 16,
+          "xmin": 266,
+          "ymin": 435,
+          "xmax": 273,
+          "ymax": 444,
+          "area_pixels": 32,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 5,
+          "component_label": 19,
+          "xmin": 249,
+          "ymin": 511,
+          "xmax": 314,
+          "ymax": 576,
+          "area_pixels": 2507,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 6,
+          "component_label": 20,
+          "xmin": 452,
+          "ymin": 530,
+          "xmax": 563,
+          "ymax": 628,
+          "area_pixels": 4449,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 7,
+          "component_label": 21,
+          "xmin": 87,
+          "ymin": 687,
+          "xmax": 268,
+          "ymax": 913,
+          "area_pixels": 9068,
+          "touches_roi_edge": false
+        }
+      ],
+      "associations": [
+        {
+          "region_id": 1,
+          "detection_id": 0,
+          "overlap_pixels": 4554,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 2,
+          "detection_id": 0,
+          "overlap_pixels": 159,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 3,
+          "detection_id": 0,
+          "overlap_pixels": 54,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 4,
+          "detection_id": 0,
+          "overlap_pixels": 32,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 7,
+          "detection_id": 1,
+          "overlap_pixels": 9068,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 0,
+          "detection_id": 2,
+          "overlap_pixels": 7387,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 6,
+          "detection_id": 3,
+          "overlap_pixels": 4449,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 5,
+          "detection_id": 4,
+          "overlap_pixels": 2507,
+          "association_fraction": 1.0
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "region_ids": [
+            0
+          ],
+          "detection_ids": [
+            2
+          ],
+          "class_id": 2,
+          "retained_detection_id": 2,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 1,
+          "region_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "detection_ids": [
+            0
+          ],
+          "class_id": null,
+          "retained_detection_id": null,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ONE_DETECTION_OR_CHAIN_LINKS_MULTIPLE_REGIONS"
+        },
+        {
+          "candidate_id": 2,
+          "region_ids": [
+            5
+          ],
+          "detection_ids": [
+            4
+          ],
+          "class_id": 4,
+          "retained_detection_id": 4,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 3,
+          "region_ids": [
+            6
+          ],
+          "detection_ids": [
+            3
+          ],
+          "class_id": 3,
+          "retained_detection_id": 3,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        },
+        {
+          "candidate_id": 4,
+          "region_ids": [
+            7
+          ],
+          "detection_ids": [
+            1
+          ],
+          "class_id": 1,
+          "retained_detection_id": 1,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        }
+      ],
+      "raw_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "proposed_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "counts_complete": false,
+      "suppressed_detection_ids": [],
+      "scope": "foreground candidates and proposed counts; final classification and decision pending",
+      "coordinate_space": "756x1008 foreground diagnostic only; main objects remain original pixels",
+      "illumination_coefficients": [
+        -18.86577606201172,
+        -13.190722465515137,
+        -5.96584939956665,
+        8.754416465759277,
+        1.8810594081878662,
+        17.094261169433594
+      ],
+      "background_fit_rms": 4.924391269683838,
+      "reason": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+      "physical_unknown_validation": false,
+      "original_component_association_complete": false,
+      "resolution_method": "Conserve foreground outside disjoint, image-measured part shapes; unchanged area/contrast limits",
+      "measured_shape_support": [
+        {
+          "detection_id": 0,
+          "shape_pixels": 0,
+          "foreground_pixels": 0
+        },
+        {
+          "detection_id": 1,
+          "shape_pixels": 15523,
+          "foreground_pixels": 9068
+        },
+        {
+          "detection_id": 2,
+          "shape_pixels": 8944,
+          "foreground_pixels": 7387
+        },
+        {
+          "detection_id": 3,
+          "shape_pixels": 6888,
+          "foreground_pixels": 4449
+        },
+        {
+          "detection_id": 4,
+          "shape_pixels": 3464,
+          "foreground_pixels": 2507
+        }
+      ],
+      "residual_regions": [
+        {
+          "xmin": 237,
+          "ymin": 327,
+          "xmax": 339,
+          "ymax": 430,
+          "area_pixels": 4554,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 337,
+          "ymin": 366,
+          "xmax": 360,
+          "ymax": 383,
+          "area_pixels": 159,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 332,
+          "ymin": 383,
+          "xmax": 342,
+          "ymax": 394,
+          "area_pixels": 54,
+          "reason": "UNMATCHED_FOREGROUND"
+        },
+        {
+          "xmin": 266,
+          "ymin": 435,
+          "xmax": 273,
+          "ymax": 444,
+          "area_pixels": 32,
+          "reason": "UNMATCHED_FOREGROUND"
+        }
+      ],
+      "ambiguous_detection_ids": [],
+      "unexplained_foreground_pixels": 4799
+    },
+    "retained_status": "REVIEW"
+  },
+  {
+    "image_id": "H018.jpg",
+    "detection_id": 1,
+    "raw_box": {
+      "detection_id": 1,
+      "class_id": 5,
+      "xmin": 1490.8466796875,
+      "ymin": 2245.097900390625,
+      "xmax": 2047.681396484375,
+      "ymax": 2777.7177734375,
+      "score": 0.8631895184516907
+    },
+    "candidate": {
+      "B3_C0_NEW": {
+        "image_id": "H018.jpg",
+        "scene_component": "H018.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C0",
+        "policy": "A_outer",
+        "pred": "PASS",
+        "reason": "WITHIN_LEGAL_ENVELOPE",
+        "outer_mm": 13.599683761596681,
+        "inner_mm": 4.90017557144165,
+        "trace": {
+          "outer": [
+            "PASS",
+            "WITHIN_LEGAL_ENVELOPE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ACCEPTANCE_EDGE"
+          ],
+          "local_uncertainty_mm": [
+            0.3225294391108118,
+            0.07515670540356327
+          ]
+        }
+      },
+      "B3_C5_ORIGINAL": {
+        "image_id": "H018.jpg",
+        "scene_component": "H018.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "original",
+        "pred": "PASS",
+        "reason": "WITHIN_DEVELOPMENT_BAND",
+        "outer_mm": 13.952258110046387,
+        "inner_mm": 4.72049379348755,
+        "trace": {
+          "dimensions": [],
+          "uncertainty": {
+            "inner_diameter": {
+              "local_repeatability_interval_mm": [
+                4.64809296698163,
+                4.792894619993469
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            },
+            "outer_diameter": {
+              "local_repeatability_interval_mm": [
+                13.621367034823752,
+                14.283149185269021
+              ],
+              "absolute_physical_error_bound_mm": null,
+              "provisional": true
+            }
+          }
+        }
+      },
+      "B3_C5_NEW": {
+        "image_id": "H018.jpg",
+        "scene_component": "H018.jpg",
+        "truth_id": null,
+        "partition": "val80_regression",
+        "specimen_id": "UNKNOWN",
+        "roi_route": "FROZEN_YOLO",
+        "measurement_quality": "MEASURED_CANDIDATE",
+        "method": "C5",
+        "policy": "A_outer",
+        "pred": "REVIEW",
+        "reason": "ACCEPTANCE_EDGE",
+        "outer_mm": 13.952258110046387,
+        "inner_mm": 4.72049379348755,
+        "trace": {
+          "outer": [
+            "REVIEW",
+            "ACCEPTANCE_EDGE"
+          ],
+          "inner": [
+            "REVIEW",
+            "ACCEPTANCE_EDGE"
+          ],
+          "local_uncertainty_mm": [
+            0.33089107522263506,
+            0.07240082650591965
+          ]
+        }
+      }
+    },
+    "gate": [
+      "NOT_FIT_FROM_DEVELOPMENT",
+      "FROZEN_FOREGROUND_UNRESOLVED",
+      "OTHER_PART_REVIEW"
+    ],
+    "original_size": {
+      "measurement": {
+        "status": "UNMEASURABLE",
+        "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW",
+        "class_id": 5,
+        "dimensions": {},
+        "dimension_status": {
+          "outer_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW"
+          },
+          "inner_diameter": {
+            "status": "UNMEASURABLE",
+            "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW"
+          }
+        },
+        "diagnostics": {
+          "quality_valid_for_rejection": false
+        },
+        "scale_px_per_mm": [
+          35.7584464442507,
+          35.7584464442507
+        ],
+        "scope": "repaired Stage2 visible geometry; provisional mm, not caliper truth"
+      },
+      "conclusion": "UNMEASURABLE",
+      "details": [],
+      "provisional": true,
+      "reason": "CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW",
+      "development_acceptance_bands": {
+        "inner_diameter": {
+          "min_mm": 4.669882798768669,
+          "max_mm": 5.629969196569283,
+          "observed_min": 5.036463260650636,
+          "observed_max": 5.247992515563967,
+          "n": 12
+        },
+        "outer_diameter": {
+          "min_mm": 12.810673361568805,
+          "max_mm": 16.245679443993232,
+          "observed_min": 13.816296577453613,
+          "observed_max": 15.143458366394047,
+          "n": 12
+        }
+      },
+      "measurement_policy_reason": "EXTERIOR_IMAGE_SUPPORT / DEVELOPMENT_ONLY / NOT_INSTRUCTOR_APPROVED",
+      "quality": {
+        "quality_valid_for_rejection": false,
+        "independent_error_bound_mm": null,
+        "ruler_scale_envelope": 0.07278529454310165
+      },
+      "dimension_evidence": {}
+    },
+    "kept_foreground": {
+      "status": "REVIEW",
+      "background_reference_id": "G01.jpg",
+      "capture_geometry_id": "user-confirmed-fixed-new-collection-20261125",
+      "background_pixel_sha256": "da350a221e50498b6b82cafd8e7ffa62e06e35ff8acab372101ce51c6e493df7",
+      "frame_size": {
+        "width": 756,
+        "height": 1008
+      },
+      "roi": [
+        0,
+        0,
+        756,
+        1008
+      ],
+      "parameters": {
+        "difference_threshold": 40,
+        "minimum_area": 30,
+        "kernel_size": 3,
+        "association_fraction": 0.25,
+        "duplicate_iou": 0.8,
+        "maximum_foreground_fraction": 0.45
+      },
+      "foreground_fraction": 0.038534318048206936,
+      "background_usable": true,
+      "regions": [
+        {
+          "region_id": 0,
+          "component_label": 1,
+          "xmin": 493,
+          "ymin": 413,
+          "xmax": 588,
+          "ymax": 525,
+          "area_pixels": 5910,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 1,
+          "component_label": 2,
+          "xmin": 323,
+          "ymin": 488,
+          "xmax": 580,
+          "ymax": 686,
+          "area_pixels": 20952,
+          "touches_roi_edge": false
+        },
+        {
+          "region_id": 2,
+          "component_label": 4,
+          "xmin": 522,
+          "ymin": 610,
+          "xmax": 583,
+          "ymax": 675,
+          "area_pixels": 2491,
+          "touches_roi_edge": false
+        }
+      ],
+      "associations": [
+        {
+          "region_id": 1,
+          "detection_id": 0,
+          "overlap_pixels": 5404,
+          "association_fraction": 0.48146828225231647
+        },
+        {
+          "region_id": 1,
+          "detection_id": 1,
+          "overlap_pixels": 10791,
+          "association_fraction": 0.5752132196162046
+        },
+        {
+          "region_id": 0,
+          "detection_id": 2,
+          "overlap_pixels": 5910,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 2,
+          "detection_id": 3,
+          "overlap_pixels": 2491,
+          "association_fraction": 1.0
+        },
+        {
+          "region_id": 0,
+          "detection_id": 4,
+          "overlap_pixels": 3002,
+          "association_fraction": 0.5079526226734349
+        },
+        {
+          "region_id": 1,
+          "detection_id": 4,
+          "overlap_pixels": 9517,
+          "association_fraction": 0.4542287132493318
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "region_ids": [
+            0,
+            1
+          ],
+          "detection_ids": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "class_id": null,
+          "retained_detection_id": null,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ONE_DETECTION_OR_CHAIN_LINKS_MULTIPLE_REGIONS"
+        },
+        {
+          "candidate_id": 1,
+          "region_ids": [
+            2
+          ],
+          "detection_ids": [
+            3
+          ],
+          "class_id": 4,
+          "retained_detection_id": 3,
+          "suppressed_detection_ids": [],
+          "status": "REVIEW",
+          "reason": "ASSOCIATED"
+        }
+      ],
+      "raw_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "proposed_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "counts_complete": false,
+      "suppressed_detection_ids": [],
+      "scope": "foreground candidates and proposed counts; final classification and decision pending",
+      "coordinate_space": "756x1008 foreground diagnostic only; main objects remain original pixels",
+      "illumination_coefficients": [
+        -4.245917320251465,
+        -12.016966819763184,
+        3.6001484394073486,
+        4.211087226867676,
+        4.178008079528809,
+        6.762150287628174
+      ],
+      "background_fit_rms": 5.408572196960449,
+      "reason": "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; object 1: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND",
+      "physical_unknown_validation": false,
+      "original_component_association_complete": false,
+      "resolution_method": "Conserve foreground outside disjoint, image-measured part shapes; unchanged area/contrast limits",
+      "measured_shape_support": [
+        {
+          "detection_id": 0,
+          "shape_pixels": 0,
+          "foreground_pixels": 0
+        },
+        {
+          "detection_id": 1,
+          "shape_pixels": 0,
+          "foreground_pixels": 0
+        },
+        {
+          "detection_id": 2,
+          "shape_pixels": 7375,
+          "foreground_pixels": 5903
+        },
+        {
+          "detection_id": 3,
+          "shape_pixels": 3364,
+          "foreground_pixels": 2491
+        },
+        {
+          "detection_id": 4,
+          "shape_pixels": 12247,
+          "foreground_pixels": 8045
+        }
+      ],
+      "residual_regions": [
+        {
+          "xmin": 323,
+          "ymin": 568,
+          "xmax": 502,
+          "ymax": 686,
+          "area_pixels": 12727,
+          "reason": "UNMATCHED_FOREGROUND"
+        }
+      ],
+      "ambiguous_detection_ids": [],
+      "unexplained_foreground_pixels": 12727
+    },
+    "retained_status": "REVIEW"
+  }
+]

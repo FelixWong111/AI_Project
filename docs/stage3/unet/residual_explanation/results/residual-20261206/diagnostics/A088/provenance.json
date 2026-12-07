@@ -1,0 +1,34 @@
+{
+  "original_sha256": "a54ad3e60457ff7d0f0d5478266278e689316b9762e73db03003544cbbdf9593",
+  "original_source": "datasets/mechanical_components_v2/public/validation/images/A088.jpg",
+  "selected_detection": {
+    "detection_id": 2,
+    "class_id": 5,
+    "xmin": 623.3838500976562,
+    "ymin": 2630.25146484375,
+    "xmax": 1451.921142578125,
+    "ymax": 3282.427978515625,
+    "score": 0.7336165904998779
+  },
+  "codes": {
+    "1": "A_METAL",
+    "2": "B_OUTER_EDGE",
+    "3": "C_APERTURE",
+    "4": "D_INNER_EDGE_METAL",
+    "5": "E_OTHER_IN_TARGET_BOX",
+    "6": "F_PEER_BOX",
+    "7": "G_OUTSIDE_ALL_BOXES"
+  },
+  "explanation_rule_ids": {
+    "1": "trusted metal",
+    "2": "outer boundary with photometric evidence",
+    "3": "qualified component core"
+  },
+  "original_review": [
+    "object 2: ELLIPSE_SUPPORT_DEGENERATE []",
+    "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+  ],
+  "refined_review": [
+    "UNMATCHED_FOREGROUND"
+  ]
+}

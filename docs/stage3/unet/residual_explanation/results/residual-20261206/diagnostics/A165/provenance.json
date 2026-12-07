@@ -1,0 +1,34 @@
+{
+  "original_sha256": "aaa4556d2dc8df336688fe273fb196e1434a66d13ba6a55a6836868c781dc436",
+  "original_source": "datasets/mechanical_components_v2/public/validation/images/A165.jpg",
+  "selected_detection": {
+    "detection_id": 0,
+    "class_id": 5,
+    "xmin": 1143.52587890625,
+    "ymin": 1479.0736083984375,
+    "xmax": 1736.7010498046875,
+    "ymax": 2105.1318359375,
+    "score": 0.8277862668037415
+  },
+  "codes": {
+    "1": "A_METAL",
+    "2": "B_OUTER_EDGE",
+    "3": "C_APERTURE",
+    "4": "D_INNER_EDGE_METAL",
+    "5": "E_OTHER_IN_TARGET_BOX",
+    "6": "F_PEER_BOX",
+    "7": "G_OUTSIDE_ALL_BOXES"
+  },
+  "explanation_rule_ids": {
+    "1": "trusted metal",
+    "2": "outer boundary with photometric evidence",
+    "3": "qualified component core"
+  },
+  "original_review": [
+    "object 0: ELLIPSE_SUPPORT_DEGENERATE []",
+    "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+  ],
+  "refined_review": [
+    "object 0: NO_FOREGROUND_SUPPORT"
+  ]
+}

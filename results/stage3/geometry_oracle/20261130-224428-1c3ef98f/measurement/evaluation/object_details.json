@@ -1,0 +1,4054 @@
+{
+  "scope": "Postprocess saved predictions only; existing summary unchanged",
+  "errors": [
+    {
+      "image_id": "A048.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "2",
+      "score": 0.7311660647392273,
+      "overlap_true_class": 5,
+      "overlap_iou": 0.8100950922623384
+    },
+    {
+      "image_id": "A048.jpg",
+      "event": "FN",
+      "class_id": 5,
+      "object_id": "5"
+    },
+    {
+      "image_id": "B40.jpg",
+      "event": "FP",
+      "class_id": 3,
+      "detection_id": "0",
+      "score": 0.7224101424217224,
+      "overlap_true_class": null,
+      "overlap_iou": 0.49434550345463013
+    },
+    {
+      "image_id": "B40.jpg",
+      "event": "FN",
+      "class_id": 3,
+      "object_id": "2"
+    },
+    {
+      "image_id": "C41.jpg",
+      "event": "FP",
+      "class_id": 3,
+      "detection_id": "7",
+      "score": 0.434538871049881,
+      "overlap_true_class": 2,
+      "overlap_iou": 0.7503623853916849
+    },
+    {
+      "image_id": "E05.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "5",
+      "score": 0.7282807230949402,
+      "overlap_true_class": 2,
+      "overlap_iou": 0.9012472367724269
+    },
+    {
+      "image_id": "E05.jpg",
+      "event": "FN",
+      "class_id": 2,
+      "object_id": "5"
+    },
+    {
+      "image_id": "E25.jpg",
+      "event": "FP",
+      "class_id": 4,
+      "detection_id": "5",
+      "score": 0.7019757032394409,
+      "overlap_true_class": null,
+      "overlap_iou": 0.45395186678772376
+    },
+    {
+      "image_id": "E25.jpg",
+      "event": "FN",
+      "class_id": 4,
+      "object_id": "4"
+    },
+    {
+      "image_id": "H005.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "1",
+      "score": 0.8107227087020874,
+      "overlap_true_class": 2,
+      "overlap_iou": 0.9440905096551271
+    },
+    {
+      "image_id": "H005.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "5",
+      "score": 0.429217666387558,
+      "overlap_true_class": 5,
+      "overlap_iou": 0.8712900144098941
+    },
+    {
+      "image_id": "H005.jpg",
+      "event": "FN",
+      "class_id": 2,
+      "object_id": "5"
+    },
+    {
+      "image_id": "H034.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "2",
+      "score": 0.8040637373924255,
+      "overlap_true_class": 2,
+      "overlap_iou": 0.8697236379696754
+    },
+    {
+      "image_id": "H034.jpg",
+      "event": "FN",
+      "class_id": 2,
+      "object_id": "3"
+    },
+    {
+      "image_id": "H086.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "3",
+      "score": 0.7522566318511963,
+      "overlap_true_class": 1,
+      "overlap_iou": 0.8286669390418255
+    },
+    {
+      "image_id": "H086.jpg",
+      "event": "FN",
+      "class_id": 1,
+      "object_id": "1"
+    },
+    {
+      "image_id": "H086.jpg",
+      "event": "FP",
+      "class_id": 3,
+      "detection_id": "6",
+      "score": 0.38021087646484375,
+      "overlap_true_class": 2,
+      "overlap_iou": 0.8442172330443227
+    },
+    {
+      "image_id": "H114.jpg",
+      "event": "FP",
+      "class_id": 3,
+      "detection_id": "5",
+      "score": 0.4336720108985901,
+      "overlap_true_class": 2,
+      "overlap_iou": 0.6115422059313916
+    },
+    {
+      "image_id": "H119.jpg",
+      "event": "FP",
+      "class_id": 3,
+      "detection_id": "6",
+      "score": 0.41021114587783813,
+      "overlap_true_class": 2,
+      "overlap_iou": 0.7902609509252639
+    }
+  ],
+  "count_differences": [
+    {
+      "image_id": "A005.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A005.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A005.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A005.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A005.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A005.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A048.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 1,
+      "difference": 1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "A048.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "A048.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "A048.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "A048.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "A048.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 0,
+      "difference": -1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "A058.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A058.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A058.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A058.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A058.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A058.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A065.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A065.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A065.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A065.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A065.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A065.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A067.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A067.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A067.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A067.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A067.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A067.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A074.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A074.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A074.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A074.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A074.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A074.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A076.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A076.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A076.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A076.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A076.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A076.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A081.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A081.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A081.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A081.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A081.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A081.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A088.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A088.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A088.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A088.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A088.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A088.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A091.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A091.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A091.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A091.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A091.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A091.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A095.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A095.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A095.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A095.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A095.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A095.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A100.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A100.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A100.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A100.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A100.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A100.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A106.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A106.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A106.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A106.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A106.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A106.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A111.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A111.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A111.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A111.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A111.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A111.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A114.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A114.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A114.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A114.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A114.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A114.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A115.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A115.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A115.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A115.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A115.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A115.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A116.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A116.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A116.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A116.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A116.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A116.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A133.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A133.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A133.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A133.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A133.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A133.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A136.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A136.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A136.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A136.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A136.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A136.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A145.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A145.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A145.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A145.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A145.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A145.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A163.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A163.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A163.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A163.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A163.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A163.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A164.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A164.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A164.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A164.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A164.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A164.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A165.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A165.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A165.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A165.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A165.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A165.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A180.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A180.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A180.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A180.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A180.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A180.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A191.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A191.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A191.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A191.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A191.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A191.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A192.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A192.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A192.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A192.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A192.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A192.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A195.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A195.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A195.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A195.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A195.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A195.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A197.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A197.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A197.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A197.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A197.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A197.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "A207.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A207.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A207.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A207.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A207.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A207.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A208.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A208.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A208.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A208.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A208.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "A208.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "B09.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B09.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B09.jpg",
+      "class_id": 2,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B09.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B09.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B09.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B14.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B14.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B14.jpg",
+      "class_id": 2,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B14.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B14.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B14.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B25.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B25.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B25.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B25.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B25.jpg",
+      "class_id": 4,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B25.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B36.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B36.jpg",
+      "class_id": 1,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B36.jpg",
+      "class_id": 2,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B36.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B36.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B36.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B39.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B39.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B39.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B39.jpg",
+      "class_id": 3,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B39.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B39.jpg",
+      "class_id": 5,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B40.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B40.jpg",
+      "class_id": 1,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B40.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B40.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B40.jpg",
+      "class_id": 4,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "B40.jpg",
+      "class_id": 5,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C05.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C05.jpg",
+      "class_id": 1,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C05.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C05.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C05.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C05.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C13.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C13.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C13.jpg",
+      "class_id": 2,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C13.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C13.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C13.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C26.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C26.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C26.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C26.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C26.jpg",
+      "class_id": 4,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C26.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C29.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C29.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C29.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C29.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C29.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C29.jpg",
+      "class_id": 5,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C35.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C35.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C35.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C35.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C35.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C35.jpg",
+      "class_id": 5,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C41.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C41.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C41.jpg",
+      "class_id": 2,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C41.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 2,
+      "difference": 1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C41.jpg",
+      "class_id": 4,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "C41.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D02.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D02.jpg",
+      "class_id": 1,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D02.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D02.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D02.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D02.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D14.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D14.jpg",
+      "class_id": 1,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D14.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D14.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D14.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D14.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D17.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D17.jpg",
+      "class_id": 1,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D17.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D17.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D17.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D17.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D30.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D30.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D30.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D30.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D30.jpg",
+      "class_id": 4,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D30.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D35.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D35.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D35.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D35.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D35.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D35.jpg",
+      "class_id": 5,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D36.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D36.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D36.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D36.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D36.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D36.jpg",
+      "class_id": 5,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D44.jpg",
+      "class_id": 0,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D44.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D44.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D44.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D44.jpg",
+      "class_id": 4,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "D44.jpg",
+      "class_id": 5,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E04.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E04.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E04.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E04.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E04.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E04.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E05.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 2,
+      "difference": 1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E05.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E05.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 0,
+      "difference": -1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E05.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E05.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E05.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E20.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E20.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E20.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E20.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E20.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E20.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E25.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E25.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E25.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E25.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E25.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E25.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E29.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E29.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E29.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E29.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E29.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E29.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E39.jpg",
+      "class_id": 0,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E39.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E39.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E39.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E39.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "E39.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F05.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F05.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F05.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F05.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F05.jpg",
+      "class_id": 4,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F05.jpg",
+      "class_id": 5,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F14.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F14.jpg",
+      "class_id": 1,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F14.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F14.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F14.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F14.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F16.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F16.jpg",
+      "class_id": 1,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F16.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F16.jpg",
+      "class_id": 3,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F16.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "F16.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G11.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G11.jpg",
+      "class_id": 1,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G11.jpg",
+      "class_id": 2,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G11.jpg",
+      "class_id": 3,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G11.jpg",
+      "class_id": 4,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G11.jpg",
+      "class_id": 5,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G12.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G12.jpg",
+      "class_id": 1,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G12.jpg",
+      "class_id": 2,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G12.jpg",
+      "class_id": 3,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G12.jpg",
+      "class_id": 4,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "G12.jpg",
+      "class_id": 5,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H005.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 2,
+      "difference": 2,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H005.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H005.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 0,
+      "difference": -1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H005.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H005.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H005.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H018.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H018.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H018.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H018.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H018.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H018.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H020.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H020.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H020.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H020.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H020.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H020.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H021.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H021.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H021.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H021.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H021.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H021.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H034.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 1,
+      "difference": 1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H034.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H034.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 0,
+      "difference": -1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H034.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H034.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H034.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H039.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H039.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H039.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H039.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H039.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H039.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H040.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H040.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H040.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H040.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H040.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H040.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H043.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H043.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H043.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H043.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H043.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H043.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H044.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H044.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H044.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H044.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H044.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H044.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "PASS"
+    },
+    {
+      "image_id": "H059.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H059.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H059.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H059.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H059.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H059.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "REVIEW"
+    },
+    {
+      "image_id": "H076.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H076.jpg",
+      "class_id": 1,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H076.jpg",
+      "class_id": 2,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H076.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H076.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H076.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H084.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H084.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H084.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H084.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H084.jpg",
+      "class_id": 4,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H084.jpg",
+      "class_id": 5,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H086.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 1,
+      "difference": 1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H086.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 0,
+      "difference": -1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H086.jpg",
+      "class_id": 2,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H086.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 2,
+      "difference": 1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H086.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H086.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H096.jpg",
+      "class_id": 0,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H096.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H096.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H096.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H096.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H096.jpg",
+      "class_id": 5,
+      "truth_count": 2,
+      "observed_count": 2,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H104.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H104.jpg",
+      "class_id": 1,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H104.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H104.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H104.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H104.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H108.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H108.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H108.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H108.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H108.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H108.jpg",
+      "class_id": 5,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H112.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H112.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H112.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H112.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H112.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H112.jpg",
+      "class_id": 5,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H114.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H114.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H114.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H114.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 2,
+      "difference": 1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H114.jpg",
+      "class_id": 4,
+      "truth_count": 0,
+      "observed_count": 0,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H114.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H119.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H119.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H119.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H119.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 2,
+      "difference": 1,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H119.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H119.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H133.jpg",
+      "class_id": 0,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H133.jpg",
+      "class_id": 1,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H133.jpg",
+      "class_id": 2,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H133.jpg",
+      "class_id": 3,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H133.jpg",
+      "class_id": 4,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    },
+    {
+      "image_id": "H133.jpg",
+      "class_id": 5,
+      "truth_count": 1,
+      "observed_count": 1,
+      "difference": 0,
+      "status": "FAIL"
+    }
+  ],
+  "permitted_rejected_as_id0": [
+    {
+      "image_id": "A048.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "2",
+      "score": 0.7311660647392273,
+      "overlap_true_class": 5,
+      "overlap_iou": 0.8100950922623384
+    },
+    {
+      "image_id": "E05.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "5",
+      "score": 0.7282807230949402,
+      "overlap_true_class": 2,
+      "overlap_iou": 0.9012472367724269
+    },
+    {
+      "image_id": "H005.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "1",
+      "score": 0.8107227087020874,
+      "overlap_true_class": 2,
+      "overlap_iou": 0.9440905096551271
+    },
+    {
+      "image_id": "H005.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "5",
+      "score": 0.429217666387558,
+      "overlap_true_class": 5,
+      "overlap_iou": 0.8712900144098941
+    },
+    {
+      "image_id": "H034.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "2",
+      "score": 0.8040637373924255,
+      "overlap_true_class": 2,
+      "overlap_iou": 0.8697236379696754
+    },
+    {
+      "image_id": "H086.jpg",
+      "event": "FP",
+      "class_id": 0,
+      "detection_id": "3",
+      "score": 0.7522566318511963,
+      "overlap_true_class": 1,
+      "overlap_iou": 0.8286669390418255
+    }
+  ],
+  "non_catalogue_misses": []
+}

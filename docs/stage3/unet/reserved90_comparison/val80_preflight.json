@@ -1,0 +1,13 @@
+{
+  "parity": "EXACT",
+  "accuracy": {
+    "A": 0.7875,
+    "B": 0.8375,
+    "C": 0.85,
+    "D": 0.8375,
+    "E": 0.8375
+  },
+  "checked_frames": 80,
+  "freeze_sha256": "891c755aefb4110be4dd524c6f0e09ffb12a2264256afed3f2e71d476c6a9636",
+  "scope": "All five modes: status, review reasons, excluded and remaining pixels."
+}

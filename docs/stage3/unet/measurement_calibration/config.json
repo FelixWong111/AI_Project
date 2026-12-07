@@ -1,0 +1,7 @@
+{
+  "halfwidth_multipliers": [0.75, 1.0, 1.25],
+  "reference": "supplier nominal; no physical tolerance inferred",
+  "fit_scope": "development only; accepted polygon pairs and verified specimen joins",
+  "folds": ["leave_scene_out", "leave_specimen_out"],
+  "promotion": "experimental only; retain frozen business rules and require independent physical validation"
+}

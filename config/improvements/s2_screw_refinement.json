@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "minimum_gradient": 2.0,
+  "minimum_contrast": 10.0,
+  "body_sections": 60,
+  "minimum_section_fraction": 0.35,
+  "minimum_span_sections": 4,
+  "endpoint_min_lanes": 4,
+  "endpoint_min_side_lanes": 2,
+  "max_width_spread": 0.30,
+  "crest_percentile": 85,
+  "max_diameter_shift_fraction": 0.30,
+  "max_frozen_length_shift_fraction": 0.12,
+  "max_frozen_width_shift_fraction": 0.27
+}

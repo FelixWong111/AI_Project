@@ -1,0 +1,19 @@
+{
+  "image_id": "A005.jpg",
+  "status": "REVIEW",
+  "parity": {
+    "status": true,
+    "objects": true,
+    "counts": true,
+    "inspection": true
+  },
+  "blocked_imports": [
+    "scripts.stage3",
+    "src.improvements"
+  ],
+  "blocked_data": [
+    "geometry_oracle_15JSON",
+    "geometry_oracle_annotation_package"
+  ],
+  "backend_class": "RepairedSizeBackend"
+}

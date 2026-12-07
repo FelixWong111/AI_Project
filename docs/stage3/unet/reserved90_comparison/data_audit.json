@@ -1,0 +1,45 @@
+{
+  "status": "NEAR_REVIEW_REQUIRED",
+  "audit_time": "2026-12-07T11:19:57.871853+08:00",
+  "manifest_files": 90,
+  "condition_counts": {
+    "stage3_normal": 30,
+    "stage3_crowded": 30,
+    "stage3_edge": 30
+  },
+  "truth_counts": {
+    "PASS": 45,
+    "FAIL": 45
+  },
+  "active_id0": 27,
+  "id0_scene_types": {
+    "": 2,
+    "M4x40_screw": 10,
+    "M6_cap_nut": 6,
+    "M4_small_washer;M4x40_screw": 2,
+    "M4_small_washer": 7
+  },
+  "near_pair_counts": {
+    "train": 20,
+    "stage2_test": 1,
+    "reserved": 5,
+    "validation": 5,
+    "size_development": 7,
+    "size_retained_scene_validation": 3
+  },
+  "exact": [],
+  "distinct_groups": 90,
+  "cross_public_scene_groups": 0,
+  "reference_sha": "891c755aefb4110be4dd524c6f0e09ffb12a2264256afed3f2e71d476c6a9636",
+  "public_reference_size": 700,
+  "older_reference_size": 790,
+  "hash_method": "Current file SHA256 checked against freeze/provenance. Decoded-pixel SHA256 and 64-bit DCT pHash (Hamming <=8) from byte-matched archived source inventory; includes 700 public/ruler/special and older-data inventory.",
+  "prior_use": {
+    "status": "NOT_RUN",
+    "model_inference": false,
+    "selection": false
+  },
+  "post_freeze_full_access_log": "NOT_AVAILABLE",
+  "legacy_git_index_count": 0,
+  "parsed_labels_after_freeze": true
+}

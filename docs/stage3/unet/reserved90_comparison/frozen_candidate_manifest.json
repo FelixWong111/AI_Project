@@ -1,0 +1,907 @@
+{
+  "frozen_at": "2026-12-07T11:18:11.887118+08:00",
+  "parsed_reserved_labels": false,
+  "test_run_before_freeze": false,
+  "git_commit": "718fe4f732797c7396bd6b3eb1014bb3eae13016",
+  "git_branch": "p07/system-integration",
+  "working_tree": "M docs/live_benchmark.md\n M scripts/benchmark_live.py\n M tests/test_benchmark_live.py\n?? config/improvements/\n?? docs/stage3/\n?? geometry_oracle_15JSON/\n?? results/audits/live_benchmark_camera_initialization/\n?? results/audits/live_benchmark_computational/\n?? results/live_benchmark/\n?? results/live_benchmark_computational/\n?? results/stage3/\n?? scripts/stage3/\n?? src/improvements/\n?? src/stage3/\n?? tests/improvements/\n?? tests/test_stage3_unet.py\n?? tools/stage3_review_audit.py",
+  "val80_history_accuracy": {
+    "A": 0.7875,
+    "B": 0.8375,
+    "C": 0.85,
+    "D": 0.8375,
+    "E": 0.8375
+  },
+  "val80_preflight": "Prior live replay receipt and all 400 automatic historical predictions independently rechecked. Freeze, implementation and weight hashes match.",
+  "val80_fresh_replay_required": true,
+  "artifact_status": "Tracked baseline plus hashed local Stage 3 experiment sources",
+  "schemes": [
+    {
+      "scheme_id": "A",
+      "name": "Frozen Baseline3 v2",
+      "git_commit": "718fe4f732797c7396bd6b3eb1014bb3eae13016",
+      "configs": [
+        "models/release/baseline3/detector.json",
+        "models/release/baseline3/size.json",
+        "models/release/baseline3/selection.json",
+        "models/release/baseline3/calibration.json"
+      ],
+      "weights": [
+        "models/release/baseline3/best.pt"
+      ],
+      "implementation": [
+        "src/models/baseline3/size_repaired.py"
+      ],
+      "run_rule": "No auxiliary inference",
+      "inference_flow": "Shared decoded BGR → YOLO → native v2 geometry/scale/foreground/decision"
+    },
+    {
+      "scheme_id": "B",
+      "name": "H3",
+      "git_commit": "718fe4f732797c7396bd6b3eb1014bb3eae13016",
+      "configs": [
+        "models/release/baseline3/detector.json",
+        "models/release/baseline3/size.json",
+        "models/release/baseline3/selection.json",
+        "models/release/baseline3/calibration.json",
+        "config/improvements/unet_system_ablation.json",
+        "docs/stage3/unet/quality_gate_calibration/results/calibrated-20261206/freeze.json",
+        "docs/stage3/unet/inner_hole_optimization/results/holes-20261206/freeze.json",
+        "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/freeze.json"
+      ],
+      "weights": [
+        "models/release/baseline3/best.pt",
+        "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt"
+      ],
+      "implementation": [
+        "src/models/baseline3/size_repaired.py",
+        "docs/stage3/unet/semantic_background_subtraction/experiment.py"
+      ],
+      "run_rule": "H3 shape and geometry checks",
+      "inference_flow": "Shared decoded BGR → YOLO → native v2 → H3 only on eligible REVIEW"
+    },
+    {
+      "scheme_id": "C",
+      "name": "H3 + P1",
+      "git_commit": "718fe4f732797c7396bd6b3eb1014bb3eae13016",
+      "configs": [
+        "models/release/baseline3/detector.json",
+        "models/release/baseline3/size.json",
+        "models/release/baseline3/selection.json",
+        "models/release/baseline3/calibration.json",
+        "config/improvements/unet_system_ablation.json",
+        "docs/stage3/unet/quality_gate_calibration/results/calibrated-20261206/freeze.json",
+        "docs/stage3/unet/inner_hole_optimization/results/holes-20261206/freeze.json",
+        "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/freeze.json"
+      ],
+      "weights": [
+        "models/release/baseline3/best.pt",
+        "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt"
+      ],
+      "implementation": [
+        "src/models/baseline3/size_repaired.py",
+        "docs/stage3/unet/semantic_background_subtraction/experiment.py",
+        "docs/stage3/unet/semantic_background_subtraction/semantic.py"
+      ],
+      "run_rule": "Whole accepted aperture",
+      "inference_flow": "Shared decoded BGR → YOLO → native v2 → H3 only on eligible REVIEW → Whole accepted aperture → original foreground and business rejudge"
+    },
+    {
+      "scheme_id": "D",
+      "name": "H3 + P2",
+      "git_commit": "718fe4f732797c7396bd6b3eb1014bb3eae13016",
+      "configs": [
+        "models/release/baseline3/detector.json",
+        "models/release/baseline3/size.json",
+        "models/release/baseline3/selection.json",
+        "models/release/baseline3/calibration.json",
+        "config/improvements/unet_system_ablation.json",
+        "docs/stage3/unet/quality_gate_calibration/results/calibrated-20261206/freeze.json",
+        "docs/stage3/unet/inner_hole_optimization/results/holes-20261206/freeze.json",
+        "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/freeze.json"
+      ],
+      "weights": [
+        "models/release/baseline3/best.pt",
+        "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt"
+      ],
+      "implementation": [
+        "src/models/baseline3/size_repaired.py",
+        "docs/stage3/unet/semantic_background_subtraction/experiment.py",
+        "docs/stage3/unet/semantic_background_subtraction/semantic.py"
+      ],
+      "run_rule": "Accepted aperture eroded by radius 2 on 756×1008 grid",
+      "inference_flow": "Shared decoded BGR → YOLO → native v2 → H3 only on eligible REVIEW → Accepted aperture eroded by radius 2 on 756×1008 grid → original foreground and business rejudge"
+    },
+    {
+      "scheme_id": "E",
+      "name": "H3 + P3",
+      "git_commit": "718fe4f732797c7396bd6b3eb1014bb3eae13016",
+      "configs": [
+        "models/release/baseline3/detector.json",
+        "models/release/baseline3/size.json",
+        "models/release/baseline3/selection.json",
+        "models/release/baseline3/calibration.json",
+        "config/improvements/unet_system_ablation.json",
+        "docs/stage3/unet/quality_gate_calibration/results/calibrated-20261206/freeze.json",
+        "docs/stage3/unet/inner_hole_optimization/results/holes-20261206/freeze.json",
+        "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/freeze.json"
+      ],
+      "weights": [
+        "models/release/baseline3/best.pt",
+        "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt"
+      ],
+      "implementation": [
+        "src/models/baseline3/size_repaired.py",
+        "docs/stage3/unet/semantic_background_subtraction/experiment.py",
+        "docs/stage3/unet/semantic_background_subtraction/semantic.py"
+      ],
+      "run_rule": "Same accepted aperture with local gain from clean background outside all boxes and frozen foreground",
+      "inference_flow": "Shared decoded BGR → YOLO → native v2 → H3 only on eligible REVIEW → Same accepted aperture with local gain from clean background outside all boxes and frozen foreground → original foreground and business rejudge"
+    }
+  ],
+  "detector": {
+    "schema_version": 1,
+    "model_id": "baseline3",
+    "architecture": "YOLO11n",
+    "release_status": "FROZEN_STAGE2_DETECTOR",
+    "weights": "models/release/baseline3/best.pt",
+    "weights_sha256": "1c16259c7b18587d405171c90a749fbc7b594cabfe0bdda09ac71bef82d5867d",
+    "ultralytics_version": "8.3.236",
+    "class_names": {
+      "0": "non_catalogue",
+      "1": "long_screw",
+      "2": "thick_screw",
+      "3": "thin_screw",
+      "4": "hex_nut",
+      "5": "flat_washer"
+    },
+    "inference": {
+      "imgsz": 640,
+      "conf": 0.35,
+      "iou": 0.5,
+      "device": 0,
+      "batch": 1,
+      "half": false,
+      "agnostic_nms": false,
+      "augment": false,
+      "max_det": 300
+    },
+    "input_contract": "uint8 BGR image; preserve original frame coordinate system",
+    "output_coordinates": "original image pixel xyxy",
+    "score_convention": "Ultralytics detector confidence; not a calibrated image-level PASS probability",
+    "counting_contract": "Count retained objects for IDs 0 through 5; ID 0 is not an empty-background label; expected counts are supplied externally",
+    "decision_owner": "P08 shared decision/rejudge implementation; P06 does not duplicate final PASS/FAIL rules",
+    "calibration": null,
+    "size_tolerance": null,
+    "rejection_scope": "Only learned non_catalogue detection; complete open-set rejection not validated",
+    "evaluation_evidence": "output/p06_runs/p03_baseline3_gtfix01_revalidation/review_report_zh.md",
+    "resolution_evidence": "output/p06_runs/p03_baseline3_resolution_640_960/review_report_zh.md",
+    "candidate_schema": "yolo11n-candidate/v1",
+    "candidate_version": "p07-v2-yolo11n-standard-trial01",
+    "initialization": {
+      "url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n.pt",
+      "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "bytes": 5613764,
+      "path": "outputs/baseline3_v2/pretrained/yolo11n.pt",
+      "source": "Official Ultralytics COCO-pretrained YOLO11n; same initialization SHA as historical P06 trainer",
+      "local_mechanical_training": false
+    }
+  },
+  "size_config": {
+    "schema": "size-candidate-config/v1",
+    "mode": "size_development_candidate",
+    "detector_config": "models/release/baseline3/detector.json",
+    "selection_path": "models/release/baseline3/selection.json",
+    "calibration_path": "models/release/baseline3/calibration.json",
+    "foreground": {
+      "background_path": "datasets/mechanical_components_v2/public/train/images/G01.jpg",
+      "reference_id": "G01.jpg",
+      "capture_geometry_id": "user-confirmed-fixed-new-collection-20261125",
+      "parameters": {
+        "difference_threshold": 40,
+        "minimum_area": 30,
+        "kernel_size": 3,
+        "association_fraction": 0.25,
+        "duplicate_iou": 0.8,
+        "maximum_foreground_fraction": 0.45
+      }
+    },
+    "release_status": "DEVELOPMENT_ONLY_NOT_INSTRUCTOR_APPROVED",
+    "capture_geometry_assertion": "Original fixed-collection images only; identical resolution alone does not validate lens, zoom, crop or Camo geometry",
+    "known_capture_limitations": "Digital zoom varies; one Train frame uses wide camera. EXIF absent in 180 Train/Val JPEGs. Development bands tolerate observed variability, not a rigorous parallax bound.",
+    "geometry_revision": "exterior-geometry-repair-v2",
+    "numerical_bands": "Frozen v1 ranges unchanged; quality uncertainty can prevent ID0, never widens PASS range",
+    "evaluation_scope": "Development/reused regression only; no independent Test for this repaired system"
+  },
+  "selection": {
+    "schema": "size-development-selection/v1",
+    "selected": {
+      "1": {
+        "trial": 3,
+        "parameters": {
+          "background_offset": 25,
+          "close_kernel": 5,
+          "targeted": true
+        },
+        "family": {
+          "1": {
+            "complete": 69,
+            "total": 70,
+            "normalized_spread": 0.042613066958199455
+          },
+          "4": {
+            "complete": 8,
+            "total": 14,
+            "normalized_spread": 0.012989128238753535
+          },
+          "5": {
+            "complete": 32,
+            "total": 42,
+            "normalized_spread": 0.02053614321675993
+          }
+        }
+      },
+      "4": {
+        "trial": 0,
+        "parameters": {
+          "background_offset": 25,
+          "close_kernel": 3,
+          "targeted": false
+        },
+        "family": {
+          "1": {
+            "complete": 67,
+            "total": 70,
+            "normalized_spread": 0.04396743575136271
+          },
+          "4": {
+            "complete": 12,
+            "total": 14,
+            "normalized_spread": 0.02137003718476122
+          },
+          "5": {
+            "complete": 32,
+            "total": 42,
+            "normalized_spread": 0.02053614321675993
+          }
+        }
+      },
+      "5": {
+        "trial": 0,
+        "parameters": {
+          "background_offset": 25,
+          "close_kernel": 3,
+          "targeted": false
+        },
+        "family": {
+          "1": {
+            "complete": 67,
+            "total": 70,
+            "normalized_spread": 0.04396743575136271
+          },
+          "4": {
+            "complete": 12,
+            "total": 14,
+            "normalized_spread": 0.02137003718476122
+          },
+          "5": {
+            "complete": 32,
+            "total": 42,
+            "normalized_spread": 0.02053614321675993
+          }
+        }
+      }
+    },
+    "bands": {
+      "3": {
+        "thread_major_diameter": {
+          "min_mm": 3.3708934166735047,
+          "max_mm": 4.500133819637398,
+          "observed_min": 3.635504696846292,
+          "observed_max": 4.194813111745721,
+          "n": 13
+        },
+        "underhead_length": {
+          "min_mm": 6.81957668142409,
+          "max_mm": 10.290306000904181,
+          "observed_min": 7.354905655927498,
+          "observed_max": 9.592139315525214,
+          "n": 13
+        }
+      },
+      "1": {
+        "thread_major_diameter": {
+          "min_mm": 3.293103568596423,
+          "max_mm": 4.320128466851901,
+          "observed_min": 3.5516084346113765,
+          "observed_max": 4.027020587275891,
+          "n": 14
+        },
+        "underhead_length": {
+          "min_mm": 20.899539183375733,
+          "max_mm": 26.280781506682406,
+          "observed_min": 22.540129120447013,
+          "observed_max": 24.497708572595013,
+          "n": 14
+        }
+      },
+      "4": {
+        "across_flats": {
+          "min_mm": 6.296979775621256,
+          "max_mm": 7.712315561245787,
+          "observed_min": 6.791285490363669,
+          "observed_max": 7.189057866914979,
+          "n": 12
+        }
+      },
+      "2": {
+        "thread_major_diameter": {
+          "min_mm": 4.589601036547772,
+          "max_mm": 6.390190023885105,
+          "observed_min": 4.949879471859951,
+          "observed_max": 5.956634618678924,
+          "n": 14
+        },
+        "underhead_length": {
+          "min_mm": 7.3122457192456,
+          "max_mm": 10.080299755987769,
+          "observed_min": 7.886248650081953,
+          "observed_max": 9.396381370310413,
+          "n": 14
+        }
+      },
+      "5": {
+        "inner_diameter": {
+          "min_mm": 4.669882798768669,
+          "max_mm": 5.629969196569283,
+          "observed_min": 5.036463260650636,
+          "observed_max": 5.247992515563967,
+          "n": 12
+        },
+        "outer_diameter": {
+          "min_mm": 12.810673361568805,
+          "max_mm": 16.245679443993232,
+          "observed_min": 13.816296577453613,
+          "observed_max": 15.143458366394047,
+          "n": 12
+        }
+      }
+    },
+    "calibration_sha256": "ab81185188cb002f0b23fa4d292be990d9dcc964b0512f634059caaf9be6f232",
+    "search_plan_sha256": "b18bb0200a67be58025124e36e6f1988bb645d2ae0201447965230611ce8f005",
+    "development_predictions_sha256": "235c48c052aae727d8464c1e96b2e4db31ac151906bd8f9f4227d417f040715e",
+    "scope": "Development candidate only; one physical specimen per specification; no independent specimen generalization",
+    "validated": false,
+    "instructor_approved": false,
+    "caliper_mae": null,
+    "nominal_specs_path": "config/p06_part_specs_candidate.json",
+    "nominal_specification_warning": "Supplier nominal dimensions are not caliper truth; empirical bands are not manufacturing tolerances"
+  },
+  "calibration": {
+    "frame_size": [
+      3024,
+      4032
+    ],
+    "px_per_mm": [
+      35.7584464442507,
+      35.7584464442507
+    ],
+    "capture_geometry_id": "user-confirmed-fixed-new-collection-20261125",
+    "status": "IMAGE_RULER_FIT_WITH_PHOTO_CROSS_VALIDATION",
+    "selected_model": "global"
+  },
+  "foreground_grid": [
+    756,
+    1008
+  ],
+  "native_minimum_support_ratio": 0.03,
+  "h3": {
+    "outer_size": 192,
+    "hole_size": 256,
+    "parameters": [
+      "hi",
+      0.5,
+      false
+    ],
+    "inner_gate": {
+      "max_center_offset_ratio": 0.03394886794146677,
+      "area_guard": [
+        0.11629618371586425,
+        0.14269005853733913
+      ],
+      "min_edge_contrast": 40.25
+    },
+    "shape_limits": {
+      "1": {
+        "box_fill": [
+          0.11491402864440536,
+          0.39937511649715673
+        ],
+        "child_fraction": [
+          0.695741529071423,
+          0.8585910076306241
+        ],
+        "aspect": [
+          0.0,
+          0.9720246293121529
+        ]
+      },
+      "2": {
+        "box_fill": [
+          0.07348264794701131,
+          0.5022169615287793
+        ],
+        "child_fraction": [
+          0.0867651553392692,
+          0.8770217853684277
+        ],
+        "aspect": [
+          0.6800864085870403,
+          1.0
+        ]
+      },
+      "3": {
+        "box_fill": [
+          0.12338855769593482,
+          0.41021910267940576
+        ],
+        "child_fraction": [
+          0.4300786598058286,
+          0.7564534343878213
+        ],
+        "aspect": [
+          0.3990214582944669,
+          1.0
+        ]
+      },
+      "5": {
+        "box_fill": [
+          0.2909880254427889,
+          0.6515568227283025
+        ],
+        "child_fraction": [
+          0.12020795086951734,
+          0.1350546737314854
+        ],
+        "aspect": [
+          0.979987619186206,
+          1.0
+        ]
+      }
+    },
+    "c5_offsets": [
+      0.905085563659668,
+      -0.17968177795410067
+    ],
+    "runtime": {
+      "checkpoint": "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt",
+      "checkpoint_sha256": "961a7b5211e2f812437af57a0b08f024a65fda2e09c0b3c38b49080577c93520",
+      "device": "cuda:0",
+      "warmup_images": 3,
+      "minimum_box_ownership": 0.98,
+      "box_edge_allowance_px": 2,
+      "fallback": "Keep v2 evidence independently for missing/unreliable size or foreground. On background guard failure retain the v2 foreground guard. Preserve every v2 ID0 assignment. Use no labels during evidence selection.",
+      "local_foreground": "Use owned connected U-Net silhouettes and positive local metal pixels. Keep frozen background fit, scene guard, morphological thresholds, overlap assessment and whole-frame residual scan."
+    }
+  },
+  "semantic_design": {
+    "radius": 2,
+    "strategy": "gain",
+    "erosion_fit": {
+      "1": {
+        "metal": 0.0008396822873959327,
+        "dice": 0.9461765927387631
+      },
+      "2": {
+        "metal": 0.00015629589249000294,
+        "dice": 0.8906629254179013
+      }
+    },
+    "photometry_fit": {
+      "offset": 0.0,
+      "gain": -0.041124645868937174
+    },
+    "fit_group_count": 5
+  },
+  "expected_counts": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1
+  },
+  "non_catalogue_expected": 0,
+  "hard_rules": [
+    "Original PASS/FAIL locked",
+    "Any ID0 or work order count mismatch FAIL",
+    "Keep native size and metal support requirements",
+    "Retain connected components and pre-existing lineage"
+  ],
+  "preprocessing": "PIL EXIF transpose and RGB conversion, contiguous OpenCV BGR, no external resizing, YOLO internal imgsz=640",
+  "latency": {
+    "warmup": [
+      "A001.jpg",
+      "A002.jpg"
+    ],
+    "calibration": "offline decoded-frame; sync CUDA",
+    "comparison": "B–E all use the same parity-verified same-frame H3 cache timing"
+  },
+  "hashes": {
+    "app.py": "908527b878047c47413811d7b862782273ad28694b05f46dd038c3e7309a6d8b",
+    "config/inspection.json": "9de1a1223fe2dda866c99d5f32f3b13c665b6417f185b2487748c0b98610d0fc",
+    "config/model_registry.json": "c7032745438eb3661b7bb6029e83cd9bbdd073e7d1c778fad930e2478eed7a5a",
+    "config/p06_part_specs_candidate.json": "01f402be54887c14bac7f6b9b86e2d8d30cab3e0c72a69e55c004e73a243002b",
+    "config/p07.json": "715cf81436b415b11284b2c41a8b0e02efebfdb8d960b8cc3f7ed78ea3b2f287",
+    "data/stage3/unet/dataset_v002/accepted/instances.json": "0c360667dbce3beeaa1918ed55b2469990521237ed0b5f08b1ed1fab4298a281",
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_audit.md": "02a562406a4722f430610f9a731da2816aac7e1cb0c8b203db2bab2158d72dc0",
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_summary.json": "518f93cb8c0dfd27be15a5119b7d61ec747dcb3bbcf443643c35cc084afbb695",
+    "data/stage3/unet/dataset_v002/splits/split_v002/train.csv": "a09e562f834dde4135e1eeab4e9b781fe0c3294721ef503126b3c1fa5df38dd2",
+    "data/stage3/unet/dataset_v002/splits/split_v002/val.csv": "3d1e1f9bba868645051a7bc60acc02b6e8dd10a0e9ce7d2917507cf1f2745591",
+    "datasets\\mechanical_components_v2\\configs\\expected_counts_validation.json": "7be56c4700973ae310b02540de2924e7a70e23877cadaa1ac06eb6886df57a7f",
+    "datasets\\mechanical_components_v2\\public\\validation\\ground_truth_images.csv": "86501a356952bdf8969b2d9e9482866ff11f2960a9ff97331ed99283faa5f509",
+    "datasets\\mechanical_components_v2\\public\\validation\\ground_truth_objects.csv": "743ebf595866bf2ac47878f9d105a968eca1699c54a243257a95dcbb706323c9",
+    "models/release/baseline3/best.pt": "1c16259c7b18587d405171c90a749fbc7b594cabfe0bdda09ac71bef82d5867d",
+    "models/release/baseline3/calibration.json": "ab81185188cb002f0b23fa4d292be990d9dcc964b0512f634059caaf9be6f232",
+    "models/release/baseline3/detector.json": "6269179ca8dbb1d1e3c5e00dc65c47c6f75eb8caea5c5520923841470904b9a8",
+    "models/release/baseline3/selection.json": "b6dddfa931b787269ea3c7304e9e8a05f47dd335e1534b54e1bf4e48abc3377c",
+    "models/release/baseline3/size.json": "82c2b143c809f1a20b7e6c3decc8892d6826a6c04d3e9a5b907ef96037cc853b",
+    "models/release/baseline3/training_record.json": "cb43eb4b4546eafead85b249bc9c7c6e7a18115192fdeba8753aebe2c106285e",
+    "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt": "961a7b5211e2f812437af57a0b08f024a65fda2e09c0b3c38b49080577c93520",
+    "predict.py": "395a6bd91571cf06e23a9e0b2cc8ace4d373df079ffcfbe55eaac36eab278b8c",
+    "src/evaluator.py": "f8c5330895a577c4cd80bc353aeb81f2e86579a51971a85370acca39a7533248",
+    "src/models/baseline3/candidate.py": "a78dbc752d9b16704c17bad61d7d17ccf8923938d9c30c83346ff2afe8721083",
+    "src/models/baseline3/geometry_repair.py": "7e768a97e6b8efc0a13402e98fdf29a008bbf144f0527cee470a3e72b1a7d042",
+    "src/models/baseline3/inference.py": "a4e1b2eab42e23b7a48c9e855cb407929b7394d4e234c6bfbaf5272e958ac342",
+    "src/models/baseline3/size_candidate.py": "a94e3f6dc3a982f7e2148c91390eaa31736dedcd1d6154870f08d963cad2f754",
+    "src/models/baseline3/size_repaired.py": "be330872842404e59ad3fc25d44cd0a9be409bdf6c09701ace1872ef1b476f88",
+    "src/p06_foreground.py": "b854324a93fa8f2f8affb5f01f53c8812140c56260ed3c02f5bca84d6fb8d6f1",
+    "src/p06_geometry.py": "148377289fb80d4077d657e0d0456f52709d1815aafdde570cbb474707df0e46",
+    "src/p07_bridge.py": "b83d750583ace0c77760dadb1f4391051d24240d55836acc3c6905804d29279c",
+    "docs/stage3/unet/inner_hole_optimization/results/holes-20261206/freeze.json": "f791903c2a59ea91cbd4f943daccc03d83fd23913c7f7a4896ad4a69330826fb",
+    "docs/stage3/unet/quality_gate_calibration/results/calibrated-20261206/freeze.json": "22a58165e9b908f824cb8276ccfb67fa689bbb8d3d9b849e2cf751badca53f68",
+    "docs/stage3/unet/semantic_background_subtraction/semantic.py": "45967bd70f7901ddd52e550401f420d463441bb047d7a5f5fa5366e5bfacb212",
+    "docs/stage3/unet/semantic_background_subtraction/experiment.py": "f493100f0210155496b1f00568e8fb30ce67ee444b5745ff000a9843dee953f5",
+    "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/oracle.csv": "caa6cac81fa201959722ebc3b1b85ac33e5d6a5fb01130471678fd80574eee1a",
+    "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/controlled_protection.csv": "1d8cab5365e3307d331dc71e69290cd93afb960dd62603f5d9533b30782d6f40",
+    "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/development_polygons.csv": "ddb7355c8e35cac808251e826d292d37d8ac8f57662e2f31acf10ecece5e603d",
+    "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/development_system.csv": "d8dcd4c6f5dedafa068426c86e19f497de50a27fdf607cd4517779a2564738d2",
+    "docs/stage3/unet/reserved90_comparison/audit.py": "dc0bbc7af87e1785ab0c09c8f9d3f214259ced48de924f32b7c352db898721cc",
+    "docs/stage3/unet/reserved90_comparison/compare.py": "e36cdfaff22cb271baa635f5051636f09a7b427f55344067aa0c2822ba01626d",
+    "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/freeze.json": "a30000515a37bfd4a4088037cd096f70f30b29bc808e4b0b3d86676c1035fb0d",
+    "config/improvements/unet_system_ablation.json": "14ddefb041feabbeaba439798d358588a0e853d5a06e9fcaef7b447825e8de6a",
+    "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/val80/receipt.json": "a5b6a8ab4b78ff08926f7235435da94435c6e892f5b1ed3c90237f95817cab5e",
+    "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/val80/system_regression.csv": "f541799730ca415429879814b79cf8cc334c9eb286ecc09c98ec5d790c68d8c1",
+    "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/val80/per_image_results.csv": "6cb1f7b14fc80c45b54e7722717e939447ff8fc68481ec8bc3c03632a623d753",
+    "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/val80/trace.jsonl": "6bfba33e2f78c00f1b44241146c2a711c43cfb7c0399be791a58e6ecbe6ae8ee",
+    "src/work_orders.py": "ed06f95bf85b99da16167dc924510310a04acf3a647068123a62109cd9543507",
+    "src/models/baseline1/features.py": "68d47a25e9fcd342671f05d6a870e30cd52492b0be78cc896896d253c724ba21",
+    "datasets/mechanical_components_v2/public/train/images/G01.jpg": "acba05d94ffda7b00f08844ef504adf7ca7c79a30e1f47fdcdbbe679330ae1da",
+    "scripts/stage3/unet/evaluate_system_ablation.py": "56ca3f117e1fa3087421094b9e58b0f170cdb5818a5908a2cc530fa2f826e39b",
+    "scripts/stage3/evaluate_geometry_oracle.py": "56c9df0c5b3eb771fc16ca39c1e1227c6fcd7ca64209fb4bbd5f32d324a4f3e6",
+    "src/improvements/unet_system_ablation.py": "ea7fca64cafd47efa82b5f78c29403bf535708bc1abeb00d6ab09e381d1b3087",
+    "docs/stage3/unet/residual_explanation/scripts/development_gate.py": "1051d7f1ee6b5f9fcbdeb68940e159cd27517ae7d47891b86724732211d66546",
+    "docs/stage3/unet/residual_explanation/scripts/residual.py": "dd8291468c8f5d8dbac01f2a6bdd73af3ac5a3d8d884f1f18a9a2d62e8169cd4",
+    "docs/stage3/unet/residual_explanation/scripts/run_replay.py": "1ffbd25f9e4cd76066efee6aaf27759eace8d50420a666b7b5ef85ee57a2be68",
+    "docs/stage3/unet/residual_explanation/scripts/summarize.py": "decac9cc23894da1e79f0194afe1ce4375877ee012982ef45409dd70969381c3",
+    "docs/stage3/unet/residual_explanation/scripts/test_residual.py": "59e9727dd959d8c7fb0ce38f72084ab0050a790445264f6a487eb2634369cb41",
+    "docs/stage3/unet/inner_hole_optimization/scripts/development.py": "b8edadcb69f207337b218a91718252bc3f998e85cc70537e2b2aaf53144fb7c4",
+    "docs/stage3/unet/inner_hole_optimization/scripts/diagnostic.py": "f564f8ddc012d51a05d507342fbe1fc517ce8cbec655b543833df6f045467366",
+    "docs/stage3/unet/inner_hole_optimization/scripts/inner_hole.py": "c8aeb068994b6145135b5b8d3244fbaf4652571fc78b84b70580fac1bd63e1d4",
+    "docs/stage3/unet/inner_hole_optimization/scripts/summarize.py": "2f53e5eb6d1c77cfaa463b6a37e4c67a05cb14aca16a9dd21106a903179e3115",
+    "docs/stage3/unet/inner_hole_optimization/scripts/system_replay.py": "30063e06a11e2778ec91af865be5511bc37bdcea06c10050e58f7b705d96947a",
+    "docs/stage3/unet/inner_hole_optimization/scripts/test_inner_hole.py": "41409ef98811138435939c4776a571ddf9d10babb675e050ce671c8739f12eab",
+    "docs/stage3/unet/geometry_assisted_recovery/scripts/audit_representation.py": "da9c67f73f0d7d47e17eb870db18ab497445583b3115c57fc595dc965f3003b0",
+    "docs/stage3/unet/geometry_assisted_recovery/scripts/compare_abc.py": "6b513116d185b28477b218c01708a64682d5f74814dbfc4bee05f7327789dc0a",
+    "docs/stage3/unet/geometry_assisted_recovery/scripts/develop_geometry.py": "666d277b4a6b4eba84db80b3591096418dedafe115b988d4d97ba408fd63a7a4",
+    "docs/stage3/unet/geometry_assisted_recovery/scripts/development_control.py": "278291861307dacb1edc583cac36d2cf69284aad04625e6f5fa4c4317e184c0f",
+    "docs/stage3/unet/geometry_assisted_recovery/scripts/recovery.py": "3ee57c55f25e46bcd9a218884dd214bb5f4b0b32ec35e3713a30cbe158f0a404",
+    "docs/stage3/unet/geometry_assisted_recovery/scripts/summarize_recovery.py": "ebe6a6334f5c0c72ef8b6af041824b191895aaa8d00c39196548911286f97426",
+    "docs/stage3/unet/geometry_assisted_recovery/scripts/test_recovery.py": "cbf3ff2eaab0e5f5b2c09814e82dc7754f765d299cd761234c8af36d65881381",
+    "docs/stage3/unet/quality_gate_calibration/scripts/develop.py": "888d6532930067746e8f8f5cfe8aa201194338343420ca1323b8e9c86bf05c8d",
+    "docs/stage3/unet/quality_gate_calibration/scripts/quality.py": "ead7c01d08237ff284b1b8c99398c7febb9d9953e25e73ac4e2a2d6906ea6e5a",
+    "docs/stage3/unet/quality_gate_calibration/scripts/replay.py": "d900cafcfe017cfe3dc3edbf1d6b312fc07080008ac9a0221227b228f25bcef0",
+    "docs/stage3/unet/quality_gate_calibration/scripts/summarize.py": "fc71c1a13357b01b4ec5f10a61d951cb4e8ce05d120bb3345aba31db992a97b0",
+    "docs/stage3/unet/quality_gate_calibration/scripts/test_quality.py": "9c0e1535cbf5e9e5ace4cf00a013621a35fb994491188dff7c556c7e92414db6",
+    "docs/stage3/unet/washer_interval_optimization/scripts/audit_washer_data.py": "c490f96f981881a24407bde6ed7c371b607f9090f9b660609d3a58354bf3776c",
+    "docs/stage3/unet/washer_interval_optimization/scripts/decision_policies.py": "fec09bdcd59be589be834016dd2b1af360209dda49f284bfca19618184529c18",
+    "docs/stage3/unet/washer_interval_optimization/scripts/evaluate_baseline3_review.py": "7b104be190e2956807a5f5ebd202c00ff2834b36cd3e7705d90d4a237c724050",
+    "docs/stage3/unet/washer_interval_optimization/scripts/render_results.py": "80eba95edab381ed0a363edf2520071946738643abb759981808ce54c64ad8d4",
+    "docs/stage3/unet/washer_interval_optimization/scripts/replay_revised_protocol.py": "ecaeac115364ecaa85c0ed423fd7a9c9f2236b8f3f0548022c84bd1f4e907d18",
+    "docs/stage3/unet/washer_interval_optimization/scripts/run_experiment.py": "12d852d7b2f933ac8918b0542d1e8b691c6a8d2882d491988128c50c83f673a4",
+    "src/models/baseline3/__init__.py": "81914d286f0cd1178fbf0cabe960d29f43bb798c1f0bf319cf9850efaaeee7c3",
+    "src/models/baseline3/metrology.py": "b76010e020fb431d933ab5eb5c1f8bdd0e2421f344692bb697c193853dca7c26",
+    "src/stage3/unet/annotations.py": "d8479cbe5cd766909a0d3a0aeae836f5abc07512ba69661a49923429c0be1c11",
+    "src/stage3/unet/dataset.py": "055af1a12adc23f06157f861a2a9926277c042394d5d27984bb7cf78d819edb6",
+    "src/stage3/unet/metrics.py": "8b965dcb6a04faf211cfede0bee8f43e13d388ccede685efa2cf9db59d36103d",
+    "src/stage3/unet/model.py": "01c4bed9babddbdd2f963661ec7a75d761793b9249071b4cbf270b54bbb91d29",
+    "data/stage3/unet/dataset_v001/annotation_audit.csv": "afd10c05432f43ac509df6cb173b71b8ea10121772a1d0ca37497af61291559d",
+    "data/stage3/unet/dataset_v001/annotation_audit.json": "266fca58bc006a932fc4dda1958382d15bdf2d5aa1ce4864bfecb29043e406a8",
+    "data/stage3/unet/dataset_v001/annotation_audit.md": "a7ef16b21777b61f673fe1e51b832573af95ee0c6752fa4dee2ee3addc156b9a",
+    "data/stage3/unet/dataset_v001/batch_registry.csv": "5c5085fd4774c2ca72f6b2e83891e3b8b96109adf355b072bd4239261690cfaa",
+    "data/stage3/unet/dataset_v001/image_registry.csv": "13cdfeb464af15582d1ffa492c976394c8a250806b701b3488603ac34beb5c2a",
+    "data/stage3/unet/dataset_v001/accepted/annotation_manifest.csv": "1643ccdfb71aee8fd749d83f74353ff9960683af47b6a18b3911f2b8a5f197ea",
+    "data/stage3/unet/dataset_v001/accepted/instances.json": "80d05d3ea2278f92af1b0e4f64684205458f6b17b927693bba31c2c1f2d27a64",
+    "data/stage3/unet/dataset_v001/splits/split_v001/split_audit.md": "02a562406a4722f430610f9a731da2816aac7e1cb0c8b203db2bab2158d72dc0",
+    "data/stage3/unet/dataset_v001/splits/split_v001/split_summary.json": "3110b3dbd4c02342fc4a38771e0da87af854085f98ac8a8c3d1a01edad10c234",
+    "data/stage3/unet/dataset_v001/splits/split_v001/train.csv": "43018a63ce38e9ef439a5707680ec6d50ad15974f80c5cd95d629099f055ec82",
+    "data/stage3/unet/dataset_v001/splits/split_v001/val.csv": "7a0bc98305d76cf43e5cf59cbedf03d00e55c29559f007d3a82fad069935c0c2",
+    "data/stage3/unet/dataset_v001/splits/split_v001/cv_fold_1/train.csv": "8f572c9a7df6f2ae5d179b9e4392fa004c8eecd06e75217a0e631167d62fe426",
+    "data/stage3/unet/dataset_v001/splits/split_v001/cv_fold_1/val.csv": "2066e96431c92e7c060b15e8d307a1714367f30a629dc3676c57da4ae1e39dee",
+    "data/stage3/unet/dataset_v001/splits/split_v001/cv_fold_2/train.csv": "370e9e54f69cfaa15677ae8ac369b2c48255e738925731a5b5ea6b5e53ec6c73",
+    "data/stage3/unet/dataset_v001/splits/split_v001/cv_fold_2/val.csv": "b4802623611610db5acf9a9767f5056c7180eefb5ccfb878a8319aba4c88d6b8",
+    "data/stage3/unet/dataset_v001/splits/split_v001/cv_fold_3/train.csv": "c9876be5878b4fb7bb8b6792204024b00c18e5d836e73b2c4dfdb3826290595b",
+    "data/stage3/unet/dataset_v001/splits/split_v001/cv_fold_3/val.csv": "25cc8506fd66aa7a347c17fc32c0f07df3accd594049b9277cb6363855cc9621",
+    "data/stage3/unet/dataset_v002/batch_registry.csv": "0c05794c29880180d16b384c8c4ffbcbc88bad35f0e1e4ca825ab41a1d431ee2",
+    "data/stage3/unet/dataset_v002/boundary_acceptances.json": "8c96cd32f5ef278f68ee933d2b9608f999f8b697ed18479489e58866bcbf8453",
+    "data/stage3/unet/dataset_v002/cleanup_baseline.json": "77ee22a603f941017a575ba05ae7a12e189994f05501c2a661d96cfb22254196",
+    "data/stage3/unet/dataset_v002/dataset_receipt.json": "2f90f4dd80ed2715a1cf604dc39b3a8724b4e9360b3809a8e3fd4727e63a52f0",
+    "data/stage3/unet/dataset_v002/image_registry.csv": "0eaeed22b42f263022b7ee944be9a27259dcbf039629e3fa0748a428a5034c45",
+    "data/stage3/unet/dataset_v002/accepted/annotation_manifest.csv": "3e7bd5675cbf52019c548e72456377f52ee8e30bb9e302425b54e8b1e1a7b84b",
+    "data/stage3/unet/dataset_v002/annotations/A009.json": "709082674f87e92cbad0abb3722cd8569eaa4641bea241082063ba32aabc3d1d",
+    "data/stage3/unet/dataset_v002/annotations/C02.json": "4fc85e396c0921951954fc7d825250aeb8b60c972f6966e47a1dd203f23d3f96",
+    "data/stage3/unet/dataset_v002/annotations/C36.json": "92441c35fe756060918ae29dd51713176c5466c2e6af04589af8ccf265e40d24",
+    "data/stage3/unet/dataset_v002/annotations/C37.json": "b752ab6cdf3485adfbafd14a392a8f61e1f25b4de2e9eb747028cf2e422ef6ef",
+    "data/stage3/unet/dataset_v002/annotations/C39.json": "db25a78ea63e51b925b2acdeaec3fa6ca7fddeea70a61f12898dd06704b68ff1",
+    "data/stage3/unet/dataset_v002/annotations/C40.json": "f52d824ddf69c770daf0739d5ddf1676970be43a53c4628bf05446369de711e4",
+    "data/stage3/unet/dataset_v002/annotations/D45.json": "88d2ce00099f974ea570f27f2d7d45fb0ffb0de947a1cacdbc51890d509ef200",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_30_IMG_3342.json": "15cc1b57758f08cfbac28f258b8069e8a1c803d816577a640087f1ade4a4a83e",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_31_IMG_3353.json": "ec92a0561035d13aa9cb8a954e72375f8658c279a4dfbeb7da21d0dcdb17cf6f",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_33_IMG_3362.json": "5cf270655f80e36565274a0ed5227b25c9a93e7f57e4ba7d4aa28b95e164757a",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_34_IMG_3374.json": "0f1e7aedae462d66fa25f13386f0f63a2bfc07abafb4c9e72272b75b38234d6c",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_36_IMG_3382.json": "8cb0c87e0f752bdccf69f0d5022a676cb2830f9dd23e573756e2628728213c52",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_38_IMG_3404.json": "51b2389ecf52ec39aae3a218f9a3718e124b46ea57fed8b193722f82327870b0",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_47_IMG_3444.json": "152c7babea857fab79cafc7ab6ed8cb676c62561654fd92ce2ad81ee195a4778",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_48_IMG_3450.json": "c9a107fadddf6471419b54ed2b8bb0257d40437fa4ea859d318156c841525dab",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_48_IMG_3451.json": "ee39bc1f48691056f5beb61034081e74b7f7f2dfa67447dc4982298a32b255b7",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_48_IMG_3452.json": "de826581684f975bde2c9f4c23a2e9308a3f1c17723cb85588853a16487009ec",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_48_IMG_3455.json": "49fb54cace144e79fa087fac1057471524d5ddb6cd5c927b512c31c777f3d57a",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_48_IMG_3457.json": "fbe710a55fd64c59c5a688a895f4db39fa1d313bbd09c1ae1940be7f7aa787f1",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_48_IMG_3459.json": "a77c42e2bad6926794c63cdb3cf3b34af70cd03e8c200181d956409c5c3de2b8",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_48_IMG_3462.json": "8645ded205370dcee19922079788d6280745cb1887f17c414cc4f21ace6a2548",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_48_IMG_3464.json": "0b372be6a6daedcc8ccf7249de281ab3438e50de6c627a85140806700f39efa2",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_49_IMG_3472.json": "f1e831bfad4c04fdd9fc15e58cba73f067f2a3c80cba7e9da506d71c0597cbae",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_49_IMG_3474.json": "37f4d989cff92195d95e544f6d781bdc386879cc8485223140ea46ddd21b3847",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_49_IMG_3478.json": "827b625d08010525bae84e5dd5d7a164ceb88b813026a166c2f82760c59bea55",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_49_IMG_3480.json": "fa8d27ff5950d3d56b46f4d0b0f7987ea5a79c5bd727b0a6f491feefa77839fd",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_51_IMG_3489.json": "40fdfeee6a138e2a941e09a196e80b3d2d9b41ab362e8b51e4893b0f30838dbd",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_54_IMG_3508.json": "f46369bcc328a7b6a18029e46747f2c916095eb009d60a61b366bfea0c595de7",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_54_IMG_3510.json": "1d2c53e9dc80ccdf3e1ce18767f4a1a7dc5bd09b53b7e92fab06b1abd3962cdc",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_54_IMG_3512.json": "078522e8c66c87704263786d5a85bae898b5d0ebb2bc82f268a92ed5f2ccab0f",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_54_IMG_3513.json": "4f20e93770ba1d58da67f05de2b27ff484c0c6f359698fb5069e3a867f0d51c8",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_55_IMG_3515.json": "dfc5a7696a6d7a8cf586060619adbd7206d9f60c1d9952661040f40efdfc7ea7",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_55_IMG_3516.json": "05f203060d829604111dd8cf702885204862a163a4f990450bb9a271627ebbbe",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_55_IMG_3517.json": "f5c12968b352b6722ce1bb55838482aab474cd1a1e1c38450902236749299592",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_55_IMG_3518.json": "cf3bc2e5af14e6c54dd94a440ffaac6d0115849b2e00f32d91d3ee1c3190e127",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_55_IMG_3521.json": "de72e28a3e527cb7d6bf8b7cb103634bba79e0561b3ae891d26767ff076edcdb",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_55_IMG_3523.json": "3a2659c11848385090073a5c5cf75587f9a1183ffd6b7496fcf64006b1c56156",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_55_IMG_3524.json": "8fc14c0b49b633c4aa34c863bb577686099aa1894508402ca8141fe2f85e0a88",
+    "data/stage3/unet/dataset_v002/annotations/D_2026_11_25_21_55_IMG_3525.json": "b98938dd909efb5f8a0d218999f0d53f091539b7a9633916c3c64b4be608c185",
+    "data/stage3/unet/dataset_v002/annotations/E02.json": "137e36c2a3c1ae21be5ef80bda714e9977e30aef48b4d935b174d407e80f0b34",
+    "data/stage3/unet/dataset_v002/annotations/E03.json": "5284ecaf67ea483e1e6a800a99d618cd329c944c47252ea2ab205440734448db",
+    "data/stage3/unet/dataset_v002/annotations/E10.json": "8e185e932c844fd4bccfe0b950c5139087b80ce9de6698d9e0de890848a7e0f7",
+    "data/stage3/unet/dataset_v002/annotations/E22.json": "371efea430ef097a24eac0e0851f389fa47bee170ecb7aed01ebeac6047172d7",
+    "data/stage3/unet/dataset_v002/annotations/E40.json": "1501ee0b4356d111ca68acd7d2a7564ebdfcea091bbbb44610425cdd27dc97e3",
+    "data/stage3/unet/dataset_v002/annotations/E42.json": "2d82593bfb82444b74b083534a7ffe7c52805b07fe659391b529c510d00b4518",
+    "data/stage3/unet/dataset_v002/annotations/F13.json": "2ecbc95c4460cee3037e11ece28b51f4991f514405f19a8ceae71e4adc7d025b",
+    "data/stage3/unet/dataset_v002/annotations/F17.json": "90f01b2a8f18933a0a4e739a2e2d6b6f04ef94a763d7c032cfd5e4055eec7e07",
+    "data/stage3/unet/dataset_v002/annotations/G10.json": "17c92583f9f09eafb08e4a39fb77ef757910a8c85c62dc3056c7492f8ba76d9d",
+    "data/stage3/unet/dataset_v002/annotations/G14.json": "991212c12af716c7fd64b2a7df9d5507c06994f2f0bab2cdbb48937b94107903",
+    "data/stage3/unet/dataset_v002/annotations/H048.json": "18582c758e9ff59ebfc96a1c1b19c9c876032e57c7a9d9bedc4162a8e02dd3ff",
+    "data/stage3/unet/dataset_v002/annotations/H085.json": "89cf13485b43bf84ba38f59784357ac41db8613c9407246107f0e4d9f8dac0b2",
+    "data/stage3/unet/dataset_v002/annotations/H097.json": "82906cd1cda5fad34e39e4e539a9e90b834d41cff087d7146623bcb3a24b3294",
+    "data/stage3/unet/dataset_v002/annotations/H100.json": "581dfd24507816bc3a1ef52ea24cf9e83dfe691e91ec05dc7c943b97106e4240",
+    "data/stage3/unet/dataset_v002/annotations/H103.json": "f56bdf2676591c78a3cff5ce7fd4a22355ff186ac0c193d9148f74e8be118c53",
+    "data/stage3/unet/dataset_v002/annotations/H105.json": "af88bce7eddf45d92701f2eddaf9fe26e6c1ed0bc29846b64889d6b3e8918ab1",
+    "data/stage3/unet/dataset_v002/annotations/H121.json": "47a160f44534d2ac0d1f86b099aa5beae0ac2210590caa2c2053d2d8390461ab",
+    "data/stage3/unet/dataset_v002/annotations/H123.json": "3345b79c05053a4c634f1d39273b0198c7bd00e4b66050da71f7a0f5f6014da9",
+    "data/stage3/unet/dataset_v002/annotations/H138.json": "a99a6ed22cc6114863dfe4578f762285d12608a666aa85e392d488117c6fb2ef",
+    "data/stage3/unet/dataset_v002/annotations/H139.json": "6ec9626709de90ac0681731f5f6ece612a473791e8ec44412681fb730723de55",
+    "data/stage3/unet/dataset_v002/excluded/instances.csv": "0f1668bc191842aeeb9067ed3d82ad076831762f465aed71bbcf72514b3da589"
+  },
+  "data_hashes": {
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A007.jpg": "2c0161d27a7859fe984954b4e5639ae3aa50eacfd1565ff07dbd14ea9f7f6998",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A013.jpg": "07eae056d6742533cdee9653b53ce21285a706c851c34e23f50b9f305280c8f5",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A034.jpg": "f7a5054c06eabd10e9b3973552608ab7498383a9e5269d30f18d780a45428ed6",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A035.jpg": "411b7d6596c266278182226a93cf4d54e594d09c159a5573c9629c8a887551ab",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A046.jpg": "d513b362674b3c06c7d331c8c7f0a513b70a20955ffafc94e130d200184154b5",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A047.jpg": "e24335d75b609d12e707d896960d78e95d6163289f861e1f95c5d4480caa52c4",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A051.jpg": "8bf20d93bc5ec7ecf8dc20ae9702725c59f77c519063cef58b3da30cf49bce9d",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A138.jpg": "ae13d97d8cf413c6cd683b46a12df8b92d3002657156cccb10c0dc1f8c3702e0",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A142.jpg": "89f04a1b67bb26a4e338c724873eb50daa01f1d7217c1b99d3e4ada575adb936",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A152.jpg": "97c4a7359de285523c814d933f51fe94795571983eb55ab00e0c96aaf4fe11f8",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A155.jpg": "207bddf7253e67feadec42fd8aa9f15d022c8aa64d9c5b08d4f31ce3a048fa3a",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A157.jpg": "c973539d206ae28438a1314320abe360c3cfd2d776259fa7190f303371429904",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A169.jpg": "ec52940bb7139f257ffcc9b0dae649cb116998169710f20f6aa9881b70d07c7b",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A179.jpg": "9920ff17675bf1cacf096f41b92540eb81114ed2ddbcbff68882d67a6ac7bc59",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/A205.jpg": "89ac3de81f44c9f3456be488428f282b90be3a3d49ab10fc5569c28a923877e5",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/B17.jpg": "bf17f2bda145bcb2fc4b9398e175cec4f1b73828f7de533d693021a10e7146a6",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/B28.jpg": "6ef58f779cd3c10ae09f72228d5f0e2e31fc1c5277723ea4ee6b8e276142fae6",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/B32.jpg": "b786cf652021f31c5e8816e84d568f519d3ac6dceee8cf7493fc41a60e48f1df",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/C11.jpg": "531bed092356954499a706dcfaa2b8f4cb84bca546a0c36e7dd4b6f1dcc85df1",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/C20.jpg": "3618a6e88c57b5a85d2aee8cd2fc54768e4549115ba05dcb884e4b7bf4d29c1d",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/C27.jpg": "50853bbf2c7e8e31c2c6e958fc29e83b6ea71ba152eb58b58b1c42a7e2d39cac",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/D05.jpg": "78c52def349090e81158568d3ee03fcdf21a1bf350774a6bcb63ea1250799df3",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/D19.jpg": "5e6d37ea501a77c8dab3e211b79dd87a1821ba1e8b7ba18e399da61430ee4429",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/D28.jpg": "62ea4c32c4b2ed528d20ea9b1bf61d4f06cbf647552843d11cc22ec50dc86595",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/D47.jpg": "fa7f6d4b3c4c36087987851031560fa159c2ed831e196936d8100b7a9043ecc9",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/E14.jpg": "88ee9d26b75166b58c454ad10497d08c9583e2e78426f40175e121b136e48fcf",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/E21.jpg": "521248d545836b8d491c179271788a45c2493c8e3692d9f4ac25845383dae600",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/E24.jpg": "7b3e83d54b43107968d4432d869160e7d28a409ac4c3750537de16b0c561b981",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/F11.jpg": "e17a12918e590dec940b240d18a8f6694c6606a3f6fceef1ebe3c5a63d1e3a99",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/G09.jpg": "94a8d392887cb59a43987a4e6ac6db4650d3db7b6aef7ef9fc01bed16e9d37c1",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H001.jpg": "ab0559945eae4b70d78b1001b24eddb1ca8d3db81c09fb5b4c36da96e52f9130",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H003.jpg": "776795183bba23b0e081cfda25b62fa16983ca4cd77c0cbc27fd441a2cdc1af9",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H006.jpg": "1ac6b29877de0e5cba06fff14ded8b7034338344e991f9124157a79ce4df88d6",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H007.jpg": "ddd98dce80033e1d5b8d54d014517b46aaa425f751cd3c44afa694daa0113ac8",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H012.jpg": "7b4224e78e377a4b18f8675fa018b1d57aa2e75f2036c868a0170f9af253c981",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H013.jpg": "ecfcfedc6d06cb41b92d91c64cfc0c70adab2110ee6aa617d0c1b807b054515c",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H014.jpg": "05116d60fd71e265845f0dda40f20e0976af2b682e61f4daa77c6f2e74bc14a7",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H015.jpg": "a86d956f4b370f01c5ee0a245dc25286b409fba0de761fb7572bda4f57e961df",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H023.jpg": "14514c4cddf5e8eddea652126ac081b812245bca69704d4bc664fa8c36348a7f",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H024.jpg": "bd6a8990872eb035b4f684e55730861ce5cd523052858069e8ca85da08d13635",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H025.jpg": "e6637628fcf738132d625cf18213ef0d3046ad2d112df85bd29ee988bcd84169",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H027.jpg": "20b3d582b0ad7a7519b78ea9cf56c7a8f3ec6a2c3be4e3a2427884e2ff51e4a5",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H028.jpg": "90bde1a0487b4089c79608c70b393ccd18d40a0ab0563b8e7f8bd7359e1c43ea",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H030.jpg": "7a611da4b409f7f32e59542875a2fce16564de5d056e93459b2321e67eb07332",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H031.jpg": "890f00e941c36905aa381d6c99a69f2a40cc15d88c71d33dd618a4b495a6af83",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H038.jpg": "3232deb43c3c87c432f3f9c120eaa1b5d93d386ab040091fb99f19ccb75c06ef",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H041.jpg": "427d781d289882651e06d1b412933a68dd774b2c7aa3fa6fb39984a7ef06c999",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H042.jpg": "d9a6fcaa2e120fc92898f3897021925cff9d133213edb31b741c148bc639fdd1",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H045.jpg": "c5f85f838773cc452e8627a93b858b5447b4dc36d295bc981f2667cede68a1e5",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H053.jpg": "55ba751dfc6ccb063b841800d31594e0d7614cc264e055f7d77a412e806ef31d",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H055.jpg": "5d8162acadb2353825a7981e7b9416b0268f0a6e8e9bf6d28d8ee74a17a5e3e3",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H058.jpg": "aef3a7f04af8f949bb13c08962ca362ed601ab75ee4ee0912d13d1d1c5d43a86",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H060.jpg": "92677e849733a9ff2adf446a10d8549339b931c98a0f315c6fa5ed0cab77aa3c",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H061.jpg": "ef35ca276f2e94f3e6a441f9e3c8517196bf33bbd623b4af47b70ee55bfe3cf5",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H062.jpg": "31deb1f9c594d2b4cc26c5a2601e58acc08b79d991ed74320f35d54970d4fd67",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H063.jpg": "4ed7a955844592aff1153c43249f73a16bf1a1f14fe8fcee38a5b6d58ae0a666",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H064.jpg": "ef72ea3d518c878c397b22b3129d5ef2f52eeda2422268783f36778e8bb4058c",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H065.jpg": "f44360171c60bf16077928251d8f310ee5080d9bfad79f910a143d02b96fb26e",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H067.jpg": "99ab7ef5ffff38b8a5c391f60f6fec6342b47c94fbdeff5dee6d20636063a713",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H070.jpg": "84a545de6a3bf8e8fd3918cc48ae4885b0d0b73fcf44c81b98ad161028043d12",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H071.jpg": "f51bb19e8fa0a0fe294018394a4659c8df7bf94bcc4a3adcbab0a54e50ed0560",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H072.jpg": "78500a4ee5343ab541933d22c28d920f590d31c9adfbbf305bab2110bfd94b2a",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H077.jpg": "cfa05e92da2b1fc2b99b123322065bfc9f8bef881de0bc1e39808a8497298ade",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H080.jpg": "4e01d5fac57f2c77f4ef9476d60fd8fe8ec2cb8e242eb003a1db7b71284468ef",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H082.jpg": "e722fda732c3cbbbe9fd1e86e0144c895a6fe009844b6e6e85379cee3e2fa888",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H083.jpg": "a8c28dddc46add5837fe89122667b65a8f2861d5a888fe51cade9d8739ff4ac8",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H087.jpg": "b1a60bf897e8f3c9f1ad7977ccd1f9724b20a13fd5aff1542a0a62821ecdb6e7",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H090.jpg": "e6d733b8d8d184e826da873e4bca9a8c9397e6f8e3727794ddf625c9ba759d98",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H091.jpg": "d29cb497fc09de8c88f5e6bfbe2b3185ab0e5c842a08a94aba7c2e12ac089a7a",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H092.jpg": "1ded7ff25653f0f5cb4486d814d3d3145d4c7ec4a3f2dbf5ae37b48988a334f3",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H093.jpg": "a7885512d44ac5f410ef1f462f08bf9cdf8e2c9716ecd5a691f32737f7ce4e57",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H098.jpg": "4726f6afc0209930d01411b074a93c5d304b191f9eeb4bbce663244121d7349f",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H101.jpg": "c588d7c7d33ece0fdf0da1cab9dd1a1b0cb382d28e7e36288dd8c0e8ea24beb3",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H102.jpg": "3694dd2b66b020c51bd1ab7a6275c510f67c6fc9b56b636cf295366d348a54af",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H106.jpg": "325e26eaa6a999d2b71caeca5f3f135d97b77a8cb479b1c3a0118be82ebaf1cd",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H107.jpg": "ee3a64b54d0e8d347cf08ac486a80a9fbff1c0d8ce8ae9dbac6180d30e9b4487",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H110.jpg": "e7bfe9ae54fc9779501dcc4b6de57b8b008d9749afbf2381fe778c8655288fa3",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H113.jpg": "4b954b10d714678b7c8027b3cbd4f33814351a4c0e5c170aa7d44eaab267b6ed",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H117.jpg": "5ea7b3b674201d7e99f793c7ca016c06f40d54c0301f108e7c4b4613a79acd57",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H118.jpg": "76ac696ae83646845257f4b7772436c632bc4a41d271a7af224e3ef38e19e8c0",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H120.jpg": "a13b5cd04495db029a0d855250efff003a0129277fb9b686df2ffcd7e8472e99",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H122.jpg": "b8f3cca7426d8a74ea4be1535e5127faedbf196c5dccd5fdb709b37345bec5aa",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H124.jpg": "394417db15540ee2733f6d02a777a9487e3122746c2347349ac89d9626d6336e",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H126.jpg": "bbaf73612078d74d48f4ba96351606efd7e926d5ef27551d2922d07d69541e13",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H128.jpg": "c1eac017e717fb90ed64e959e219598081f764b6af6d11c9b75dcec2fd3f0a16",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H129.jpg": "c7ef7fa1eb73aea9968b6d24644b1c56e1a8b60489f45ad7147396df8eb58cd4",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H132.jpg": "7faaee2218b62f2bf17746849be10714fd39531357f84866635b264e419cba5d",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H135.jpg": "c703e4d4905e1f26015e78ab451b5d951102220fe6ce4c8cb9edb59ee96c6935",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H137.jpg": "7758f9c26c6123068820a9bc26d6d74bc0bf51cf64f3c70809254233442aa214",
+    "data/sealed/mechanical_components_v2_legacy/yolo/images/test/H140.jpg": "ef87922a99a00288ccb66ab71177198503729f4dad6738b7b2235f17bd755477",
+    "data/sealed/mechanical_components_v2_legacy/splits/stage3_crowded.csv": "cd4f78e42f97d713acc2164f5b70a9ab7055900c8741433d5c14942441c12aac",
+    "data/sealed/mechanical_components_v2_legacy/splits/stage3_crowded.txt": "2aceffb270266e3a003c6a25fb99f39977e0d3b2e29ae0cebaebbe520f46ecb1",
+    "data/sealed/mechanical_components_v2_legacy/splits/stage3_edge.csv": "9ccee9965a8650c346fbdbdf5df136230ca828ff5b189a4adad0404bef240bc1",
+    "data/sealed/mechanical_components_v2_legacy/splits/stage3_edge.txt": "6f0cbc16ec7864828fb988c548e2727d9b9138837cd8bca37dd164b18548fd7c",
+    "data/sealed/mechanical_components_v2_legacy/splits/stage3_normal.csv": "273e67efd4c57c5bf71ee81964aaf70ac99d4f720c38d3599bce5b14f35ed171",
+    "data/sealed/mechanical_components_v2_legacy/splits/stage3_normal.txt": "6a5508e2e162723bcc27f3a98f2b0c9dbf9480fd9451024c288e682140c6093b",
+    "data/sealed/mechanical_components_v2_legacy/splits/stage3_test.csv": "968cf80706d6a0d74a461ad882002eff975ea71bcebd9081bb09d3556fac9e2a",
+    "data/sealed/mechanical_components_v2_legacy/splits/stage3_test.txt": "ac7849c489aaaf79fa185086d61cb308dc1f1ff6325fe0934faafbf9c5b8e5ee",
+    "data/sealed/mechanical_components_v2_legacy/configs/expected_counts_stage3_test.json": "27ec0af91a1c52004958418696795b31e11c08d99a167561f6bb0d28f9ee3961",
+    "data/sealed/mechanical_components_v2_legacy/audit/freeze_20261126.json": "079e9aa4b189722cd8ca0aae9e2257f1453b4ac13140e088ad01b4b4339bde42",
+    "data/sealed/mechanical_components_v2_legacy/ground_truth_images.csv": "c356d7a2a8d344768f40b91a84c29ddcc19b7f1ddb79b91efbfb4c422dc9ba51",
+    "data/sealed/mechanical_components_v2_legacy/ground_truth_objects.csv": "8c25e6165cab747e2abd5e5d8dc1d9f8d15c0169f9330493afa8a104d6d9eca3",
+    "data/sealed/mechanical_components_v2_legacy/manifests/dataset_manifest.csv": "e70ed435980628ee2c07e019aeba8a010edd5b0ccdd04eb8a64f06559d5cdcb1",
+    "data/sealed/mechanical_components_v2_legacy/audit/image_inventory.json": "a38d9b72f01a2cc641decad7f1e525d3182c45d264093706eb76b4c121a45415",
+    "data/sealed/mechanical_components_v2_legacy/audit/duplicates.json": "4d2da566b75cc271f8d37ba8a1160e419f7e9651b6bb9fd6eb22940a25857e62",
+    "data/sealed/mechanical_components_v2_legacy/audit/old_image_hashes.csv": "fc44be1c7a933732c4fa7065702e4bbbc72b92c20222e8880b71af7ccc73e641",
+    "data/sealed/mechanical_components_v2_legacy/audit/evaluation_state_20261126.json": "b3b50419659b585744229e14ffe6393c8de2902434e2132715400ad65b6d8fcc",
+    "data/sealed/mechanical_components_v2_legacy/audit/human_confirmation_20261126.json": "75e5417a8efad04e5fb4868cbd7802ee3b02343d687a8e71a664288e963fb10c",
+    "data/sealed/mechanical_components_v2_legacy/configs/class_mapping.json": "c4ed5a64c7f1ff04321f9a890fec0a365cc5169908005fef6010b765e96958bd",
+    "data/sealed/mechanical_components_v2_legacy/configs/stage3_evaluation.json": "396c95fa4f0142cb70c7c7514692d408226ea32ae9b37cf2c98b7961497832b7",
+    "data/sealed/mechanical_components_v2_legacy/evaluation/stage3/ground_truth_images.csv": "3aefa91d94b0e255c2d8f05f838fa76a24321a2ab469e3167c3e78e2680a4865",
+    "data/sealed/mechanical_components_v2_legacy/evaluation/stage3/ground_truth_objects.csv": "fd5ffeda1b97e8f40da641c430684e0cf4d88d09dd225b1a9311efbd5ef80ba8",
+    "datasets/mechanical_components_v2/manifests/provenance.csv": "a1fb8c0688790cf9018227c929ea2249678dac568992e129baa00f1af9bd833f",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A007.txt": "6ef07dc5ae98da5b400f4930b9bb1c7198876ff4ca8b5a863479e5ee8fe6ad90",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A013.txt": "2209852c79a6af044c96926a7d57a459a08d1d5f98c435c595599e3ab7330567",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A034.txt": "6e6a88a93f36ea077ff086e695539df660784541b192ff2d11dab89f431fbe06",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A035.txt": "b61af700e1113e10faea15725a19a93d2047401b4d7789eb67a24427ba3f1ef9",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A046.txt": "562a4923f597e6f9cd5e5e459039b19116f81f02460a60f375e005af7fb2bd2b",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A047.txt": "d14e63fd1045fe767a7b982451a148302bd76cf829765b69b692dba266d98966",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A051.txt": "cc816307803e4ce7ee18e3b6d1df24e96fdd84dc8721fc6576a206f6c6813af6",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A138.txt": "6ce4e9ff2c1e010e98beae43fce4490a9c8c40ca5e8ad46b6807416fa7e85c1c",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A142.txt": "72bd780c7525b5de7c0dc878c3ee6db5311200be23c72bab29ef44f8a409be36",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A152.txt": "8f05ca852cf4ce08a625f3f218dc154d1ed14f40318f9d998e0a60035275ddb7",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A155.txt": "35959c3eba503c508b1a64996c89a4edd524aea7e6b3c644037184e6dcdf17a5",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A157.txt": "8586ed886edd7ad32eba4cb94afc1934f4b45a0b2b88dc172e130e4e3f84e251",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A169.txt": "703a7474eab03a79e5d880a1e0d8ef360257ab5aa25706d2a5c3e70d96fce15c",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A179.txt": "e8a36c7da6ff370f3fc80690adb2885cde6725f8fd518a297a78c21781eb4414",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/A205.txt": "ab2d08137698e8ad8abca5f9eb0e0134a8d2885d8f88050545425ac79b45d326",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/B17.txt": "4be5db184de00c618d47557f012d78714738997bab93f4e3f788c9609341369d",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/B28.txt": "d6ddf79ae342e7c95372098f609f901cf7869cb90c7f161730494eb715c55b15",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/B32.txt": "b110df95228f60c983372c3c5a5e56e8b1027fe942f9fcac22dc735572304e1a",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/C11.txt": "900444b4ff6de491330d30488e90735609c210f9be6fb961c9b1e830b2a148a7",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/C20.txt": "10f0bd2e182087f4f5f9011d61cb5ecf37d73e82f9add16ce07a15352f210f6b",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/C27.txt": "8e785101a9bdcd67d1e275eda421215971b047781a6b192dfed784185f7ebf3e",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/D05.txt": "3caab4b0b87fe2e9d477b49957fc1f83fe6f6ab90fe0925288fd18af7d05a79f",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/D19.txt": "186e2d822796e1c6581b542daede2afed896ebb83e5bff4b7117d95ff81dc9e1",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/D28.txt": "765cfc83c0d70a8e7d2482e1321b95998927fdef911f833330adf64cedb67a1e",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/D47.txt": "0518ab521287870d0fc4b2a91c43d67317a5c2aa7c90cd6c47bc663045721f6d",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/E14.txt": "9d79165681da9cc397075b12a3274a894f194cdce8448bb702fbb3fb09053b2f",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/E21.txt": "3f45ac77746ac90a1f60e8b9c09ef998055aeb5431662f5d7e945581f51de965",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/E24.txt": "6caf2b057a5e19ce86d692515263c1b2754f63441dff808635f99c46f58dac2c",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/F11.txt": "5e0c9ce1bc27fee59587b837f4d4278ddedf3f0abc8f121eb223d343542c3d85",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/G09.txt": "8eb64c432e8fa39de8ad8c4e9531e18fc712932f3c8b315cc34deb243fb5ffbf",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H001.txt": "b3dca42905b809d7a2e79a4e7a855fbfc7bb721bad8bb129160a12f554d7dc72",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H003.txt": "a7a02401c1aa4c9682c5873dbc5f4e4b37583bfe82e08866bdab3039d51c5538",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H006.txt": "a4d42f8b5778f159561b8e838f5140ec58c8e4c8f587daafd92551f161bae8ff",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H007.txt": "3ee9f0aadaf9aa876a6e36678a77a82c6cb9d5c99d92d717a3688fd6f9f61e85",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H012.txt": "5ba1e05a2062fceb867d418ba3f9676b771491e980968e28dd06a1c4bee8b280",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H013.txt": "e3c1a696b435099ddbaa99032a37f2166e531a18b26493c6a749de05c4d7bbe2",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H014.txt": "497e2eed77546b11a70ed03a356b86adf00f8de7196f1478d96609ff5776dec5",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H015.txt": "7c4033be66dfe562fa900980f5b5e6f6eabca0f617c28d977309baea823f22af",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H023.txt": "2700b8ec0ac3271bc2b31d17dbb00385c4790566380c0255ad72ca8a119cb941",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H024.txt": "3dc39b87cf90257346803d8908515646e256a7fc96c4a43ef5b0ba91211ed136",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H025.txt": "f32b769e846a728e4b1ae8546c0ed96354702d81edb019d7e3c37981d02cbba2",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H027.txt": "926a5c703eba886951ff2c1dc1c0047d6ee09d2f52d1e0275a5d0ee39f11b5b2",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H028.txt": "097b16c131e9fc295d14b1ad6bb5112b9a182530a6e61abd9205116079288001",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H030.txt": "34ecf92bcc6d8c9b5530807290b7d6cafbaba3fe5a3f3361cd71973bad59157d",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H031.txt": "22b553e85fb8378a6258cb98c8f57a210fddcb0b9ef97cee7c7e43dc3d99d744",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H038.txt": "03afaa232a99171b99ec59ce1a03706e62f274938e19c64100707cf847d482f0",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H041.txt": "9d7d417b2827de13350d0c7b6779980599d50074e2069416e5507ab48154a3e4",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H042.txt": "c6dfaf64de55f8436c96f79f9dcf948db9e2c654f1c2e33acced197e6ff8dd24",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H045.txt": "8e9bf8511c82267f0bed66de3118bd7d8f0f656e8be1d51a033395e08cb8a97d",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H053.txt": "c1cc1067c4326734549c758705437dd3ccf2bb1e5aeaa74ee616d029a642eac1",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H055.txt": "dc65031a0f145512f1289b4d14db58f731fe8985b6f66bcc971a44348ebd990d",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H058.txt": "d62fc5500b5a17aca2d208a1e458ec8624f46dad3868fcd5af293021ff72c9f9",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H060.txt": "8fdc61dd6a6eca1ef132a4c43cbdcf22db0008c7768960d69bb8b1484fcf283a",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H061.txt": "2d353e89c367626fb5fd47e88c15bf69c8dda47441f91e8b3453dd0a1458c1d0",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H062.txt": "e6f794978837da866f46461f12f560ac67a61c070485712f9e1914f65a46b286",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H063.txt": "e35f7dd1055f9bdda110a1ca713f023b4de015ad180fbb0ceb266f9158f630b5",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H064.txt": "2c4a2442fa6f6018b89b4c3390b6886888f86e1289f7a6ba14a6b9822d7b5d03",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H065.txt": "733d1c226e0bfb20838973a6eb28f3052b3fde57a0b84be4df34e4d19875e64f",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H067.txt": "8b34fb29aa62c4c482b0c8a3de07fe8421737cb29f853efc9170576e3bb8ee49",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H070.txt": "413e2c1e262f4f391e0648de320cbd60ff4c5b3007faffcc214d59b3f850ba9e",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H071.txt": "2a13cfe897431d00e076fe3eeb09305bc322c309ad04c68d26ef1f393c098249",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H072.txt": "e3d43a7bc03b15fc995d290fdb992e186e8ba9ecc70ef86c166ef8d595c3fab2",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H077.txt": "45e0ebddef6b7454ea1787f3b9131881f75db606a23808a547e192fe5436d779",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H080.txt": "b1f074467f7af154127da8d35d33dfc1ce6d43a483696d640d17a0b4e4aa0c9d",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H082.txt": "15cfc59591d1393b6cfdaed8f281bbc5422324a324d57728b506236bed2358fd",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H083.txt": "c5c093ce92b353bf1d29b5bc803c5a7fb114778d8c1f26299f5569ac1fea1f9f",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H087.txt": "9afac206567d4aada7b22ee6e8a555adaa39cefa9c6ec81c63685488a689fbbb",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H090.txt": "4324b15f40c460c4777d4e18294d35adb737d8a7fefafb3867f095ae80d50545",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H091.txt": "30a9cfb50e81470b355f6a3d6f42ebe980a5020e6fe8ab4b462812c9cb68d635",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H092.txt": "adb699542a15236842f79d1f802f1e5f6dd6d467caa24dd21a21b8b26b527711",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H093.txt": "67e7c04f966e2a9dc6d447b80fcfa7dff423f14cf113a81e131db9dc609c57ab",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H098.txt": "d40b6ff4b7a489c969d3ea57d9e74d58fdf8bfa7353eed14d0c68bf3ac625521",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H101.txt": "07d921fab78e3b961f248122a9060aba12fd1a3a888546a23fea58582aa7dcea",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H102.txt": "323eb1bd38c068e812500b90cd26106f8fd6f088da9ddaf0984c4d619804f0d4",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H106.txt": "1cb7bd094255e0306715b385441817faa869bd104336a11d1b7efd4b145b5897",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H107.txt": "4fbbce2c4d7590d7df070f3ee37a508fbbdf106f912df1395d7f31ce0659778e",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H110.txt": "8753e4055509a5cc9e7a152cf88138b7e4e041513b9cf79d187f74c604f55031",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H113.txt": "34cb5805f2a2a7d2f31b9eae1b6b3461d841a63984faa5144d3fd25790c7cb31",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H117.txt": "3cefc3f5caac61eaf2e21f5ae27427009bea18e3866d11002c147420b29a34a5",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H118.txt": "e04e262012cebe16311bd1aa4e40ac4d90b9b4dd0b835c4196ebda3c7ea8e29f",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H120.txt": "7af3d9382b9e8e7c36dc07910798770d673615d70a678c0ff634bd8292bcc0ad",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H122.txt": "12b1a7d71e650744ac834fbaac680cadfb756db8efaeca65826585c73e602ec9",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H124.txt": "26f1a23080c2b275cffdf3ef2fdb843523a901062f6379d7f5cf0efd75624378",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H126.txt": "e35a6473fc3672486d0ec004255c04afda08edea062bdfd1ca64344d132e254e",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H128.txt": "8484f87cbb6bcf2331ffcce3aa98670ec63791077cc7b61b886161ac2947d2fe",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H129.txt": "a538765566005ac4e703079033f43eed93bb65bf9ff8b0ab717445b9759a7411",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H132.txt": "dda9a31bc6ea770d2dd38a735fa42deb9762c1f77b46592a34dd7171dc5a62fa",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H135.txt": "cc3a8aba2fa68e4305722b659134f36b3e12eae37b15813aafdde0b9b3a602e2",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H137.txt": "aa03205f028b393dc33ca9c1559e309abd056b60e128ffe54f328587aba1dbbf",
+    "data/sealed/mechanical_components_v2_legacy/yolo/labels/test/H140.txt": "41451cccaafd282e648a85c9f89eaddde6435fe6a023b7aefe79df8a6417f614"
+  },
+  "protocol_status": "LOCKED_BEFORE_RESERVED_TRUTH_PARSE"
+}

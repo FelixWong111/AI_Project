@@ -1,0 +1,672 @@
+{
+  "modes": {
+    "E0": {
+      "metrics": {
+        "input_cases": 80,
+        "ground_truth_eligible": 80,
+        "completed_eligible": 65,
+        "correct": 63,
+        "wrong_on_completed": 2,
+        "unresolved_eligible": 15,
+        "all_input_correct_fraction": 0.7875,
+        "all_eligible_correct_fraction": 0.7875,
+        "completed_accuracy": 0.9692307692307692,
+        "completed_balanced_accuracy": 0.96,
+        "prediction_coverage": 0.8125,
+        "eligible_coverage": 0.8125,
+        "status_counts": {
+          "REVIEW": 15,
+          "PASS": 23,
+          "FAIL": 42
+        },
+        "confusion_matrix": {
+          "positive_class": "FAIL",
+          "tp": 40,
+          "fp": 2,
+          "fn": 0,
+          "tn": 23,
+          "rows_truth_PASS_FAIL": [
+            [
+              23,
+              2
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        },
+        "fail": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1": 0.975609756097561,
+          "support_all": 40,
+          "support_scored": 40,
+          "recall_all_eligible": 1.0
+        },
+        "passed": {
+          "precision": 1.0,
+          "recall": 0.92,
+          "f1": 0.9583333333333334,
+          "support_all": 40,
+          "support_scored": 25,
+          "recall_all_eligible": 0.575
+        },
+        "false_pass": {
+          "count": 0,
+          "rate": 0.0,
+          "denominator": 40,
+          "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+        },
+        "false_fail": {
+          "count": 2,
+          "rate": 0.05,
+          "denominator": 40,
+          "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+        },
+        "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+      },
+      "id0": {
+        "support": 25,
+        "tp": 25,
+        "fp": 5,
+        "fn": 0,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "count_mae": 0.0625
+      },
+      "triggers": {},
+      "latency": {
+        "yolo_ms": {
+          "median_ms": 51.56290001468733,
+          "p95_ms": 69.37849504756741
+        },
+        "shared_reference_ms": {
+          "median_ms": 842.0638499956112,
+          "p95_ms": 1211.3132399797903
+        },
+        "variant_ms": {
+          "median_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "roi_crop_ms": {
+          "median_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "unet_forward_ms": {
+          "median_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "mask_postprocess_ms": {
+          "median_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "size_verification_ms": {
+          "median_ms": 483.62559999804944,
+          "p95_ms": 697.3424549796619
+        },
+        "local_foreground_ms": {
+          "median_ms": 130.6295499962289,
+          "p95_ms": 161.03531499684323
+        },
+        "global_residual_ms": {
+          "median_ms": 158.872199972393,
+          "p95_ms": 237.45864994998553
+        },
+        "total_ms": {
+          "median_ms": 892.5448500085622,
+          "p95_ms": 1267.4233399826333
+        }
+      }
+    },
+    "E1": {
+      "metrics": {
+        "input_cases": 80,
+        "ground_truth_eligible": 80,
+        "completed_eligible": 62,
+        "correct": 54,
+        "wrong_on_completed": 8,
+        "unresolved_eligible": 18,
+        "all_input_correct_fraction": 0.675,
+        "all_eligible_correct_fraction": 0.675,
+        "completed_accuracy": 0.8709677419354839,
+        "completed_balanced_accuracy": 0.8181818181818181,
+        "prediction_coverage": 0.775,
+        "eligible_coverage": 0.775,
+        "status_counts": {
+          "REVIEW": 18,
+          "FAIL": 48,
+          "PASS": 14
+        },
+        "confusion_matrix": {
+          "positive_class": "FAIL",
+          "tp": 40,
+          "fp": 8,
+          "fn": 0,
+          "tn": 14,
+          "rows_truth_PASS_FAIL": [
+            [
+              14,
+              8
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        },
+        "fail": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "support_all": 40,
+          "support_scored": 40,
+          "recall_all_eligible": 1.0
+        },
+        "passed": {
+          "precision": 1.0,
+          "recall": 0.6363636363636364,
+          "f1": 0.7777777777777778,
+          "support_all": 40,
+          "support_scored": 22,
+          "recall_all_eligible": 0.35
+        },
+        "false_pass": {
+          "count": 0,
+          "rate": 0.0,
+          "denominator": 40,
+          "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+        },
+        "false_fail": {
+          "count": 8,
+          "rate": 0.2,
+          "denominator": 40,
+          "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+        },
+        "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+      },
+      "id0": {
+        "support": 25,
+        "tp": 25,
+        "fp": 14,
+        "fn": 0,
+        "precision": 0.6410256410256411,
+        "recall": 1.0,
+        "f1": 0.78125,
+        "count_mae": 0.175
+      },
+      "triggers": {
+        "screw_size_applied": 221,
+        "screw_size_fallback": 6,
+        "fallback/screw/size/OUTER_CONTOUR_OUTSIDE_DETECTION": 5,
+        "fallback/screw/size/Less than 60 unambiguous shaft cross-sections": 1
+      },
+      "latency": {
+        "yolo_ms": {
+          "median_ms": 51.56290001468733,
+          "p95_ms": 69.37849504756741
+        },
+        "shared_reference_ms": {
+          "median_ms": 842.0638499956112,
+          "p95_ms": 1211.3132399797903
+        },
+        "variant_ms": {
+          "median_ms": 251.60509999841452,
+          "p95_ms": 508.7045450112782
+        },
+        "roi_crop_ms": {
+          "median_ms": 97.7180999761913,
+          "p95_ms": 143.44362496049143
+        },
+        "unet_forward_ms": {
+          "median_ms": 22.45199997560121,
+          "p95_ms": 33.907544997055055
+        },
+        "mask_postprocess_ms": {
+          "median_ms": 6.799150025472045,
+          "p95_ms": 11.84434496972244
+        },
+        "size_verification_ms": {
+          "median_ms": 564.6063001186121,
+          "p95_ms": 747.3620300967013
+        },
+        "local_foreground_ms": {
+          "median_ms": 130.6295499962289,
+          "p95_ms": 161.03531499684323
+        },
+        "global_residual_ms": {
+          "median_ms": 158.872199972393,
+          "p95_ms": 237.45864994998553
+        },
+        "total_ms": {
+          "median_ms": 1168.2869000069331,
+          "p95_ms": 1560.0015600561162
+        }
+      }
+    },
+    "E2": {
+      "metrics": {
+        "input_cases": 80,
+        "ground_truth_eligible": 80,
+        "completed_eligible": 62,
+        "correct": 54,
+        "wrong_on_completed": 8,
+        "unresolved_eligible": 18,
+        "all_input_correct_fraction": 0.675,
+        "all_eligible_correct_fraction": 0.675,
+        "completed_accuracy": 0.8709677419354839,
+        "completed_balanced_accuracy": 0.8181818181818181,
+        "prediction_coverage": 0.775,
+        "eligible_coverage": 0.775,
+        "status_counts": {
+          "REVIEW": 18,
+          "FAIL": 48,
+          "PASS": 14
+        },
+        "confusion_matrix": {
+          "positive_class": "FAIL",
+          "tp": 40,
+          "fp": 8,
+          "fn": 0,
+          "tn": 14,
+          "rows_truth_PASS_FAIL": [
+            [
+              14,
+              8
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        },
+        "fail": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "support_all": 40,
+          "support_scored": 40,
+          "recall_all_eligible": 1.0
+        },
+        "passed": {
+          "precision": 1.0,
+          "recall": 0.6363636363636364,
+          "f1": 0.7777777777777778,
+          "support_all": 40,
+          "support_scored": 22,
+          "recall_all_eligible": 0.35
+        },
+        "false_pass": {
+          "count": 0,
+          "rate": 0.0,
+          "denominator": 40,
+          "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+        },
+        "false_fail": {
+          "count": 8,
+          "rate": 0.2,
+          "denominator": 40,
+          "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+        },
+        "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+      },
+      "id0": {
+        "support": 25,
+        "tp": 25,
+        "fp": 14,
+        "fn": 0,
+        "precision": 0.6410256410256411,
+        "recall": 1.0,
+        "f1": 0.78125,
+        "count_mae": 0.175
+      },
+      "triggers": {
+        "screw_size_applied": 221,
+        "washer_size_applied": 73,
+        "screw_size_fallback": 6,
+        "fallback/screw/size/OUTER_CONTOUR_OUTSIDE_DETECTION": 5,
+        "fallback/screw/size/Less than 60 unambiguous shaft cross-sections": 1,
+        "washer_size_fallback": 1,
+        "fallback/washer/size/OUTER_CONTOUR_OUTSIDE_DETECTION": 1
+      },
+      "latency": {
+        "yolo_ms": {
+          "median_ms": 51.56290001468733,
+          "p95_ms": 69.37849504756741
+        },
+        "shared_reference_ms": {
+          "median_ms": 842.0638499956112,
+          "p95_ms": 1211.3132399797903
+        },
+        "variant_ms": {
+          "median_ms": 279.1348000173457,
+          "p95_ms": 548.3841549488716
+        },
+        "roi_crop_ms": {
+          "median_ms": 109.87889999523759,
+          "p95_ms": 150.24641500494909
+        },
+        "unet_forward_ms": {
+          "median_ms": 24.74965000874363,
+          "p95_ms": 44.759664993034676
+        },
+        "mask_postprocess_ms": {
+          "median_ms": 8.629799995105714,
+          "p95_ms": 14.545755015569737
+        },
+        "size_verification_ms": {
+          "median_ms": 573.6367999925278,
+          "p95_ms": 772.4109998962376
+        },
+        "local_foreground_ms": {
+          "median_ms": 130.6295499962289,
+          "p95_ms": 161.03531499684323
+        },
+        "global_residual_ms": {
+          "median_ms": 158.872199972393,
+          "p95_ms": 237.45864994998553
+        },
+        "total_ms": {
+          "median_ms": 1198.8790500035975,
+          "p95_ms": 1691.184835031163
+        }
+      }
+    },
+    "E3": {
+      "metrics": {
+        "input_cases": 80,
+        "ground_truth_eligible": 80,
+        "completed_eligible": 65,
+        "correct": 63,
+        "wrong_on_completed": 2,
+        "unresolved_eligible": 15,
+        "all_input_correct_fraction": 0.7875,
+        "all_eligible_correct_fraction": 0.7875,
+        "completed_accuracy": 0.9692307692307692,
+        "completed_balanced_accuracy": 0.96,
+        "prediction_coverage": 0.8125,
+        "eligible_coverage": 0.8125,
+        "status_counts": {
+          "REVIEW": 15,
+          "PASS": 23,
+          "FAIL": 42
+        },
+        "confusion_matrix": {
+          "positive_class": "FAIL",
+          "tp": 40,
+          "fp": 2,
+          "fn": 0,
+          "tn": 23,
+          "rows_truth_PASS_FAIL": [
+            [
+              23,
+              2
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        },
+        "fail": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1": 0.975609756097561,
+          "support_all": 40,
+          "support_scored": 40,
+          "recall_all_eligible": 1.0
+        },
+        "passed": {
+          "precision": 1.0,
+          "recall": 0.92,
+          "f1": 0.9583333333333334,
+          "support_all": 40,
+          "support_scored": 25,
+          "recall_all_eligible": 0.575
+        },
+        "false_pass": {
+          "count": 0,
+          "rate": 0.0,
+          "denominator": 40,
+          "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+        },
+        "false_fail": {
+          "count": 2,
+          "rate": 0.05,
+          "denominator": 40,
+          "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+        },
+        "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+      },
+      "id0": {
+        "support": 25,
+        "tp": 25,
+        "fp": 5,
+        "fn": 0,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "count_mae": 0.0625
+      },
+      "triggers": {
+        "screw_foreground_applied": 222,
+        "washer_foreground_applied": 73,
+        "screw_foreground_fallback": 5,
+        "fallback/screw/foreground/OUTER_CONTOUR_OUTSIDE_DETECTION": 5,
+        "washer_foreground_fallback": 1,
+        "fallback/washer/foreground/OUTER_CONTOUR_OUTSIDE_DETECTION": 1
+      },
+      "latency": {
+        "yolo_ms": {
+          "median_ms": 51.56290001468733,
+          "p95_ms": 69.37849504756741
+        },
+        "shared_reference_ms": {
+          "median_ms": 842.0638499956112,
+          "p95_ms": 1211.3132399797903
+        },
+        "variant_ms": {
+          "median_ms": 511.7689000326209,
+          "p95_ms": 650.3252349910326
+        },
+        "roi_crop_ms": {
+          "median_ms": 113.5237499838695,
+          "p95_ms": 148.19183498620984
+        },
+        "unet_forward_ms": {
+          "median_ms": 23.237549990881234,
+          "p95_ms": 42.92396498203743
+        },
+        "mask_postprocess_ms": {
+          "median_ms": 8.601549983723089,
+          "p95_ms": 15.033040006528609
+        },
+        "size_verification_ms": {
+          "median_ms": 483.7241999921389,
+          "p95_ms": 697.41307994409
+        },
+        "local_foreground_ms": {
+          "median_ms": 275.3312499844469,
+          "p95_ms": 332.24633997888304
+        },
+        "global_residual_ms": {
+          "median_ms": 311.8745000101626,
+          "p95_ms": 442.90145997365465
+        },
+        "total_ms": {
+          "median_ms": 1391.702550026821,
+          "p95_ms": 1943.2831150130369
+        }
+      }
+    },
+    "E4": {
+      "metrics": {
+        "input_cases": 80,
+        "ground_truth_eligible": 80,
+        "completed_eligible": 68,
+        "correct": 60,
+        "wrong_on_completed": 8,
+        "unresolved_eligible": 12,
+        "all_input_correct_fraction": 0.75,
+        "all_eligible_correct_fraction": 0.75,
+        "completed_accuracy": 0.8823529411764706,
+        "completed_balanced_accuracy": 0.8571428571428572,
+        "prediction_coverage": 0.85,
+        "eligible_coverage": 0.85,
+        "status_counts": {
+          "REVIEW": 12,
+          "FAIL": 48,
+          "PASS": 20
+        },
+        "confusion_matrix": {
+          "positive_class": "FAIL",
+          "tp": 40,
+          "fp": 8,
+          "fn": 0,
+          "tn": 20,
+          "rows_truth_PASS_FAIL": [
+            [
+              20,
+              8
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        },
+        "fail": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "support_all": 40,
+          "support_scored": 40,
+          "recall_all_eligible": 1.0
+        },
+        "passed": {
+          "precision": 1.0,
+          "recall": 0.7142857142857143,
+          "f1": 0.8333333333333334,
+          "support_all": 40,
+          "support_scored": 28,
+          "recall_all_eligible": 0.5
+        },
+        "false_pass": {
+          "count": 0,
+          "rate": 0.0,
+          "denominator": 40,
+          "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+        },
+        "false_fail": {
+          "count": 8,
+          "rate": 0.2,
+          "denominator": 40,
+          "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+        },
+        "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+      },
+      "id0": {
+        "support": 25,
+        "tp": 25,
+        "fp": 14,
+        "fn": 0,
+        "precision": 0.6410256410256411,
+        "recall": 1.0,
+        "f1": 0.78125,
+        "count_mae": 0.175
+      },
+      "triggers": {
+        "screw_size_applied": 221,
+        "screw_foreground_applied": 222,
+        "washer_size_applied": 73,
+        "washer_foreground_applied": 73,
+        "screw_size_fallback": 6,
+        "fallback/screw/size/OUTER_CONTOUR_OUTSIDE_DETECTION": 5,
+        "screw_foreground_fallback": 5,
+        "fallback/screw/foreground/OUTER_CONTOUR_OUTSIDE_DETECTION": 5,
+        "fallback/screw/size/Less than 60 unambiguous shaft cross-sections": 1,
+        "washer_size_fallback": 1,
+        "fallback/washer/size/OUTER_CONTOUR_OUTSIDE_DETECTION": 1,
+        "washer_foreground_fallback": 1,
+        "fallback/washer/foreground/OUTER_CONTOUR_OUTSIDE_DETECTION": 1
+      },
+      "latency": {
+        "yolo_ms": {
+          "median_ms": 51.56290001468733,
+          "p95_ms": 69.37849504756741
+        },
+        "shared_reference_ms": {
+          "median_ms": 842.0638499956112,
+          "p95_ms": 1211.3132399797903
+        },
+        "variant_ms": {
+          "median_ms": 583.551499992609,
+          "p95_ms": 836.0759550472721
+        },
+        "roi_crop_ms": {
+          "median_ms": 106.12245000083931,
+          "p95_ms": 157.4045550340088
+        },
+        "unet_forward_ms": {
+          "median_ms": 26.141900016227737,
+          "p95_ms": 45.96344498859253
+        },
+        "mask_postprocess_ms": {
+          "median_ms": 8.448500011581928,
+          "p95_ms": 15.498045028652994
+        },
+        "size_verification_ms": {
+          "median_ms": 573.8310501037631,
+          "p95_ms": 774.2562001250916
+        },
+        "local_foreground_ms": {
+          "median_ms": 268.3608000224922,
+          "p95_ms": 320.36342498031445
+        },
+        "global_residual_ms": {
+          "median_ms": 319.0304500167258,
+          "p95_ms": 457.9708099481649
+        },
+        "total_ms": {
+          "median_ms": 1513.2680499518756,
+          "p95_ms": 1934.9197749950688
+        }
+      }
+    }
+  },
+  "transitions": {
+    "E1": {
+      "recovered_true_pass": 0,
+      "exited_original_review": 3,
+      "lost_correct_pass": 9,
+      "lost_correct_fail": 0,
+      "new_false_pass": 0,
+      "new_false_fail": 6
+    },
+    "E2": {
+      "recovered_true_pass": 0,
+      "exited_original_review": 3,
+      "lost_correct_pass": 9,
+      "lost_correct_fail": 0,
+      "new_false_pass": 0,
+      "new_false_fail": 6
+    },
+    "E3": {
+      "recovered_true_pass": 0,
+      "exited_original_review": 0,
+      "lost_correct_pass": 0,
+      "lost_correct_fail": 0,
+      "new_false_pass": 0,
+      "new_false_fail": 0
+    },
+    "E4": {
+      "recovered_true_pass": 6,
+      "exited_original_review": 9,
+      "lost_correct_pass": 9,
+      "lost_correct_fail": 0,
+      "new_false_pass": 0,
+      "new_false_fail": 6
+    }
+  }
+}

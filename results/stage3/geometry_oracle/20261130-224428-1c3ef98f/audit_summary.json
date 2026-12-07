@@ -1,0 +1,520 @@
+{
+  "scope": "partial human-contour Oracle on 15 selected Val images, scored across original Val80",
+  "git_head": "718fe4f732797c7396bd6b3eb1014bb3eae13016",
+  "reference_run": "C:\\Users\\王以乐\\Desktop\\大三上\\ai\\Project\\outputs\\stage3_geometry_oracle_reference\\baseline3-20261130-223436-844944",
+  "reference_parity": {
+    "images.csv": true,
+    "objects.csv": true,
+    "counts.csv": true
+  },
+  "reference": {
+    "input_cases": 80,
+    "ground_truth_eligible": 80,
+    "completed_eligible": 65,
+    "correct": 63,
+    "wrong_on_completed": 2,
+    "unresolved_eligible": 15,
+    "all_input_correct_fraction": 0.7875,
+    "all_eligible_correct_fraction": 0.7875,
+    "completed_accuracy": 0.9692307692307692,
+    "completed_balanced_accuracy": 0.96,
+    "prediction_coverage": 0.8125,
+    "eligible_coverage": 0.8125,
+    "status_counts": {
+      "REVIEW": 15,
+      "PASS": 23,
+      "FAIL": 42
+    },
+    "confusion_matrix": {
+      "positive_class": "FAIL",
+      "tp": 40,
+      "fp": 2,
+      "fn": 0,
+      "tn": 23,
+      "rows_truth_PASS_FAIL": [
+        [
+          23,
+          2
+        ],
+        [
+          0,
+          40
+        ]
+      ]
+    },
+    "fail": {
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561,
+      "support_all": 40,
+      "support_scored": 40,
+      "recall_all_eligible": 1.0
+    },
+    "passed": {
+      "precision": 1.0,
+      "recall": 0.92,
+      "f1": 0.9583333333333334,
+      "support_all": 40,
+      "support_scored": 25,
+      "recall_all_eligible": 0.575
+    },
+    "false_pass": {
+      "count": 0,
+      "rate": 0.0,
+      "denominator": 40,
+      "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+    },
+    "false_fail": {
+      "count": 2,
+      "rate": 0.05,
+      "denominator": 40,
+      "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+    },
+    "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+  },
+  "partial_oracles": {
+    "measurement_washer": {
+      "input_cases": 80,
+      "ground_truth_eligible": 80,
+      "completed_eligible": 65,
+      "correct": 62,
+      "wrong_on_completed": 3,
+      "unresolved_eligible": 15,
+      "all_input_correct_fraction": 0.775,
+      "all_eligible_correct_fraction": 0.775,
+      "completed_accuracy": 0.9538461538461539,
+      "completed_balanced_accuracy": 0.94,
+      "prediction_coverage": 0.8125,
+      "eligible_coverage": 0.8125,
+      "status_counts": {
+        "REVIEW": 15,
+        "FAIL": 43,
+        "PASS": 22
+      },
+      "confusion_matrix": {
+        "positive_class": "FAIL",
+        "tp": 40,
+        "fp": 3,
+        "fn": 0,
+        "tn": 22,
+        "rows_truth_PASS_FAIL": [
+          [
+            22,
+            3
+          ],
+          [
+            0,
+            40
+          ]
+        ]
+      },
+      "fail": {
+        "precision": 0.9302325581395349,
+        "recall": 1.0,
+        "f1": 0.963855421686747,
+        "support_all": 40,
+        "support_scored": 40,
+        "recall_all_eligible": 1.0
+      },
+      "passed": {
+        "precision": 1.0,
+        "recall": 0.88,
+        "f1": 0.9361702127659575,
+        "support_all": 40,
+        "support_scored": 25,
+        "recall_all_eligible": 0.55
+      },
+      "false_pass": {
+        "count": 0,
+        "rate": 0.0,
+        "denominator": 40,
+        "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+      },
+      "false_fail": {
+        "count": 3,
+        "rate": 0.075,
+        "denominator": 40,
+        "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+      },
+      "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+    },
+    "measurement_screw": {
+      "input_cases": 80,
+      "ground_truth_eligible": 80,
+      "completed_eligible": 64,
+      "correct": 62,
+      "wrong_on_completed": 2,
+      "unresolved_eligible": 16,
+      "all_input_correct_fraction": 0.775,
+      "all_eligible_correct_fraction": 0.775,
+      "completed_accuracy": 0.96875,
+      "completed_balanced_accuracy": 0.9583333333333333,
+      "prediction_coverage": 0.8,
+      "eligible_coverage": 0.8,
+      "status_counts": {
+        "REVIEW": 16,
+        "PASS": 22,
+        "FAIL": 42
+      },
+      "confusion_matrix": {
+        "positive_class": "FAIL",
+        "tp": 40,
+        "fp": 2,
+        "fn": 0,
+        "tn": 22,
+        "rows_truth_PASS_FAIL": [
+          [
+            22,
+            2
+          ],
+          [
+            0,
+            40
+          ]
+        ]
+      },
+      "fail": {
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "f1": 0.975609756097561,
+        "support_all": 40,
+        "support_scored": 40,
+        "recall_all_eligible": 1.0
+      },
+      "passed": {
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1": 0.9565217391304348,
+        "support_all": 40,
+        "support_scored": 24,
+        "recall_all_eligible": 0.55
+      },
+      "false_pass": {
+        "count": 0,
+        "rate": 0.0,
+        "denominator": 40,
+        "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+      },
+      "false_fail": {
+        "count": 2,
+        "rate": 0.05,
+        "denominator": 40,
+        "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+      },
+      "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+    },
+    "measurement": {
+      "input_cases": 80,
+      "ground_truth_eligible": 80,
+      "completed_eligible": 65,
+      "correct": 62,
+      "wrong_on_completed": 3,
+      "unresolved_eligible": 15,
+      "all_input_correct_fraction": 0.775,
+      "all_eligible_correct_fraction": 0.775,
+      "completed_accuracy": 0.9538461538461539,
+      "completed_balanced_accuracy": 0.94,
+      "prediction_coverage": 0.8125,
+      "eligible_coverage": 0.8125,
+      "status_counts": {
+        "REVIEW": 15,
+        "FAIL": 43,
+        "PASS": 22
+      },
+      "confusion_matrix": {
+        "positive_class": "FAIL",
+        "tp": 40,
+        "fp": 3,
+        "fn": 0,
+        "tn": 22,
+        "rows_truth_PASS_FAIL": [
+          [
+            22,
+            3
+          ],
+          [
+            0,
+            40
+          ]
+        ]
+      },
+      "fail": {
+        "precision": 0.9302325581395349,
+        "recall": 1.0,
+        "f1": 0.963855421686747,
+        "support_all": 40,
+        "support_scored": 40,
+        "recall_all_eligible": 1.0
+      },
+      "passed": {
+        "precision": 1.0,
+        "recall": 0.88,
+        "f1": 0.9361702127659575,
+        "support_all": 40,
+        "support_scored": 25,
+        "recall_all_eligible": 0.55
+      },
+      "false_pass": {
+        "count": 0,
+        "rate": 0.0,
+        "denominator": 40,
+        "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+      },
+      "false_fail": {
+        "count": 3,
+        "rate": 0.075,
+        "denominator": 40,
+        "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+      },
+      "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+    },
+    "foreground_shape": {
+      "input_cases": 80,
+      "ground_truth_eligible": 80,
+      "completed_eligible": 65,
+      "correct": 63,
+      "wrong_on_completed": 2,
+      "unresolved_eligible": 15,
+      "all_input_correct_fraction": 0.7875,
+      "all_eligible_correct_fraction": 0.7875,
+      "completed_accuracy": 0.9692307692307692,
+      "completed_balanced_accuracy": 0.96,
+      "prediction_coverage": 0.8125,
+      "eligible_coverage": 0.8125,
+      "status_counts": {
+        "REVIEW": 15,
+        "PASS": 23,
+        "FAIL": 42
+      },
+      "confusion_matrix": {
+        "positive_class": "FAIL",
+        "tp": 40,
+        "fp": 2,
+        "fn": 0,
+        "tn": 23,
+        "rows_truth_PASS_FAIL": [
+          [
+            23,
+            2
+          ],
+          [
+            0,
+            40
+          ]
+        ]
+      },
+      "fail": {
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "f1": 0.975609756097561,
+        "support_all": 40,
+        "support_scored": 40,
+        "recall_all_eligible": 1.0
+      },
+      "passed": {
+        "precision": 1.0,
+        "recall": 0.92,
+        "f1": 0.9583333333333334,
+        "support_all": 40,
+        "support_scored": 25,
+        "recall_all_eligible": 0.575
+      },
+      "false_pass": {
+        "count": 0,
+        "rate": 0.0,
+        "denominator": 40,
+        "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+      },
+      "false_fail": {
+        "count": 2,
+        "rate": 0.05,
+        "denominator": 40,
+        "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+      },
+      "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+    },
+    "foreground": {
+      "input_cases": 80,
+      "ground_truth_eligible": 80,
+      "completed_eligible": 65,
+      "correct": 63,
+      "wrong_on_completed": 2,
+      "unresolved_eligible": 15,
+      "all_input_correct_fraction": 0.7875,
+      "all_eligible_correct_fraction": 0.7875,
+      "completed_accuracy": 0.9692307692307692,
+      "completed_balanced_accuracy": 0.96,
+      "prediction_coverage": 0.8125,
+      "eligible_coverage": 0.8125,
+      "status_counts": {
+        "REVIEW": 15,
+        "PASS": 23,
+        "FAIL": 42
+      },
+      "confusion_matrix": {
+        "positive_class": "FAIL",
+        "tp": 40,
+        "fp": 2,
+        "fn": 0,
+        "tn": 23,
+        "rows_truth_PASS_FAIL": [
+          [
+            23,
+            2
+          ],
+          [
+            0,
+            40
+          ]
+        ]
+      },
+      "fail": {
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "f1": 0.975609756097561,
+        "support_all": 40,
+        "support_scored": 40,
+        "recall_all_eligible": 1.0
+      },
+      "passed": {
+        "precision": 1.0,
+        "recall": 0.92,
+        "f1": 0.9583333333333334,
+        "support_all": 40,
+        "support_scored": 25,
+        "recall_all_eligible": 0.575
+      },
+      "false_pass": {
+        "count": 0,
+        "rate": 0.0,
+        "denominator": 40,
+        "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+      },
+      "false_fail": {
+        "count": 2,
+        "rate": 0.05,
+        "denominator": 40,
+        "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+      },
+      "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+    },
+    "joint": {
+      "input_cases": 80,
+      "ground_truth_eligible": 80,
+      "completed_eligible": 74,
+      "correct": 71,
+      "wrong_on_completed": 3,
+      "unresolved_eligible": 6,
+      "all_input_correct_fraction": 0.8875,
+      "all_eligible_correct_fraction": 0.8875,
+      "completed_accuracy": 0.9594594594594594,
+      "completed_balanced_accuracy": 0.9558823529411764,
+      "prediction_coverage": 0.925,
+      "eligible_coverage": 0.925,
+      "status_counts": {
+        "REVIEW": 6,
+        "FAIL": 43,
+        "PASS": 31
+      },
+      "confusion_matrix": {
+        "positive_class": "FAIL",
+        "tp": 40,
+        "fp": 3,
+        "fn": 0,
+        "tn": 31,
+        "rows_truth_PASS_FAIL": [
+          [
+            31,
+            3
+          ],
+          [
+            0,
+            40
+          ]
+        ]
+      },
+      "fail": {
+        "precision": 0.9302325581395349,
+        "recall": 1.0,
+        "f1": 0.963855421686747,
+        "support_all": 40,
+        "support_scored": 40,
+        "recall_all_eligible": 1.0
+      },
+      "passed": {
+        "precision": 1.0,
+        "recall": 0.9117647058823529,
+        "f1": 0.9538461538461539,
+        "support_all": 40,
+        "support_scored": 34,
+        "recall_all_eligible": 0.775
+      },
+      "false_pass": {
+        "count": 0,
+        "rate": 0.0,
+        "denominator": 40,
+        "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+      },
+      "false_fail": {
+        "count": 3,
+        "rate": 0.075,
+        "denominator": 40,
+        "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+      },
+      "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+    }
+  },
+  "recovered_true_pass": {
+    "measurement_washer": [],
+    "measurement_screw": [],
+    "measurement": [],
+    "foreground_shape": [],
+    "foreground": [],
+    "joint": [
+      "A067.jpg",
+      "A091.jpg",
+      "A136.jpg",
+      "A164.jpg",
+      "A165.jpg",
+      "A207.jpg",
+      "A208.jpg",
+      "H020.jpg",
+      "H021.jpg"
+    ]
+  },
+  "matched_targets": 20,
+  "contours": {
+    "polygon": 42,
+    "linestrip": 0
+  },
+  "intake_issues": [
+    {
+      "image_id": "E04.jpg",
+      "target": "S1",
+      "problem": "Inner/shaft extends beyond outer contour: 0.0330"
+    }
+  ],
+  "automatic_candidate": "NOT_RUN",
+  "official_stage3": "NOT_RUN",
+  "protected_sha256": {
+    "config/inspection.json": "9de1a1223fe2dda866c99d5f32f3b13c665b6417f185b2487748c0b98610d0fc",
+    "config/p06_part_specs_candidate.json": "01f402be54887c14bac7f6b9b86e2d8d30cab3e0c72a69e55c004e73a243002b",
+    "src/models/baseline3/geometry_repair.py": "7e768a97e6b8efc0a13402e98fdf29a008bbf144f0527cee470a3e72b1a7d042",
+    "src/models/baseline3/size_repaired.py": "be330872842404e59ad3fc25d44cd0a9be409bdf6c09701ace1872ef1b476f88",
+    "src/models/baseline3/size_candidate.py": "a94e3f6dc3a982f7e2148c91390eaa31736dedcd1d6154870f08d963cad2f754",
+    "src/models/baseline3/candidate.py": "a78dbc752d9b16704c17bad61d7d17ccf8923938d9c30c83346ff2afe8721083",
+    "models/release/baseline3/best.pt": "1c16259c7b18587d405171c90a749fbc7b594cabfe0bdda09ac71bef82d5867d",
+    "models/release/baseline3/calibration.json": "ab81185188cb002f0b23fa4d292be990d9dcc964b0512f634059caaf9be6f232",
+    "models/release/baseline3/detector.json": "6269179ca8dbb1d1e3c5e00dc65c47c6f75eb8caea5c5520923841470904b9a8",
+    "models/release/baseline3/selection.json": "b6dddfa931b787269ea3c7304e9e8a05f47dd335e1534b54e1bf4e48abc3377c",
+    "models/release/baseline3/size.json": "82c2b143c809f1a20b7e6c3decc8892d6826a6c04d3e9a5b907ef96037cc853b",
+    "models/release/baseline3/training_record.json": "cb43eb4b4546eafead85b249bc9c7c6e7a18115192fdeba8753aebe2c106285e",
+    "src/p06_geometry.py": "148377289fb80d4077d657e0d0456f52709d1815aafdde570cbb474707df0e46",
+    "src/evaluator.py": "f8c5330895a577c4cd80bc353aeb81f2e86579a51971a85370acca39a7533248",
+    "p08_object_observations.py": "ecfdb2efa5b890c9d581d41ac8c728cfc05c006423695e55007a61d2bbd9b89d",
+    "config/p07.json": "715cf81436b415b11284b2c41a8b0e02efebfdb8d960b8cc3f7ed78ea3b2f287",
+    "config/model_registry.json": "c7032745438eb3661b7bb6029e83cd9bbdd073e7d1c778fad930e2478eed7a5a",
+    "src/p07_bridge.py": "b83d750583ace0c77760dadb1f4391051d24240d55836acc3c6905804d29279c"
+  },
+  "protected_sha256_after_match": true
+}

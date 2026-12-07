@@ -1,0 +1,72 @@
+{
+  "approved_on": "2026-12-05",
+  "scope": "Batch 01/02 exact reviewed screw polygon coordinates only",
+  "acceptances": [
+    {
+      "instance_id": "C36.jpg#7",
+      "status": "ACCEPTED_BOUNDARY_TOLERANCE",
+      "source_sha256": "9735868cc854120f58cc9bdb8c12af53a45dc2a99a7be8210b6458f2a10731a0",
+      "polygon_sha256": "f932e7e7d7b735d543b597a31a78714d5f6f75bb01ebca30ed94f69050933a55"
+    },
+    {
+      "instance_id": "C40.jpg#8",
+      "status": "ACCEPTED_BOUNDARY_TOLERANCE",
+      "source_sha256": "ae084d3b731ad7938949441c1935c915e1e78a4734a1fcc7426dee93eafa7812",
+      "polygon_sha256": "5eeafb814ef72d2ae3d46e4ed013cfc4417d27b92e14883e852833db9fe2463b"
+    },
+    {
+      "instance_id": "E03.jpg#4",
+      "status": "ACCEPTED_BOUNDARY_TOLERANCE",
+      "source_sha256": "db169186678be7664e3c25b831fd503b2cbee2fdd42d2446d69e59a222c29e59",
+      "polygon_sha256": "cb9131c817239cf54a3085f229585f5765ba7d004280fe6bd3f7c618fb880427"
+    },
+    {
+      "instance_id": "E03.jpg#5",
+      "status": "ACCEPTED_BOUNDARY_TOLERANCE",
+      "source_sha256": "db169186678be7664e3c25b831fd503b2cbee2fdd42d2446d69e59a222c29e59",
+      "polygon_sha256": "8ea0dba557a8637a79234786e9aac30755b08bf07929593d48a870750a60de64"
+    },
+    {
+      "instance_id": "E22.jpg#3",
+      "status": "ACCEPTED_BOUNDARY_TOLERANCE",
+      "source_sha256": "f210763fc3efa0b69f15b4099eb82ee7274a4fc454a4a2eb8b2371626b7c6f18",
+      "polygon_sha256": "e4b0d7381334bd82b7bbf8b66dd0c31dc34ca149dcc204d0f75abfd9095e89a9"
+    },
+    {
+      "instance_id": "E40.jpg#1",
+      "status": "ACCEPTED_BOUNDARY_TOLERANCE",
+      "source_sha256": "a5dcb97cc751c8554059d42e0011ea9631eb624e791955e3d538a483547f1d46",
+      "polygon_sha256": "b035fdf4b7b5dc6aa9a8cce957698c2c49780368b6aedfd467a046a9a3d0ab21"
+    },
+    {
+      "instance_id": "E42.jpg#5",
+      "status": "ACCEPTED_BOUNDARY_TOLERANCE",
+      "source_sha256": "8b5f5ecf1796373fe98481c6b78fdab4cc469e3896cdf64229a453d552df35b0",
+      "polygon_sha256": "e55cc7f6c743bcfd3a87a1c6997c1c043e1702409ce1482aa919778f0235bbdf"
+    },
+    {
+      "instance_id": "H048.jpg#1",
+      "status": "ACCEPTED_BOUNDARY_TOLERANCE",
+      "source_sha256": "2b8c793462f8e230ff66b9cb0da41f57ddbade2a898dcb52e20ad35b496d8109",
+      "polygon_sha256": "53d00297b0126616b72bc21374241c70eeaf70b248a9a1d67bb0e50ab7abf22e"
+    },
+    {
+      "instance_id": "H048.jpg#3",
+      "status": "ACCEPTED_BOUNDARY_TOLERANCE",
+      "source_sha256": "2b8c793462f8e230ff66b9cb0da41f57ddbade2a898dcb52e20ad35b496d8109",
+      "polygon_sha256": "c7f3b191a9c95bc1984f0a12f8fc0efa7acb78cf8caf906f7ac2df3bfc0b6dc2"
+    },
+    {
+      "instance_id": "H085.jpg#1",
+      "status": "ACCEPTED_BOUNDARY_TOLERANCE",
+      "source_sha256": "876b3f96310fdbad8b3da242e7ad72325fa7d6b55a2ca30422d2f1bec2fef533",
+      "polygon_sha256": "c3ed514c491530dd2d7cc298f064d12e4f96589df6072980f7f7d88430ef4d45"
+    },
+    {
+      "instance_id": "H121.jpg#4",
+      "status": "ACCEPTED_BOUNDARY_TOLERANCE",
+      "source_sha256": "a39e214bc2e63879afcd3c28049c9a1a4176dff2bfe7d70b11fbac4603be4132",
+      "polygon_sha256": "b86afd6de46c2902e95e37ca48f3e3fb0bd1cfa89fcea8a9ccf44ab22d297e30"
+    }
+  ]
+}

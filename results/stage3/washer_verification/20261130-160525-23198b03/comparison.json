@@ -1,0 +1,460 @@
+{
+  "metrics": {
+    "reference": {
+      "accuracy": 0.7875,
+      "coverage": 0.8125,
+      "completed_accuracy": 0.9692307692307692,
+      "state": {
+        "PASS->PASS": 23,
+        "PASS->FAIL": 2,
+        "PASS->REVIEW": 15,
+        "FAIL->PASS": 0,
+        "FAIL->FAIL": 40,
+        "FAIL->REVIEW": 0
+      },
+      "false_pass": 0,
+      "false_fail": 2,
+      "id0": {
+        "support": 25,
+        "tp": 25,
+        "fp": 5,
+        "fn": 0,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "count_mae": 0.0625
+      },
+      "id5": {
+        "support": 74,
+        "tp": 74,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "count_mae": 0.0
+      },
+      "legal_washer_rejected": 1,
+      "wrong_washer_support": 6,
+      "wrong_washer_id0_misses": 0,
+      "wrong_washer_false_pass": 0,
+      "retries": 0,
+      "reliable_measurements": 0,
+      "retry_reasons": {},
+      "median_ms": 279.33379999012686,
+      "p95_ms": 364.71248001471395
+    },
+    "candidate": {
+      "accuracy": 0.7875,
+      "coverage": 0.8125,
+      "completed_accuracy": 0.9692307692307692,
+      "state": {
+        "PASS->PASS": 23,
+        "PASS->FAIL": 2,
+        "PASS->REVIEW": 15,
+        "FAIL->PASS": 0,
+        "FAIL->FAIL": 40,
+        "FAIL->REVIEW": 0
+      },
+      "false_pass": 0,
+      "false_fail": 2,
+      "id0": {
+        "support": 25,
+        "tp": 25,
+        "fp": 5,
+        "fn": 0,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "count_mae": 0.0625
+      },
+      "id5": {
+        "support": 74,
+        "tp": 74,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "count_mae": 0.0
+      },
+      "legal_washer_rejected": 1,
+      "wrong_washer_support": 6,
+      "wrong_washer_id0_misses": 0,
+      "wrong_washer_false_pass": 0,
+      "retries": 18,
+      "reliable_measurements": 5,
+      "retry_reasons": {
+        "OUTER_EDGE_CONSENSUS_INSUFFICIENT": 12,
+        "MEASURED": 5,
+        "ANNULUS_GEOMETRY_INCONSISTENT": 1
+      },
+      "median_ms": 292.572750011459,
+      "p95_ms": 365.7884700194699
+    },
+    "least-squares": {
+      "accuracy": 0.7875,
+      "coverage": 0.8125,
+      "completed_accuracy": 0.9692307692307692,
+      "state": {
+        "PASS->PASS": 23,
+        "PASS->FAIL": 2,
+        "PASS->REVIEW": 15,
+        "FAIL->PASS": 0,
+        "FAIL->FAIL": 40,
+        "FAIL->REVIEW": 0
+      },
+      "false_pass": 0,
+      "false_fail": 2,
+      "id0": {
+        "support": 25,
+        "tp": 25,
+        "fp": 5,
+        "fn": 0,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "count_mae": 0.0625
+      },
+      "id5": {
+        "support": 74,
+        "tp": 74,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "count_mae": 0.0
+      },
+      "legal_washer_rejected": 1,
+      "wrong_washer_support": 6,
+      "wrong_washer_id0_misses": 0,
+      "wrong_washer_false_pass": 0,
+      "retries": 18,
+      "reliable_measurements": 2,
+      "retry_reasons": {
+        "OUTER_EDGE_CONSENSUS_INSUFFICIENT": 12,
+        "INNER_EDGE_CONSENSUS_INSUFFICIENT": 4,
+        "MEASURED": 2
+      },
+      "median_ms": 285.2650499989977,
+      "p95_ms": 360.2604799787514
+    }
+  },
+  "transitions": {
+    "REVIEW->REVIEW": 15,
+    "PASS->PASS": 23,
+    "FAIL->FAIL": 42
+  },
+  "focus": [
+    {
+      "image_id": "A067.jpg",
+      "old": "REVIEW",
+      "new": "REVIEW",
+      "object_id": 2,
+      "old_reason": "INNER_HOLE_NOT_UNAMBIGUOUS",
+      "new_reason": "OUTER_EDGE_CONSENSUS_INSUFFICIENT",
+      "new_measurement": {},
+      "new_conclusion": "UNMEASURABLE",
+      "other_triggers": [
+        "object 2: INNER_HOLE_NOT_UNAMBIGUOUS []",
+        "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+      ]
+    },
+    {
+      "image_id": "A088.jpg",
+      "old": "REVIEW",
+      "new": "REVIEW",
+      "object_id": 2,
+      "old_reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "new_reason": "OUTER_EDGE_CONSENSUS_INSUFFICIENT",
+      "new_measurement": {},
+      "new_conclusion": "UNMEASURABLE",
+      "other_triggers": [
+        "object 2: ELLIPSE_SUPPORT_DEGENERATE []",
+        "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+      ]
+    },
+    {
+      "image_id": "A091.jpg",
+      "old": "REVIEW",
+      "new": "REVIEW",
+      "object_id": 0,
+      "old_reason": "INNER_HOLE_NOT_UNAMBIGUOUS",
+      "new_reason": "OUTER_EDGE_CONSENSUS_INSUFFICIENT",
+      "new_measurement": {},
+      "new_conclusion": "UNMEASURABLE",
+      "other_triggers": [
+        "object 0: INNER_HOLE_NOT_UNAMBIGUOUS []",
+        "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+      ]
+    },
+    {
+      "image_id": "A136.jpg",
+      "old": "REVIEW",
+      "new": "REVIEW",
+      "object_id": 1,
+      "old_reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "new_reason": "OUTER_EDGE_CONSENSUS_INSUFFICIENT",
+      "new_measurement": {},
+      "new_conclusion": "UNMEASURABLE",
+      "other_triggers": [
+        "object 1: ELLIPSE_SUPPORT_DEGENERATE []",
+        "object 1: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+      ]
+    },
+    {
+      "image_id": "A164.jpg",
+      "old": "REVIEW",
+      "new": "REVIEW",
+      "object_id": 0,
+      "old_reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "new_reason": "",
+      "new_measurement": {
+        "outer_diameter": {
+          "line_xy": [
+            [
+              574.0845194926608,
+              276.42748018401295
+            ],
+            [
+              477.6265400776518,
+              777.3642678628621
+            ]
+          ],
+          "pixels": 510.1390075683595,
+          "mm_estimate": 14.266251985071358,
+          "line_xy_original": [
+            [
+              1497.0845194926608,
+              1549.427480184013
+            ],
+            [
+              1400.6265400776517,
+              2050.364267862862
+            ]
+          ]
+        },
+        "inner_diameter": {
+          "line_xy": [
+            [
+              607.3835288586102,
+              580.3863768604207
+            ],
+            [
+              443.73219379763975,
+              475.36179208489176
+            ]
+          ],
+          "pixels": 194.45288085937503,
+          "mm_estimate": 5.437956628304232,
+          "line_xy_original": [
+            [
+              1530.3835288586101,
+              1853.3863768604206
+            ],
+            [
+              1366.7321937976399,
+              1748.3617920848917
+            ]
+          ]
+        }
+      },
+      "new_conclusion": "WITHIN_DEVELOPMENT_BAND",
+      "other_triggers": [
+        "object 0: NO_FOREGROUND_SUPPORT"
+      ]
+    },
+    {
+      "image_id": "A165.jpg",
+      "old": "REVIEW",
+      "new": "REVIEW",
+      "object_id": 0,
+      "old_reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "new_reason": "",
+      "new_measurement": {
+        "outer_diameter": {
+          "line_xy": [
+            [
+              598.5221694255714,
+              300.2051736963342
+            ],
+            [
+              424.49821631661615,
+              782.3551290380408
+            ]
+          ],
+          "pixels": 512.5942993164062,
+          "mm_estimate": 14.334915251857145,
+          "line_xy_original": [
+            [
+              1522.5221694255715,
+              1560.2051736963342
+            ],
+            [
+              1348.4982163166162,
+              2042.3551290380408
+            ]
+          ]
+        },
+        "inner_diameter": {
+          "line_xy": [
+            [
+              588.0839515911966,
+              605.7208769908261
+            ],
+            [
+              432.9093955767721,
+              484.0786835560489
+            ]
+          ],
+          "pixels": 197.16989135742188,
+          "mm_estimate": 5.513938970050617,
+          "line_xy_original": [
+            [
+              1512.0839515911966,
+              1865.7208769908261
+            ],
+            [
+              1356.909395576772,
+              1744.0786835560489
+            ]
+          ]
+        }
+      },
+      "new_conclusion": "WITHIN_DEVELOPMENT_BAND",
+      "other_triggers": [
+        "object 0: NO_FOREGROUND_SUPPORT"
+      ]
+    },
+    {
+      "image_id": "A207.jpg",
+      "old": "REVIEW",
+      "new": "REVIEW",
+      "object_id": 0,
+      "old_reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "new_reason": "",
+      "new_measurement": {
+        "outer_diameter": {
+          "line_xy": [
+            [
+              543.0959368336981,
+              271.05573684213834
+            ],
+            [
+              519.1074323069269,
+              774.6320072984867
+            ]
+          ],
+          "pixels": 504.14730834960943,
+          "mm_estimate": 14.0986915954417,
+          "line_xy_original": [
+            [
+              1214.095936833698,
+              1300.0557368421382
+            ],
+            [
+              1190.107432306927,
+              1803.6320072984868
+            ]
+          ]
+        },
+        "inner_diameter": {
+          "line_xy": [
+            [
+              631.5414565760348,
+              531.9307185129278
+            ],
+            [
+              428.94108736927774,
+              517.1809758230097
+            ]
+          ],
+          "pixels": 203.1365661621094,
+          "mm_estimate": 5.680799541412125,
+          "line_xy_original": [
+            [
+              1302.5414565760348,
+              1560.9307185129278
+            ],
+            [
+              1099.9410873692777,
+              1546.1809758230097
+            ]
+          ]
+        }
+      },
+      "new_conclusion": "BORDERLINE_MEASUREMENT",
+      "other_triggers": [
+        "object 0: BORDERLINE_MEASUREMENT ['inner_diameter']"
+      ]
+    },
+    {
+      "image_id": "A208.jpg",
+      "old": "REVIEW",
+      "new": "REVIEW",
+      "object_id": 0,
+      "old_reason": "ELLIPSE_SUPPORT_DEGENERATE",
+      "new_reason": "",
+      "new_measurement": {
+        "outer_diameter": {
+          "line_xy": [
+            [
+              552.3243654680692,
+              773.7761576208718
+            ],
+            [
+              519.4391843366183,
+              269.63009237912814
+            ]
+          ],
+          "pixels": 505.21746826171875,
+          "mm_estimate": 14.128619067648238,
+          "line_xy_original": [
+            [
+              1215.3243654680691,
+              1808.7761576208718
+            ],
+            [
+              1182.4391843366184,
+              1304.6300923791282
+            ]
+          ]
+        },
+        "inner_diameter": {
+          "line_xy": [
+            [
+              636.7716170653622,
+              529.0647436901595
+            ],
+            [
+              434.11082922370025,
+              516.592360802028
+            ]
+          ],
+          "pixels": 203.0442199707031,
+          "mm_estimate": 5.678217041315251,
+          "line_xy_original": [
+            [
+              1299.771617065362,
+              1564.0647436901595
+            ],
+            [
+              1097.1108292237002,
+              1551.592360802028
+            ]
+          ]
+        }
+      },
+      "new_conclusion": "BORDERLINE_MEASUREMENT",
+      "other_triggers": [
+        "object 0: BORDERLINE_MEASUREMENT ['inner_diameter']"
+      ]
+    }
+  ],
+  "recovered_true_pass": [],
+  "wrong_washer_support_scope": "unambiguous single-ID0 M4_small_washer images only",
+  "raw_detections_identical": true,
+  "protected_id0_preserved": true,
+  "non_washer_objects_identical": true
+}

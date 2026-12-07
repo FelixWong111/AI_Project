@@ -1,0 +1,115 @@
+{
+  "split": "public/validation",
+  "n": 80,
+  "model": "Baseline3 v2 + research-only U-Net C",
+  "settings": {
+    "checkpoint": "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt",
+    "checkpoint_sha256": "961a7b5211e2f812437af57a0b08f024a65fda2e09c0b3c38b49080577c93520",
+    "device": "cuda:0",
+    "warmup_images": 3,
+    "minimum_box_ownership": 0.98,
+    "box_edge_allowance_px": 2,
+    "fallback": "Keep v2 evidence independently for missing/unreliable size or foreground. On background guard failure retain the v2 foreground guard. Preserve every v2 ID0 assignment. Use no labels during evidence selection.",
+    "local_foreground": "Use owned connected U-Net silhouettes and positive local metal pixels. Keep frozen background fit, scene guard, morphological thresholds, overlap assessment and whole-frame residual scan."
+  },
+  "experiment_config_sha256": "14ddefb041feabbeaba439798d358588a0e853d5a06e9fcaef7b447825e8de6a",
+  "protected_sha256": {
+    "app.py": "908527b878047c47413811d7b862782273ad28694b05f46dd038c3e7309a6d8b",
+    "config/inspection.json": "9de1a1223fe2dda866c99d5f32f3b13c665b6417f185b2487748c0b98610d0fc",
+    "config/model_registry.json": "c7032745438eb3661b7bb6029e83cd9bbdd073e7d1c778fad930e2478eed7a5a",
+    "config/p06_part_specs_candidate.json": "01f402be54887c14bac7f6b9b86e2d8d30cab3e0c72a69e55c004e73a243002b",
+    "config/p07.json": "715cf81436b415b11284b2c41a8b0e02efebfdb8d960b8cc3f7ed78ea3b2f287",
+    "data/stage3/unet/dataset_v002/accepted/instances.json": "0c360667dbce3beeaa1918ed55b2469990521237ed0b5f08b1ed1fab4298a281",
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_audit.md": "02a562406a4722f430610f9a731da2816aac7e1cb0c8b203db2bab2158d72dc0",
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_summary.json": "518f93cb8c0dfd27be15a5119b7d61ec747dcb3bbcf443643c35cc084afbb695",
+    "data/stage3/unet/dataset_v002/splits/split_v002/train.csv": "a09e562f834dde4135e1eeab4e9b781fe0c3294721ef503126b3c1fa5df38dd2",
+    "data/stage3/unet/dataset_v002/splits/split_v002/val.csv": "3d1e1f9bba868645051a7bc60acc02b6e8dd10a0e9ce7d2917507cf1f2745591",
+    "datasets\\mechanical_components_v2\\configs\\expected_counts_validation.json": "7be56c4700973ae310b02540de2924e7a70e23877cadaa1ac06eb6886df57a7f",
+    "datasets\\mechanical_components_v2\\public\\validation\\ground_truth_images.csv": "86501a356952bdf8969b2d9e9482866ff11f2960a9ff97331ed99283faa5f509",
+    "datasets\\mechanical_components_v2\\public\\validation\\ground_truth_objects.csv": "743ebf595866bf2ac47878f9d105a968eca1699c54a243257a95dcbb706323c9",
+    "models/release/baseline3/best.pt": "1c16259c7b18587d405171c90a749fbc7b594cabfe0bdda09ac71bef82d5867d",
+    "models/release/baseline3/calibration.json": "ab81185188cb002f0b23fa4d292be990d9dcc964b0512f634059caaf9be6f232",
+    "models/release/baseline3/detector.json": "6269179ca8dbb1d1e3c5e00dc65c47c6f75eb8caea5c5520923841470904b9a8",
+    "models/release/baseline3/selection.json": "b6dddfa931b787269ea3c7304e9e8a05f47dd335e1534b54e1bf4e48abc3377c",
+    "models/release/baseline3/size.json": "82c2b143c809f1a20b7e6c3decc8892d6826a6c04d3e9a5b907ef96037cc853b",
+    "models/release/baseline3/training_record.json": "cb43eb4b4546eafead85b249bc9c7c6e7a18115192fdeba8753aebe2c106285e",
+    "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt": "961a7b5211e2f812437af57a0b08f024a65fda2e09c0b3c38b49080577c93520",
+    "predict.py": "395a6bd91571cf06e23a9e0b2cc8ace4d373df079ffcfbe55eaac36eab278b8c",
+    "src/evaluator.py": "f8c5330895a577c4cd80bc353aeb81f2e86579a51971a85370acca39a7533248",
+    "src/models/baseline3/candidate.py": "a78dbc752d9b16704c17bad61d7d17ccf8923938d9c30c83346ff2afe8721083",
+    "src/models/baseline3/geometry_repair.py": "7e768a97e6b8efc0a13402e98fdf29a008bbf144f0527cee470a3e72b1a7d042",
+    "src/models/baseline3/inference.py": "a4e1b2eab42e23b7a48c9e855cb407929b7394d4e234c6bfbaf5272e958ac342",
+    "src/models/baseline3/size_candidate.py": "a94e3f6dc3a982f7e2148c91390eaa31736dedcd1d6154870f08d963cad2f754",
+    "src/models/baseline3/size_repaired.py": "be330872842404e59ad3fc25d44cd0a9be409bdf6c09701ace1872ef1b476f88",
+    "src/p06_foreground.py": "b854324a93fa8f2f8affb5f01f53c8812140c56260ed3c02f5bca84d6fb8d6f1",
+    "src/p06_geometry.py": "148377289fb80d4077d657e0d0456f52709d1815aafdde570cbb474707df0e46",
+    "src/p07_bridge.py": "b83d750583ace0c77760dadb1f4391051d24240d55836acc3c6905804d29279c"
+  },
+  "git_head": "718fe4f732797c7396bd6b3eb1014bb3eae13016",
+  "software": {
+    "python": "3.11.14 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 18:30:03) [MSC v.1929 64 bit (AMD64)]",
+    "torch": "2.7.1+cu126",
+    "cuda": "12.6",
+    "opencv": "4.10.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu": "",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "modes": {
+    "E0": [
+      [],
+      []
+    ],
+    "E1": [
+      [
+        1,
+        2,
+        3
+      ],
+      []
+    ],
+    "E2": [
+      [
+        1,
+        2,
+        3,
+        5
+      ],
+      []
+    ],
+    "E3": [
+      [],
+      [
+        1,
+        2,
+        3,
+        5
+      ]
+    ],
+    "E4": [
+      [
+        1,
+        2,
+        3,
+        5
+      ],
+      [
+        1,
+        2,
+        3,
+        5
+      ]
+    ]
+  },
+  "timing": "Decode excluded. CUDA-synchronized shared measured YOLO + measured fresh v2 guard and geometry/foreground + actual incremental variant pass. Independent U-Net forward per variant, rotating execution order, three warmup images, no IO/GUI",
+  "formal_test": "NOT_RUN",
+  "reserved": "NOT_ACCESSED",
+  "frozen_e0_csv_parity": {
+    "images.csv": true,
+    "objects.csv": true,
+    "counts.csv": true
+  },
+  "protected_sha256_after_match": true,
+  "common_yolo_per_scene": true,
+  "raw_yolo_sha256": "d71b27c284cbc75c78f3fcfb529305a32aa2f09d24064410445f30087f6fbc99"
+}

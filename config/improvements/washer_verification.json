@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "seed": 42,
+  "rays": 120,
+  "trials": 96,
+  "minimum_rays": 50,
+  "minimum_sectors": 18,
+  "minimum_contrast": 9,
+  "inlier_fraction": 0.027,
+  "axis_ratio": 0.72,
+  "max_background_difference": 40
+}

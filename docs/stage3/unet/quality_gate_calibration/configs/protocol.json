@@ -1,0 +1,9 @@
+{
+  "validation_groups": ["A009.jpg", "C36.jpg", "E40.jpg", "F17.jpg", "H048.jpg", "H123.jpg", "D_2026_11_25_21_36_IMG_3382.png"],
+  "split_rule": "Whole pre-existing scene, known specimen and pHash-connected split groups in dataset_v002 Train. Group choice uses only the original label counts.",
+  "matching_iou": 0.5,
+  "fit_prediction_min_channel_iou": 0.90,
+  "severe_prediction_channel_iou": 0.80,
+  "fit_rule": "Per legal class, group median of rasterized reference features. Use 3 IQR around Q25/Q75 and include P5/P95 of accurate development predictions. Solidity stays diagnostic. Hard topology and ownership guards remain mandatory.",
+  "measurement_and_foreground": "Frozen geometry recovery module, C5 offsets, sizing interval and v2 foreground. Only original REVIEW and absent geometry qualify."
+}

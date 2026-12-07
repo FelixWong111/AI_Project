@@ -1,0 +1,2 @@
+﻿image_id,washer_id,screw_id,bbox_iou,predicted_mask_overlap_px,washer_components,screw_components,bbox_washer,bbox_screw,original,gate
+H018.jpg,1,0,0.14814872904233398,5194,1,2,"[1490.8466796875, 2245.097900390625, 2047.681396484375, 2777.7177734375]","[1261.0577392578125, 2209.80615234375, 1627.0556640625, 2693.89404296875]",REVIEW,GATE:PEER_INTERSECTION

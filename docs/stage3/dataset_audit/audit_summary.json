@@ -1,0 +1,78 @@
+{
+  "raw_inventory": {
+    "baseline3专用尺寸专项200": {
+      ".heic": 220
+    },
+    "公共数据集": {
+      ".jpg": 420,
+      ".json": 420,
+      ".xlsx": 6
+    },
+    "困难工况": {
+      ".xlsx": 1,
+      ".jpg": 140,
+      ".json": 140
+    },
+    "尺子标定10": {
+      ".heic": 10
+    }
+  },
+  "source_images_total": 790,
+  "public_splits": {
+    "train": 360,
+    "validation": 80,
+    "stage2_test": 30
+  },
+  "public_scene_groups": 464,
+  "size_special": {
+    "development": 154,
+    "reused_regression": 66,
+    "specimens": 8
+  },
+  "rulers": 10,
+  "stage3": {
+    "images": 90,
+    "condition_counts": {
+      "stage3_normal": 30,
+      "stage3_crowded": 30,
+      "stage3_edge": 30
+    },
+    "scene_groups": 90,
+    "overlap_scene_groups": 0,
+    "overlap_public_sha": 0,
+    "matching_frozen_image_sha256": 90,
+    "matching_split_sha256": 4,
+    "split_membership_matches": true,
+    "annotation_sidecar_files": 90,
+    "previous_use": {
+      "status": "NOT_RUN",
+      "model_inference": false,
+      "selection": false
+    },
+    "full_access_log": "UNKNOWN",
+    "git_tracked": false
+  },
+  "conclusion": [
+    "C",
+    "F"
+  ],
+  "minimum_new_scenes": 0,
+  "minimum_new_images": 0,
+  "minimum_is_conditional": true,
+  "pending": [
+    "P03 post-freeze access and custody confirmation",
+    "P03 approved aggregate condition/label/instance/specimen support",
+    "P05/P06 finalized hypothesis, operating conditions and development support requirement"
+  ],
+  "evidence": {
+    "manual": "Project-Man.pdf pp. 8–9, 13–14",
+    "team": "team_plan_ai.md §§6.1–6.4",
+    "sealed_freeze": "data\\sealed\\mechanical_components_v2_legacy\\audit\\freeze_20261126.json",
+    "source_mapping": "datasets\\mechanical_components_v2\\manifests\\provenance.csv",
+    "research": "docs/p05/decision_stage2_draft.md",
+    "p06": "docs/p06/integration_next.md",
+    "stage2": "results/p08_stage2_final/README.md"
+  },
+  "git_head": "718fe4f732797c7396bd6b3eb1014bb3eae13016",
+  "final_evaluation": "NOT_RUN"
+}

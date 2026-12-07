@@ -1,0 +1,4 @@
+﻿variant,n,accuracy,false_pass,false_fail,review,correct_PASS,correct_FAIL,ID0_rejected,ID0_labelled,recovered_PASS,original_correct_regressions,unet_frames,reruns,median_ms,p95_ms
+A,80,0.7875,0,2,15,23,40,25,25,0,0,0,0,837.6999000029173,1160.8561399480095
+B,80,0.8125,0,2,13,25,40,25,25,2,0,11,2,882.8058999788482,1209.0569899708496
+C,80,0.8375,0,2,11,27,40,25,25,4,0,11,8,883.0234500346705,1450.2126499748554

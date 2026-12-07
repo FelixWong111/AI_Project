@@ -1,0 +1,258 @@
+{
+  "limits": {
+    "1": {
+      "box_fill": [
+        0.11491402864440536,
+        0.39937511649715673
+      ],
+      "child_fraction": [
+        0.695741529071423,
+        0.8585910076306241
+      ],
+      "aspect": [
+        0.0,
+        0.9720246293121529
+      ]
+    },
+    "2": {
+      "box_fill": [
+        0.07348264794701131,
+        0.5022169615287793
+      ],
+      "child_fraction": [
+        0.0867651553392692,
+        0.8770217853684277
+      ],
+      "aspect": [
+        0.6800864085870403,
+        1.0
+      ]
+    },
+    "3": {
+      "box_fill": [
+        0.12338855769593482,
+        0.41021910267940576
+      ],
+      "child_fraction": [
+        0.4300786598058286,
+        0.7564534343878213
+      ],
+      "aspect": [
+        0.3990214582944669,
+        1.0
+      ]
+    },
+    "5": {
+      "box_fill": [
+        0.2909880254427889,
+        0.6515568227283025
+      ],
+      "child_fraction": [
+        0.12020795086951734,
+        0.1350546737314854
+      ],
+      "aspect": [
+        0.979987619186206,
+        1.0
+      ]
+    }
+  },
+  "validation": {
+    "total": 127,
+    "paired": 107,
+    "missing": 20,
+    "validation_legal_matched": 25,
+    "prediction_pass": 21,
+    "gt_pass": 21,
+    "severe_n": 0,
+    "severe_pass": 0,
+    "challenges": 115,
+    "unblocked_challenges": 0,
+    "validation_counts": {
+      "1": 6,
+      "5": 5,
+      "2": 7,
+      "3": 7
+    }
+  },
+  "protected": {
+    "app.py": "908527b878047c47413811d7b862782273ad28694b05f46dd038c3e7309a6d8b",
+    "config/inspection.json": "9de1a1223fe2dda866c99d5f32f3b13c665b6417f185b2487748c0b98610d0fc",
+    "config/model_registry.json": "c7032745438eb3661b7bb6029e83cd9bbdd073e7d1c778fad930e2478eed7a5a",
+    "config/p06_part_specs_candidate.json": "01f402be54887c14bac7f6b9b86e2d8d30cab3e0c72a69e55c004e73a243002b",
+    "config/p07.json": "715cf81436b415b11284b2c41a8b0e02efebfdb8d960b8cc3f7ed78ea3b2f287",
+    "data/stage3/unet/dataset_v002/accepted/instances.json": "0c360667dbce3beeaa1918ed55b2469990521237ed0b5f08b1ed1fab4298a281",
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_audit.md": "02a562406a4722f430610f9a731da2816aac7e1cb0c8b203db2bab2158d72dc0",
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_summary.json": "518f93cb8c0dfd27be15a5119b7d61ec747dcb3bbcf443643c35cc084afbb695",
+    "data/stage3/unet/dataset_v002/splits/split_v002/train.csv": "a09e562f834dde4135e1eeab4e9b781fe0c3294721ef503126b3c1fa5df38dd2",
+    "data/stage3/unet/dataset_v002/splits/split_v002/val.csv": "3d1e1f9bba868645051a7bc60acc02b6e8dd10a0e9ce7d2917507cf1f2745591",
+    "datasets\\mechanical_components_v2\\configs\\expected_counts_validation.json": "7be56c4700973ae310b02540de2924e7a70e23877cadaa1ac06eb6886df57a7f",
+    "datasets\\mechanical_components_v2\\public\\validation\\ground_truth_images.csv": "86501a356952bdf8969b2d9e9482866ff11f2960a9ff97331ed99283faa5f509",
+    "datasets\\mechanical_components_v2\\public\\validation\\ground_truth_objects.csv": "743ebf595866bf2ac47878f9d105a968eca1699c54a243257a95dcbb706323c9",
+    "models/release/baseline3/best.pt": "1c16259c7b18587d405171c90a749fbc7b594cabfe0bdda09ac71bef82d5867d",
+    "models/release/baseline3/calibration.json": "ab81185188cb002f0b23fa4d292be990d9dcc964b0512f634059caaf9be6f232",
+    "models/release/baseline3/detector.json": "6269179ca8dbb1d1e3c5e00dc65c47c6f75eb8caea5c5520923841470904b9a8",
+    "models/release/baseline3/selection.json": "b6dddfa931b787269ea3c7304e9e8a05f47dd335e1534b54e1bf4e48abc3377c",
+    "models/release/baseline3/size.json": "82c2b143c809f1a20b7e6c3decc8892d6826a6c04d3e9a5b907ef96037cc853b",
+    "models/release/baseline3/training_record.json": "cb43eb4b4546eafead85b249bc9c7c6e7a18115192fdeba8753aebe2c106285e",
+    "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt": "961a7b5211e2f812437af57a0b08f024a65fda2e09c0b3c38b49080577c93520",
+    "predict.py": "395a6bd91571cf06e23a9e0b2cc8ace4d373df079ffcfbe55eaac36eab278b8c",
+    "src/evaluator.py": "f8c5330895a577c4cd80bc353aeb81f2e86579a51971a85370acca39a7533248",
+    "src/models/baseline3/candidate.py": "a78dbc752d9b16704c17bad61d7d17ccf8923938d9c30c83346ff2afe8721083",
+    "src/models/baseline3/geometry_repair.py": "7e768a97e6b8efc0a13402e98fdf29a008bbf144f0527cee470a3e72b1a7d042",
+    "src/models/baseline3/inference.py": "a4e1b2eab42e23b7a48c9e855cb407929b7394d4e234c6bfbaf5272e958ac342",
+    "src/models/baseline3/size_candidate.py": "a94e3f6dc3a982f7e2148c91390eaa31736dedcd1d6154870f08d963cad2f754",
+    "src/models/baseline3/size_repaired.py": "be330872842404e59ad3fc25d44cd0a9be409bdf6c09701ace1872ef1b476f88",
+    "src/p06_foreground.py": "b854324a93fa8f2f8affb5f01f53c8812140c56260ed3c02f5bca84d6fb8d6f1",
+    "src/p06_geometry.py": "148377289fb80d4077d657e0d0456f52709d1815aafdde570cbb474707df0e46",
+    "src/p07_bridge.py": "b83d750583ace0c77760dadb1f4391051d24240d55836acc3c6905804d29279c"
+  },
+  "old_geometry": {
+    "shape": {
+      "1": {
+        "box_fill": [
+          0.020019839006257256,
+          0.4791081499862069
+        ],
+        "child_fraction": [
+          0.6420714529519935,
+          0.9405410203604566
+        ],
+        "aspect": [
+          0.0,
+          1.0
+        ],
+        "solidity": [
+          0.6005425734383765,
+          0.709863636984998
+        ]
+      },
+      "2": {
+        "box_fill": [
+          0.0,
+          0.6681801328105225
+        ],
+        "child_fraction": [
+          0.05130193345651479,
+          0.9018921583078041
+        ],
+        "aspect": [
+          0.5188316533604438,
+          1.0
+        ],
+        "solidity": [
+          0.5155524143169182,
+          1.0
+        ]
+      },
+      "3": {
+        "box_fill": [
+          0.0,
+          0.785978460562305
+        ],
+        "child_fraction": [
+          0.3672842126345881,
+          0.7908911368313528
+        ],
+        "aspect": [
+          0.38559592937669485,
+          1.0
+        ],
+        "solidity": [
+          0.5618104479429209,
+          0.9405119292827196
+        ]
+      },
+      "5": {
+        "box_fill": [
+          0.17916699421827242,
+          0.8515051712121329
+        ],
+        "child_fraction": [
+          0.11734274235166903,
+          0.1339934583025137
+        ],
+        "aspect": [
+          0.9594450668614795,
+          1.0
+        ],
+        "solidity": [
+          0.9996593738108919,
+          1.0
+        ]
+      }
+    },
+    "shaft_outside_fraction": 0.009461093200468933,
+    "offsets": [
+      0.905085563659668,
+      -0.17968177795410067
+    ],
+    "agreement": {
+      "underhead_length": 0.8865541219837197,
+      "thread_major_diameter": 0.13765807766326607,
+      "outer_diameter": 0.21985626220703303,
+      "inner_diameter": 0.17521429061889604
+    },
+    "agreement_n": {
+      "underhead_length": 5,
+      "thread_major_diameter": 5,
+      "outer_diameter": 11,
+      "inner_diameter": 11
+    },
+    "polygon_fit_targets": {
+      "1": 25,
+      "5": 24,
+      "2": 24,
+      "3": 26
+    },
+    "protected": {
+      "app.py": "908527b878047c47413811d7b862782273ad28694b05f46dd038c3e7309a6d8b",
+      "config/inspection.json": "9de1a1223fe2dda866c99d5f32f3b13c665b6417f185b2487748c0b98610d0fc",
+      "config/model_registry.json": "c7032745438eb3661b7bb6029e83cd9bbdd073e7d1c778fad930e2478eed7a5a",
+      "config/p06_part_specs_candidate.json": "01f402be54887c14bac7f6b9b86e2d8d30cab3e0c72a69e55c004e73a243002b",
+      "config/p07.json": "715cf81436b415b11284b2c41a8b0e02efebfdb8d960b8cc3f7ed78ea3b2f287",
+      "data/stage3/unet/dataset_v002/accepted/instances.json": "0c360667dbce3beeaa1918ed55b2469990521237ed0b5f08b1ed1fab4298a281",
+      "data/stage3/unet/dataset_v002/splits/split_v002/split_audit.md": "02a562406a4722f430610f9a731da2816aac7e1cb0c8b203db2bab2158d72dc0",
+      "data/stage3/unet/dataset_v002/splits/split_v002/split_summary.json": "518f93cb8c0dfd27be15a5119b7d61ec747dcb3bbcf443643c35cc084afbb695",
+      "data/stage3/unet/dataset_v002/splits/split_v002/train.csv": "a09e562f834dde4135e1eeab4e9b781fe0c3294721ef503126b3c1fa5df38dd2",
+      "data/stage3/unet/dataset_v002/splits/split_v002/val.csv": "3d1e1f9bba868645051a7bc60acc02b6e8dd10a0e9ce7d2917507cf1f2745591",
+      "datasets\\mechanical_components_v2\\configs\\expected_counts_validation.json": "7be56c4700973ae310b02540de2924e7a70e23877cadaa1ac06eb6886df57a7f",
+      "datasets\\mechanical_components_v2\\public\\validation\\ground_truth_images.csv": "86501a356952bdf8969b2d9e9482866ff11f2960a9ff97331ed99283faa5f509",
+      "datasets\\mechanical_components_v2\\public\\validation\\ground_truth_objects.csv": "743ebf595866bf2ac47878f9d105a968eca1699c54a243257a95dcbb706323c9",
+      "models/release/baseline3/best.pt": "1c16259c7b18587d405171c90a749fbc7b594cabfe0bdda09ac71bef82d5867d",
+      "models/release/baseline3/calibration.json": "ab81185188cb002f0b23fa4d292be990d9dcc964b0512f634059caaf9be6f232",
+      "models/release/baseline3/detector.json": "6269179ca8dbb1d1e3c5e00dc65c47c6f75eb8caea5c5520923841470904b9a8",
+      "models/release/baseline3/selection.json": "b6dddfa931b787269ea3c7304e9e8a05f47dd335e1534b54e1bf4e48abc3377c",
+      "models/release/baseline3/size.json": "82c2b143c809f1a20b7e6c3decc8892d6826a6c04d3e9a5b907ef96037cc853b",
+      "models/release/baseline3/training_record.json": "cb43eb4b4546eafead85b249bc9c7c6e7a18115192fdeba8753aebe2c106285e",
+      "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt": "961a7b5211e2f812437af57a0b08f024a65fda2e09c0b3c38b49080577c93520",
+      "predict.py": "395a6bd91571cf06e23a9e0b2cc8ace4d373df079ffcfbe55eaac36eab278b8c",
+      "src/evaluator.py": "f8c5330895a577c4cd80bc353aeb81f2e86579a51971a85370acca39a7533248",
+      "src/models/baseline3/candidate.py": "a78dbc752d9b16704c17bad61d7d17ccf8923938d9c30c83346ff2afe8721083",
+      "src/models/baseline3/geometry_repair.py": "7e768a97e6b8efc0a13402e98fdf29a008bbf144f0527cee470a3e72b1a7d042",
+      "src/models/baseline3/inference.py": "a4e1b2eab42e23b7a48c9e855cb407929b7394d4e234c6bfbaf5272e958ac342",
+      "src/models/baseline3/size_candidate.py": "a94e3f6dc3a982f7e2148c91390eaa31736dedcd1d6154870f08d963cad2f754",
+      "src/models/baseline3/size_repaired.py": "be330872842404e59ad3fc25d44cd0a9be409bdf6c09701ace1872ef1b476f88",
+      "src/p06_foreground.py": "b854324a93fa8f2f8affb5f01f53c8812140c56260ed3c02f5bca84d6fb8d6f1",
+      "src/p06_geometry.py": "148377289fb80d4077d657e0d0456f52709d1815aafdde570cbb474707df0e46",
+      "src/p07_bridge.py": "b83d750583ace0c77760dadb1f4391051d24240d55836acc3c6905804d29279c"
+    },
+    "input_sha256": {
+      "docs/stage3/unet/geometry_assisted_recovery/configs/experiment_protocol.json": "0dbd20890f3e97a7de7ad0919cb1bf5ef5bada5a3d4ef6b36e2c9b61d39c60b0",
+      "docs/stage3/unet/washer_interval_optimization/results/freeze.json": "bbb7f588707ec1187af405277c490b5d0e9cf12bc7e301b9f57ed3a9bf0b1000",
+      "docs/stage3/unet/geometry_aware_optimization/runs/geo-20261206/measurements_cache.json": "6e9a40e66d55b77c1c40ab118ece26287557c988a6efa7facdb0c154e353273a",
+      "outputs/stage3/unet/interval_feasibility/20261206T065511406031Z/development.json": "d8388b462c7c8fc89cb0057a6cd6064a1ed4c85bf89f5f1bdd9f52501520b182",
+      "config/improvements/unet_system_ablation.json": "14ddefb041feabbeaba439798d358588a0e853d5a06e9fcaef7b447825e8de6a",
+      "docs/stage3/unet/geometry_assisted_recovery/scripts/recovery.py": "3ee57c55f25e46bcd9a218884dd214bb5f4b0b32ec35e3713a30cbe158f0a404",
+      "docs/stage3/unet/geometry_assisted_recovery/scripts/develop_geometry.py": "666d277b4a6b4eba84db80b3591096418dedafe115b988d4d97ba408fd63a7a4"
+    }
+  },
+  "inputs": {
+    "docs/stage3/unet/quality_gate_calibration/configs/protocol.json": "2ca8aa464c8d40a2dab0bf4c65dfc264ace9d5cf244fd8eb8aa2f7a5cc07e91f",
+    "docs/stage3/unet/geometry_assisted_recovery/results/geo-recovery-20261206/freeze.json": "54423da5d8bc321d8b98a4b27d64179a85855da1ce3bc5af97c1e3068c5a24a8",
+    "results/baseline3_v2_experiment/size_repair_v2/train_replay_cases.json": "a9eef79aaa30b6ac35948392601f3354e4e473472d59d7b2c9d5eb988c66def8",
+    "outputs/stage3/unet/interval_feasibility/20261206T065511406031Z/development.json": "d8388b462c7c8fc89cb0057a6cd6064a1ed4c85bf89f5f1bdd9f52501520b182",
+    "docs/stage3/unet/quality_gate_calibration/scripts/quality.py": "ead7c01d08237ff284b1b8c99398c7febb9d9953e25e73ac4e2a2d6906ea6e5a",
+    "docs/stage3/unet/quality_gate_calibration/scripts/develop.py": "888d6532930067746e8f8f5cfe8aa201194338343420ca1323b8e9c86bf05c8d"
+  }
+}

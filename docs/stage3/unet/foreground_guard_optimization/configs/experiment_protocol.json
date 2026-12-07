@@ -1,0 +1,11 @@
+{
+  "development_selection": {"clean_pass": 14, "washer_review": 10, "hard_fail": 8},
+  "development_selection_order": "Sorted image IDs within recorded scene group. Select once from public Train using existing v2 status and GT category, before diagnostic Val80 replay.",
+  "quality_envelope": "On Train legal PASS with matched ID5 box and topologically valid frozen U-Net masks, fit Q05 to Q95 padded by 1.5 IQR per feature, clipped to 0..1.",
+  "protocol": "F1 measures only. F2 can explain observed residual under strict owned metal, keeps all size evidence. F3 additionally checks C5 against original bands and may resolve only that same washer's original size REVIEW.",
+  "residual_veto": "Qualifying original components retain unexplained pixels. Any remaining pixels outside the target, in the hole or in a peer veto clearance. Disconnected residual fragments inside the target are aggregated at the frozen area threshold.",
+  "release": "research only, production registry remains frozen",
+  "evaluation": "Once-frozen retrospective Val80 replay, no parameter selection on Val80",
+  "checkpoint_config": "config/improvements/unet_system_ablation.json",
+  "c5_frozen_parameters": "docs/stage3/unet/washer_interval_optimization/results/freeze.json"
+}

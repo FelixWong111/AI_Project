@@ -1,0 +1,10 @@
+{
+  "checkpoint": "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt",
+  "checkpoint_sha256": "961a7b5211e2f812437af57a0b08f024a65fda2e09c0b3c38b49080577c93520",
+  "device": "cuda:0",
+  "warmup_images": 3,
+  "minimum_box_ownership": 0.98,
+  "box_edge_allowance_px": 2,
+  "fallback": "Keep v2 evidence independently for missing/unreliable size or foreground. On background guard failure retain the v2 foreground guard. Preserve every v2 ID0 assignment. Use no labels during evidence selection.",
+  "local_foreground": "Use owned connected U-Net silhouettes and positive local metal pixels. Keep frozen background fit, scene guard, morphological thresholds, overlap assessment and whole-frame residual scan."
+}

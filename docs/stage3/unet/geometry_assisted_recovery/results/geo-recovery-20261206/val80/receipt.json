@@ -1,0 +1,14 @@
+{
+  "freeze_sha256": "54423da5d8bc321d8b98a4b27d64179a85855da1ce3bc5af97c1e3068c5a24a8",
+  "original_prediction_parity": "PASS",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "software": {
+    "torch": "2.7.1+cu126",
+    "opencv": "4.10.0"
+  },
+  "val_used_for_fitting": false,
+  "independent_test": "NOT_AVAILABLE",
+  "reserved90": "NOT_ACCESSED",
+  "hashes_unchanged": true,
+  "timing": "From decoded frame through synchronized YOLO, v2, and fresh mode-specific auxiliary work"
+}

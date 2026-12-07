@@ -1,0 +1,91 @@
+{
+  "protected": {
+    "app.py": "908527b878047c47413811d7b862782273ad28694b05f46dd038c3e7309a6d8b",
+    "config/improvements/unet_system_ablation.json": "14ddefb041feabbeaba439798d358588a0e853d5a06e9fcaef7b447825e8de6a",
+    "config/inspection.json": "9de1a1223fe2dda866c99d5f32f3b13c665b6417f185b2487748c0b98610d0fc",
+    "config/model_registry.json": "c7032745438eb3661b7bb6029e83cd9bbdd073e7d1c778fad930e2478eed7a5a",
+    "config/p06_part_specs_candidate.json": "01f402be54887c14bac7f6b9b86e2d8d30cab3e0c72a69e55c004e73a243002b",
+    "config/p07.json": "715cf81436b415b11284b2c41a8b0e02efebfdb8d960b8cc3f7ed78ea3b2f287",
+    "data/stage3/unet/dataset_v002/accepted/instances.json": "0c360667dbce3beeaa1918ed55b2469990521237ed0b5f08b1ed1fab4298a281",
+    "data/stage3/unet/dataset_v002/dataset_receipt.json": "2f90f4dd80ed2715a1cf604dc39b3a8724b4e9360b3809a8e3fd4727e63a52f0",
+    "data/stage3/unet/dataset_v002/image_registry.csv": "0eaeed22b42f263022b7ee944be9a27259dcbf039629e3fa0748a428a5034c45",
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_audit.md": "02a562406a4722f430610f9a731da2816aac7e1cb0c8b203db2bab2158d72dc0",
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_summary.json": "518f93cb8c0dfd27be15a5119b7d61ec747dcb3bbcf443643c35cc084afbb695",
+    "data/stage3/unet/dataset_v002/splits/split_v002/train.csv": "a09e562f834dde4135e1eeab4e9b781fe0c3294721ef503126b3c1fa5df38dd2",
+    "data/stage3/unet/dataset_v002/splits/split_v002/val.csv": "3d1e1f9bba868645051a7bc60acc02b6e8dd10a0e9ce7d2917507cf1f2745591",
+    "models/release/baseline3/best.pt": "1c16259c7b18587d405171c90a749fbc7b594cabfe0bdda09ac71bef82d5867d",
+    "models/release/baseline3/calibration.json": "ab81185188cb002f0b23fa4d292be990d9dcc964b0512f634059caaf9be6f232",
+    "models/release/baseline3/detector.json": "6269179ca8dbb1d1e3c5e00dc65c47c6f75eb8caea5c5520923841470904b9a8",
+    "models/release/baseline3/selection.json": "b6dddfa931b787269ea3c7304e9e8a05f47dd335e1534b54e1bf4e48abc3377c",
+    "models/release/baseline3/size.json": "82c2b143c809f1a20b7e6c3decc8892d6826a6c04d3e9a5b907ef96037cc853b",
+    "models/release/baseline3/training_record.json": "cb43eb4b4546eafead85b249bc9c7c6e7a18115192fdeba8753aebe2c106285e",
+    "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt": "961a7b5211e2f812437af57a0b08f024a65fda2e09c0b3c38b49080577c93520",
+    "predict.py": "395a6bd91571cf06e23a9e0b2cc8ace4d373df079ffcfbe55eaac36eab278b8c",
+    "src/models/baseline3/candidate.py": "a78dbc752d9b16704c17bad61d7d17ccf8923938d9c30c83346ff2afe8721083",
+    "src/models/baseline3/geometry_repair.py": "7e768a97e6b8efc0a13402e98fdf29a008bbf144f0527cee470a3e72b1a7d042",
+    "src/models/baseline3/size_candidate.py": "a94e3f6dc3a982f7e2148c91390eaa31736dedcd1d6154870f08d963cad2f754",
+    "src/models/baseline3/size_repaired.py": "be330872842404e59ad3fc25d44cd0a9be409bdf6c09701ace1872ef1b476f88"
+  },
+  "dataset_v002": {
+    "train": 127,
+    "val": 20,
+    "paired_washers": 25
+  },
+  "sources": {
+    "datasets/mechanical_components_v2/size_special/manifest.csv": "83b9a608f5b394e54a5021391412a4fbab1de373730f5beeda3dffbf9820a226",
+    "docs/stage3/unet/geometry_aware_optimization/runs/geo-20261206/measurements_cache.json": "6e9a40e66d55b77c1c40ab118ece26287557c988a6efa7facdb0c154e353273a",
+    "docs/stage3/unet/geometry_aware_optimization/runs/geo-20261206/provenance.json": "0368cf5629e6683ab4f5d33128d79148365b893b8f98d065bccac3e89ff02088",
+    "docs/stage3/unet/washer_interval_optimization/configs/experiment_protocol.json": "3ad275ddafba1d3f09bc1923e8183afa2266a55cfdf6fdab2dbacbc255252f38",
+    "docs/stage3/unet/measurement_calibration/calibration-20261206-verified/freeze.json": "476bf2f379dbe449c4e9894c0d1f65e12068c5d4a52bb291bc4cb95df86e87fa",
+    "docs/stage3/unet/nominal_spec_validation/report.md": "61d6e918db6f780604d1af78fd2b6ec80720a126171e0b32bf1e95d81d35888f",
+    "docs/stage3/unet/interval_feasibility_report.md": "b53c8a5fb8966539ebd453b28d1557e5b56be92901a8e014281fdb5a948825d3",
+    "outputs/stage3/unet/standard_spec_inventory/specimen_spec_manifest.csv": "fb146c48a9bc802b93ab2f841eaeebf9f5072d56628f7ae3d9ba6bb049f322cb"
+  },
+  "counts": [
+    {
+      "partition": "development",
+      "category": "ID0_SMALL_WASHER",
+      "annotation_quality": "ACCEPTED_POLYGON",
+      "count": 13
+    },
+    {
+      "partition": "holdout",
+      "category": "ID0_SMALL_WASHER",
+      "annotation_quality": "NO_PAIRED_POLYGON",
+      "count": 12
+    },
+    {
+      "partition": "development",
+      "category": "ID0_SMALL_WASHER",
+      "annotation_quality": "NO_PAIRED_POLYGON",
+      "count": 15
+    },
+    {
+      "partition": "holdout",
+      "category": "ID5",
+      "annotation_quality": "NO_PAIRED_POLYGON",
+      "count": 6
+    },
+    {
+      "partition": "development",
+      "category": "ID5",
+      "annotation_quality": "ACCEPTED_POLYGON",
+      "count": 12
+    },
+    {
+      "partition": "quarantine",
+      "category": "ID5",
+      "annotation_quality": "NO_PAIRED_POLYGON",
+      "count": 1
+    },
+    {
+      "partition": "development",
+      "category": "ID5",
+      "annotation_quality": "NO_PAIRED_POLYGON",
+      "count": 1
+    }
+  ],
+  "total_size_special": 220,
+  "other_targets_excluded": 160,
+  "across_original_split_edges": 1
+}

@@ -1,0 +1,18 @@
+{
+  "selected": "C",
+  "frames": 90,
+  "replayed_previously_unblinded": true,
+  "frozen_manifests": {
+    "frozen_reference_manifest.json": "96bd62de14b229fddb30324b1d48d3712aa53e9aa775a87fc8ea0458fb14e314",
+    "frozen_improved_manifest.json": "738efb288d827f1b5364634cc036e965edf679aaefa30564cd09eb98ac4e7d2a"
+  },
+  "python": "3.11.14",
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "logical_cpus": 24,
+  "physical_cpus": 16,
+  "ram_total": 16869285888,
+  "gpu_total": 8585216000,
+  "checkpoint_files_unchanged": true
+}

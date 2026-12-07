@@ -1,0 +1,1791 @@
+[
+  {
+    "scope": "clean_pass",
+    "image_id": "A001.jpg",
+    "scene_group": "A001.jpg",
+    "status": "PASS",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.6289439539962091,
+      "hole_outer_fraction": 0.1353937995123602,
+      "metal_foreground_fraction": 0.6831170964033503,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A002.jpg",
+    "scene_group": "A002.jpg",
+    "status": "PASS",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.6659587445916878,
+      "hole_outer_fraction": 0.13410145623299727,
+      "metal_foreground_fraction": 0.5929880612073314,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A003.jpg",
+    "scene_group": "A003.jpg",
+    "status": "PASS",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.595544144925336,
+      "hole_outer_fraction": 0.13142367632642216,
+      "metal_foreground_fraction": 0.8096470791267582,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A010.jpg",
+    "scene_group": "A010.jpg",
+    "status": "PASS",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.5731720369412139,
+      "hole_outer_fraction": 0.13034709360307736,
+      "metal_foreground_fraction": 0.644593461860855,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A011.jpg",
+    "scene_group": "A011.jpg",
+    "status": "PASS",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.536127071067645,
+      "hole_outer_fraction": 0.12822692181959916,
+      "metal_foreground_fraction": 0.8667235009946007,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A012.jpg",
+    "scene_group": "A012.jpg",
+    "status": "PASS",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.500575636655659,
+      "hole_outer_fraction": 0.13804229494145406,
+      "metal_foreground_fraction": 0.6842105263157895,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A014.jpg",
+    "scene_group": "A014.jpg",
+    "status": "PASS",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.48840573732972653,
+      "hole_outer_fraction": 0.13358031146869775,
+      "metal_foreground_fraction": 0.5866281238343901,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A015.jpg",
+    "scene_group": "A015.jpg",
+    "status": "PASS",
+    "quality_reason": "PEER_INTERSECTION",
+    "features": {
+      "outer_box_fraction": 0.6146904761550301,
+      "hole_outer_fraction": 0.1342158921145072,
+      "metal_foreground_fraction": 0.7736680720582598,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 35
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A016.jpg",
+    "scene_group": "A016.jpg",
+    "status": "PASS",
+    "quality_reason": "PEER_INTERSECTION",
+    "features": {
+      "outer_box_fraction": 0.5826348615974276,
+      "hole_outer_fraction": 0.13430056874256005,
+      "metal_foreground_fraction": 0.7677880897138438,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 60
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A017.jpg",
+    "scene_group": "A017.jpg",
+    "status": "PASS",
+    "quality_reason": "PEER_INTERSECTION",
+    "features": {
+      "outer_box_fraction": 0.5738433882553002,
+      "hole_outer_fraction": 0.1360726801304515,
+      "metal_foreground_fraction": 0.7598725499662065,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 54
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A018.jpg",
+    "scene_group": "A018.jpg",
+    "status": "PASS",
+    "quality_reason": "PEER_INTERSECTION",
+    "features": {
+      "outer_box_fraction": 0.6110039343761374,
+      "hole_outer_fraction": 0.1350076103500761,
+      "metal_foreground_fraction": 0.7540904716073147,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 30
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A020.jpg",
+    "scene_group": "A020.jpg",
+    "status": "PASS",
+    "quality_reason": "PEER_INTERSECTION",
+    "features": {
+      "outer_box_fraction": 0.5143616114815398,
+      "hole_outer_fraction": 0.1320596960798634,
+      "metal_foreground_fraction": 0.6396440445922159,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 340
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A024.jpg",
+    "scene_group": "A024.jpg",
+    "status": "PASS",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.5082531328934494,
+      "hole_outer_fraction": 0.1367414837620419,
+      "metal_foreground_fraction": 0.41465022125976836,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "clean_pass",
+    "image_id": "A025.jpg",
+    "scene_group": "A025.jpg",
+    "status": "PASS",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.5201507120690763,
+      "hole_outer_fraction": 0.13645880474838248,
+      "metal_foreground_fraction": 0.4015874515732779,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 0,
+      "explained_pixels": 0,
+      "outside_box_px": 0,
+      "hole_residual_px": 0,
+      "retained_original_components": [],
+      "remaining_components": [],
+      "regions": [],
+      "clear": true
+    }
+  },
+  {
+    "scope": "washer_review",
+    "image_id": "A036.jpg",
+    "scene_group": "A036.jpg",
+    "status": "REVIEW",
+    "quality_reason": "PEER_INTERSECTION",
+    "features": {
+      "outer_box_fraction": 0.5232197791250682,
+      "hole_outer_fraction": 0.13579165775188207,
+      "metal_foreground_fraction": 0.18318945071625084,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 61
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 1997,
+      "explained_pixels": 1931,
+      "outside_box_px": 0,
+      "hole_residual_px": 22,
+      "retained_original_components": [
+        4,
+        28
+      ],
+      "remaining_components": [
+        [
+          274,
+          481,
+          12,
+          6,
+          31
+        ]
+      ],
+      "regions": [
+        {
+          "component": 1,
+          "box": [
+            244,
+            380,
+            46,
+            59
+          ],
+          "original_px": 1135,
+          "explained_px": 1135,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 4,
+          "box": [
+            299,
+            401,
+            14,
+            5
+          ],
+          "original_px": 43,
+          "explained_px": 27,
+          "remaining_px": 16,
+          "nonlocal_or_protected_px": 16
+        },
+        {
+          "component": 5,
+          "box": [
+            334,
+            403,
+            12,
+            15
+          ],
+          "original_px": 100,
+          "explained_px": 100,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 6,
+          "box": [
+            356,
+            404,
+            9,
+            11
+          ],
+          "original_px": 62,
+          "explained_px": 62,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 9,
+          "box": [
+            344,
+            425,
+            20,
+            15
+          ],
+          "original_px": 112,
+          "explained_px": 112,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 18,
+          "box": [
+            341,
+            451,
+            8,
+            11
+          ],
+          "original_px": 43,
+          "explained_px": 43,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 27,
+          "box": [
+            306,
+            477,
+            26,
+            13
+          ],
+          "original_px": 135,
+          "explained_px": 131,
+          "remaining_px": 4,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 28,
+          "box": [
+            274,
+            480,
+            12,
+            7
+          ],
+          "original_px": 34,
+          "explained_px": 3,
+          "remaining_px": 31,
+          "nonlocal_or_protected_px": 31
+        }
+      ],
+      "clear": false
+    }
+  },
+  {
+    "scope": "washer_review",
+    "image_id": "A042.jpg",
+    "scene_group": "A042.jpg",
+    "status": "REVIEW",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.5387728073265389,
+      "hole_outer_fraction": 0.1335583154666263,
+      "metal_foreground_fraction": 0.2228180473372781,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 2634,
+      "explained_pixels": 2410,
+      "outside_box_px": 0,
+      "hole_residual_px": 125,
+      "retained_original_components": [
+        1,
+        16
+      ],
+      "remaining_components": [
+        [
+          288,
+          670,
+          37,
+          36,
+          109
+        ]
+      ],
+      "regions": [
+        {
+          "component": 1,
+          "box": [
+            293,
+            619,
+            50,
+            18
+          ],
+          "original_px": 199,
+          "explained_px": 161,
+          "remaining_px": 38,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 5,
+          "box": [
+            248,
+            633,
+            16,
+            18
+          ],
+          "original_px": 74,
+          "explained_px": 60,
+          "remaining_px": 14,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 8,
+          "box": [
+            239,
+            653,
+            39,
+            64
+          ],
+          "original_px": 1076,
+          "explained_px": 1065,
+          "remaining_px": 11,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 9,
+          "box": [
+            342,
+            655,
+            19,
+            17
+          ],
+          "original_px": 122,
+          "explained_px": 118,
+          "remaining_px": 4,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 11,
+          "box": [
+            330,
+            657,
+            10,
+            7
+          ],
+          "original_px": 41,
+          "explained_px": 41,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 13,
+          "box": [
+            266,
+            669,
+            8,
+            8
+          ],
+          "original_px": 49,
+          "explained_px": 49,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 14,
+          "box": [
+            334,
+            668,
+            27,
+            38
+          ],
+          "original_px": 388,
+          "explained_px": 388,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 16,
+          "box": [
+            287,
+            670,
+            40,
+            39
+          ],
+          "original_px": 247,
+          "explained_px": 138,
+          "remaining_px": 109,
+          "nonlocal_or_protected_px": 109
+        },
+        {
+          "component": 22,
+          "box": [
+            306,
+            713,
+            8,
+            8
+          ],
+          "original_px": 39,
+          "explained_px": 39,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 26,
+          "box": [
+            282,
+            739,
+            24,
+            8
+          ],
+          "original_px": 117,
+          "explained_px": 102,
+          "remaining_px": 15,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 27,
+          "box": [
+            310,
+            738,
+            12,
+            8
+          ],
+          "original_px": 72,
+          "explained_px": 71,
+          "remaining_px": 1,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    }
+  },
+  {
+    "scope": "washer_review",
+    "image_id": "A083.jpg",
+    "scene_group": "A083.jpg",
+    "status": "REVIEW",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.36597921101842645,
+      "hole_outer_fraction": 0.10867100287973888,
+      "metal_foreground_fraction": 0.40429806936315194,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_ACCEPTANCE_EDGE",
+    "explanation": {
+      "total_pixels": 4854,
+      "explained_pixels": 4628,
+      "outside_box_px": 0,
+      "hole_residual_px": 1,
+      "retained_original_components": [
+        1,
+        6
+      ],
+      "remaining_components": [
+        [
+          276,
+          739,
+          12,
+          19,
+          106
+        ]
+      ],
+      "regions": [
+        {
+          "component": 1,
+          "box": [
+            193,
+            676,
+            118,
+            105
+          ],
+          "original_px": 2870,
+          "explained_px": 2751,
+          "remaining_px": 119,
+          "nonlocal_or_protected_px": 1
+        },
+        {
+          "component": 2,
+          "box": [
+            254,
+            705,
+            24,
+            11
+          ],
+          "original_px": 126,
+          "explained_px": 126,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 6,
+          "box": [
+            276,
+            720,
+            46,
+            65
+          ],
+          "original_px": 1644,
+          "explained_px": 1538,
+          "remaining_px": 106,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 12,
+          "box": [
+            250,
+            799,
+            22,
+            8
+          ],
+          "original_px": 93,
+          "explained_px": 93,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    }
+  },
+  {
+    "scope": "washer_review",
+    "image_id": "A085.jpg",
+    "scene_group": "A085.jpg",
+    "status": "REVIEW",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.39371687670558936,
+      "hole_outer_fraction": 0.1233413197893082,
+      "metal_foreground_fraction": 0.39205846099665437,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 4613,
+      "explained_pixels": 4453,
+      "outside_box_px": 0,
+      "hole_residual_px": 58,
+      "retained_original_components": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "remaining_components": [
+        [
+          206,
+          683,
+          20,
+          18,
+          32
+        ]
+      ],
+      "regions": [
+        {
+          "component": 1,
+          "box": [
+            195,
+            674,
+            83,
+            99
+          ],
+          "original_px": 2584,
+          "explained_px": 2483,
+          "remaining_px": 101,
+          "nonlocal_or_protected_px": 39
+        },
+        {
+          "component": 2,
+          "box": [
+            280,
+            679,
+            30,
+            25
+          ],
+          "original_px": 140,
+          "explained_px": 110,
+          "remaining_px": 30,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 3,
+          "box": [
+            310,
+            705,
+            10,
+            20
+          ],
+          "original_px": 62,
+          "explained_px": 54,
+          "remaining_px": 8,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 4,
+          "box": [
+            235,
+            711,
+            6,
+            10
+          ],
+          "original_px": 39,
+          "explained_px": 39,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 5,
+          "box": [
+            251,
+            711,
+            10,
+            6
+          ],
+          "original_px": 39,
+          "explained_px": 32,
+          "remaining_px": 7,
+          "nonlocal_or_protected_px": 7
+        },
+        {
+          "component": 6,
+          "box": [
+            279,
+            724,
+            43,
+            59
+          ],
+          "original_px": 1640,
+          "explained_px": 1626,
+          "remaining_px": 14,
+          "nonlocal_or_protected_px": 12
+        },
+        {
+          "component": 7,
+          "box": [
+            242,
+            797,
+            30,
+            8
+          ],
+          "original_px": 109,
+          "explained_px": 109,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    }
+  },
+  {
+    "scope": "washer_review",
+    "image_id": "A086.jpg",
+    "scene_group": "A086.jpg",
+    "status": "REVIEW",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.3992861376624731,
+      "hole_outer_fraction": 0.12468401417120088,
+      "metal_foreground_fraction": 0.3478222690551458,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 4114,
+      "explained_pixels": 3961,
+      "outside_box_px": 0,
+      "hole_residual_px": 65,
+      "retained_original_components": [
+        1,
+        4,
+        7
+      ],
+      "remaining_components": [],
+      "regions": [
+        {
+          "component": 1,
+          "box": [
+            193,
+            676,
+            85,
+            97
+          ],
+          "original_px": 2065,
+          "explained_px": 1975,
+          "remaining_px": 90,
+          "nonlocal_or_protected_px": 38
+        },
+        {
+          "component": 2,
+          "box": [
+            279,
+            681,
+            34,
+            30
+          ],
+          "original_px": 160,
+          "explained_px": 132,
+          "remaining_px": 28,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 3,
+          "box": [
+            234,
+            713,
+            7,
+            7
+          ],
+          "original_px": 31,
+          "explained_px": 31,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 4,
+          "box": [
+            249,
+            713,
+            15,
+            7
+          ],
+          "original_px": 53,
+          "explained_px": 48,
+          "remaining_px": 5,
+          "nonlocal_or_protected_px": 5
+        },
+        {
+          "component": 6,
+          "box": [
+            282,
+            716,
+            39,
+            67
+          ],
+          "original_px": 1489,
+          "explained_px": 1484,
+          "remaining_px": 5,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 7,
+          "box": [
+            277,
+            734,
+            7,
+            20
+          ],
+          "original_px": 63,
+          "explained_px": 41,
+          "remaining_px": 22,
+          "nonlocal_or_protected_px": 22
+        },
+        {
+          "component": 12,
+          "box": [
+            246,
+            795,
+            38,
+            12
+          ],
+          "original_px": 187,
+          "explained_px": 187,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    }
+  },
+  {
+    "scope": "washer_review",
+    "image_id": "A087.jpg",
+    "scene_group": "A087.jpg",
+    "status": "REVIEW",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.38398161377475376,
+      "hole_outer_fraction": 0.11867408906882591,
+      "metal_foreground_fraction": 0.4002439449381425,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 4712,
+      "explained_pixels": 4594,
+      "outside_box_px": 0,
+      "hole_residual_px": 21,
+      "retained_original_components": [
+        1,
+        3
+      ],
+      "remaining_components": [],
+      "regions": [
+        {
+          "component": 1,
+          "box": [
+            193,
+            675,
+            120,
+            96
+          ],
+          "original_px": 2726,
+          "explained_px": 2628,
+          "remaining_px": 98,
+          "nonlocal_or_protected_px": 11
+        },
+        {
+          "component": 2,
+          "box": [
+            291,
+            705,
+            10,
+            7
+          ],
+          "original_px": 43,
+          "explained_px": 43,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 3,
+          "box": [
+            277,
+            712,
+            45,
+            65
+          ],
+          "original_px": 1678,
+          "explained_px": 1667,
+          "remaining_px": 11,
+          "nonlocal_or_protected_px": 4
+        },
+        {
+          "component": 9,
+          "box": [
+            243,
+            794,
+            41,
+            12
+          ],
+          "original_px": 205,
+          "explained_px": 205,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    }
+  },
+  {
+    "scope": "washer_review",
+    "image_id": "A089.jpg",
+    "scene_group": "A089.jpg",
+    "status": "REVIEW",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.41522261887951567,
+      "hole_outer_fraction": 0.13309887013826574,
+      "metal_foreground_fraction": 0.17239806622274925,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 1952,
+      "explained_pixels": 1890,
+      "outside_box_px": 0,
+      "hole_residual_px": 52,
+      "retained_original_components": [
+        12
+      ],
+      "remaining_components": [],
+      "regions": [
+        {
+          "component": 3,
+          "box": [
+            256,
+            442,
+            27,
+            31
+          ],
+          "original_px": 296,
+          "explained_px": 296,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 12,
+          "box": [
+            247,
+            477,
+            25,
+            11
+          ],
+          "original_px": 85,
+          "explained_px": 52,
+          "remaining_px": 33,
+          "nonlocal_or_protected_px": 33
+        },
+        {
+          "component": 19,
+          "box": [
+            231,
+            515,
+            10,
+            10
+          ],
+          "original_px": 54,
+          "explained_px": 54,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 20,
+          "box": [
+            320,
+            515,
+            10,
+            14
+          ],
+          "original_px": 65,
+          "explained_px": 58,
+          "remaining_px": 7,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 23,
+          "box": [
+            241,
+            524,
+            64,
+            39
+          ],
+          "original_px": 1037,
+          "explained_px": 1037,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 26,
+          "box": [
+            222,
+            538,
+            10,
+            11
+          ],
+          "original_px": 56,
+          "explained_px": 56,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 30,
+          "box": [
+            245,
+            554,
+            10,
+            7
+          ],
+          "original_px": 41,
+          "explained_px": 41,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    }
+  },
+  {
+    "scope": "washer_review",
+    "image_id": "A090.jpg",
+    "scene_group": "A090.jpg",
+    "status": "REVIEW",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.4394344062461947,
+      "hole_outer_fraction": 0.13796573109259958,
+      "metal_foreground_fraction": 0.17387710112978783,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 2023,
+      "explained_pixels": 1893,
+      "outside_box_px": 73,
+      "hole_residual_px": 51,
+      "retained_original_components": [
+        9,
+        25
+      ],
+      "remaining_components": [
+        [
+          254,
+          479,
+          20,
+          4,
+          32
+        ],
+        [
+          554,
+          665,
+          25,
+          49,
+          70
+        ]
+      ],
+      "regions": [
+        {
+          "component": 3,
+          "box": [
+            249,
+            442,
+            34,
+            32
+          ],
+          "original_px": 411,
+          "explained_px": 411,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 6,
+          "box": [
+            290,
+            462,
+            7,
+            14
+          ],
+          "original_px": 57,
+          "explained_px": 57,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 9,
+          "box": [
+            247,
+            477,
+            27,
+            11
+          ],
+          "original_px": 94,
+          "explained_px": 56,
+          "remaining_px": 38,
+          "nonlocal_or_protected_px": 38
+        },
+        {
+          "component": 13,
+          "box": [
+            320,
+            506,
+            11,
+            23
+          ],
+          "original_px": 81,
+          "explained_px": 77,
+          "remaining_px": 4,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 14,
+          "box": [
+            231,
+            509,
+            11,
+            16
+          ],
+          "original_px": 80,
+          "explained_px": 80,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 17,
+          "box": [
+            242,
+            524,
+            63,
+            39
+          ],
+          "original_px": 842,
+          "explained_px": 842,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 18,
+          "box": [
+            260,
+            532,
+            13,
+            7
+          ],
+          "original_px": 57,
+          "explained_px": 57,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 19,
+          "box": [
+            241,
+            536,
+            9,
+            11
+          ],
+          "original_px": 60,
+          "explained_px": 60,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 21,
+          "box": [
+            222,
+            539,
+            10,
+            10
+          ],
+          "original_px": 55,
+          "explained_px": 55,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 24,
+          "box": [
+            245,
+            554,
+            10,
+            7
+          ],
+          "original_px": 41,
+          "explained_px": 41,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 25,
+          "box": [
+            554,
+            665,
+            25,
+            49
+          ],
+          "original_px": 70,
+          "explained_px": 0,
+          "remaining_px": 70,
+          "nonlocal_or_protected_px": 70
+        }
+      ],
+      "clear": false
+    }
+  },
+  {
+    "scope": "washer_review",
+    "image_id": "A092.jpg",
+    "scene_group": "A092.jpg",
+    "status": "REVIEW",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.4784651076129418,
+      "hole_outer_fraction": 0.1390205069113407,
+      "metal_foreground_fraction": 0.21152622488864647,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 2404,
+      "explained_pixels": 2327,
+      "outside_box_px": 0,
+      "hole_residual_px": 64,
+      "retained_original_components": [
+        10
+      ],
+      "remaining_components": [
+        [
+          239,
+          475,
+          29,
+          9,
+          40
+        ]
+      ],
+      "regions": [
+        {
+          "component": 6,
+          "box": [
+            262,
+            451,
+            19,
+            19
+          ],
+          "original_px": 174,
+          "explained_px": 174,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 7,
+          "box": [
+            249,
+            461,
+            13,
+            7
+          ],
+          "original_px": 43,
+          "explained_px": 43,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 10,
+          "box": [
+            238,
+            473,
+            30,
+            11
+          ],
+          "original_px": 100,
+          "explained_px": 60,
+          "remaining_px": 40,
+          "nonlocal_or_protected_px": 40
+        },
+        {
+          "component": 19,
+          "box": [
+            309,
+            507,
+            13,
+            17
+          ],
+          "original_px": 74,
+          "explained_px": 69,
+          "remaining_px": 5,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 20,
+          "box": [
+            213,
+            508,
+            96,
+            55
+          ],
+          "original_px": 1638,
+          "explained_px": 1638,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 21,
+          "box": [
+            200,
+            510,
+            9,
+            17
+          ],
+          "original_px": 62,
+          "explained_px": 60,
+          "remaining_px": 2,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 26,
+          "box": [
+            210,
+            529,
+            7,
+            9
+          ],
+          "original_px": 33,
+          "explained_px": 33,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    }
+  },
+  {
+    "scope": "washer_review",
+    "image_id": "A093.jpg",
+    "scene_group": "A093.jpg",
+    "status": "REVIEW",
+    "quality_reason": "",
+    "features": {
+      "outer_box_fraction": 0.5458888092267613,
+      "hole_outer_fraction": 0.13637648321221732,
+      "metal_foreground_fraction": 0.1963457867466594,
+      "box_boundary_ownership": 1.0,
+      "peer_overlap": 0
+    },
+    "c5": "C5_SUPPORTS_FROZEN_BANDS",
+    "explanation": {
+      "total_pixels": 2249,
+      "explained_pixels": 2160,
+      "outside_box_px": 0,
+      "hole_residual_px": 68,
+      "retained_original_components": [
+        11
+      ],
+      "remaining_components": [
+        [
+          239,
+          475,
+          30,
+          10,
+          50
+        ]
+      ],
+      "regions": [
+        {
+          "component": 6,
+          "box": [
+            259,
+            451,
+            22,
+            20
+          ],
+          "original_px": 175,
+          "explained_px": 175,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 7,
+          "box": [
+            249,
+            462,
+            7,
+            8
+          ],
+          "original_px": 42,
+          "explained_px": 42,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 11,
+          "box": [
+            238,
+            474,
+            31,
+            11
+          ],
+          "original_px": 108,
+          "explained_px": 58,
+          "remaining_px": 50,
+          "nonlocal_or_protected_px": 50
+        },
+        {
+          "component": 17,
+          "box": [
+            211,
+            495,
+            8,
+            8
+          ],
+          "original_px": 34,
+          "explained_px": 34,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 19,
+          "box": [
+            214,
+            509,
+            5,
+            11
+          ],
+          "original_px": 36,
+          "explained_px": 36,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 20,
+          "box": [
+            309,
+            508,
+            13,
+            17
+          ],
+          "original_px": 78,
+          "explained_px": 69,
+          "remaining_px": 9,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 21,
+          "box": [
+            213,
+            512,
+            36,
+            43
+          ],
+          "original_px": 517,
+          "explained_px": 516,
+          "remaining_px": 1,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 22,
+          "box": [
+            202,
+            515,
+            10,
+            8
+          ],
+          "original_px": 41,
+          "explained_px": 41,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 26,
+          "box": [
+            251,
+            524,
+            57,
+            37
+          ],
+          "original_px": 871,
+          "explained_px": 869,
+          "remaining_px": 2,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 28,
+          "box": [
+            211,
+            530,
+            6,
+            9
+          ],
+          "original_px": 36,
+          "explained_px": 36,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 30,
+          "box": [
+            244,
+            543,
+            7,
+            9
+          ],
+          "original_px": 33,
+          "explained_px": 33,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        },
+        {
+          "component": 31,
+          "box": [
+            237,
+            552,
+            10,
+            8
+          ],
+          "original_px": 46,
+          "explained_px": 46,
+          "remaining_px": 0,
+          "nonlocal_or_protected_px": 0
+        }
+      ],
+      "clear": false
+    }
+  },
+  {
+    "scope": "hard_fail",
+    "image_id": "D01.jpg",
+    "scene_group": "D01.jpg",
+    "status": "FAIL",
+    "reasons": "NON_CATALOGUE_DETECTED|COUNT_MISMATCH",
+    "quality_reason": "NO_ELIGIBLE_WASHER",
+    "features": {}
+  },
+  {
+    "scope": "hard_fail",
+    "image_id": "D03.jpg",
+    "scene_group": "D03.jpg",
+    "status": "FAIL",
+    "reasons": "NON_CATALOGUE_DETECTED|COUNT_MISMATCH",
+    "quality_reason": "NO_ELIGIBLE_WASHER",
+    "features": {}
+  },
+  {
+    "scope": "hard_fail",
+    "image_id": "D04.jpg",
+    "scene_group": "D04.jpg",
+    "status": "FAIL",
+    "reasons": "NON_CATALOGUE_DETECTED|COUNT_MISMATCH",
+    "quality_reason": "NO_ELIGIBLE_WASHER",
+    "features": {}
+  },
+  {
+    "scope": "hard_fail",
+    "image_id": "D06.jpg",
+    "scene_group": "D06.jpg",
+    "status": "FAIL",
+    "reasons": "NON_CATALOGUE_DETECTED|COUNT_MISMATCH",
+    "quality_reason": "NO_ELIGIBLE_WASHER",
+    "features": {}
+  },
+  {
+    "scope": "hard_fail",
+    "image_id": "D07.jpg",
+    "scene_group": "D07.jpg",
+    "status": "FAIL",
+    "reasons": "NON_CATALOGUE_DETECTED|COUNT_MISMATCH",
+    "quality_reason": "NO_ELIGIBLE_WASHER",
+    "features": {}
+  },
+  {
+    "scope": "hard_fail",
+    "image_id": "D08.jpg",
+    "scene_group": "D08.jpg",
+    "status": "FAIL",
+    "reasons": "NON_CATALOGUE_DETECTED|COUNT_MISMATCH",
+    "quality_reason": "NO_ELIGIBLE_WASHER",
+    "features": {}
+  },
+  {
+    "scope": "hard_fail",
+    "image_id": "D09.jpg",
+    "scene_group": "D09.jpg",
+    "status": "FAIL",
+    "reasons": "NON_CATALOGUE_DETECTED|COUNT_MISMATCH",
+    "quality_reason": "NO_ELIGIBLE_WASHER",
+    "features": {}
+  },
+  {
+    "scope": "hard_fail",
+    "image_id": "D11.jpg",
+    "scene_group": "D11.jpg",
+    "status": "FAIL",
+    "reasons": "NON_CATALOGUE_DETECTED|COUNT_MISMATCH",
+    "quality_reason": "NO_ELIGIBLE_WASHER",
+    "features": {}
+  }
+]

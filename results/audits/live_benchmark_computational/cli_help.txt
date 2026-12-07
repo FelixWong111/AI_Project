@@ -1,0 +1,31 @@
+usage: benchmark_live.py [-h] [--camera CAMERA]
+                         [--mode {formal,computational}] [--frames FRAMES]
+                         [--warmup WARMUP]
+                         [--models {baseline1,baseline2,baseline3} [{baseline1,baseline2,baseline3} ...]]
+                         [--config CONFIG] [--frame-timeout FRAME_TIMEOUT]
+                         [--init-timeout INIT_TIMEOUT]
+                         [--ready-frames READY_FRAMES] [--display]
+                         [--no-display]
+
+P07 live-camera processing latency. Never substitutes files or cached frames.
+
+options:
+  -h, --help            show this help message and exit
+  --camera CAMERA
+  --mode {formal,computational}
+                        computational: explicit v2 workload on uncalibrated
+                        Camo pixels; not physical acceptance
+  --frames FRAMES
+  --warmup WARMUP
+  --models {baseline1,baseline2,baseline3} [{baseline1,baseline2,baseline3} ...]
+  --config CONFIG
+  --frame-timeout FRAME_TIMEOUT
+  --init-timeout INIT_TIMEOUT
+                        Bounded fresh/non-black readiness wait before each
+                        model warmup
+  --ready-frames READY_FRAMES
+                        Consecutive non-black fresh reads required; not warmup
+                        samples
+  --display             Measure through P07 display-update calls (default)
+  --no-display          Diagnostic processing-only run; not official live
+                        latency

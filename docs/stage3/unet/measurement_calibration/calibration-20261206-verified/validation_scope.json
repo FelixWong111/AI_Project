@@ -1,0 +1,77 @@
+{
+  "retained_views": 66,
+  "retained_eligible_paired_polygon": 0,
+  "retained_shared_fit_specimens": [
+    "DIM-SPECIMEN-01",
+    "DIM-SPECIMEN-02",
+    "DIM-SPECIMEN-03",
+    "DIM-SPECIMEN-05",
+    "DIM-SPECIMEN-06",
+    "DIM-SPECIMEN-07"
+  ],
+  "val80_size_recovery_eligible": 0,
+  "val80_review": {
+    "A005.jpg": [
+      "object 2: SPEC_REFERENCE_CONFLICT ['underhead_length']"
+    ],
+    "A067.jpg": [
+      "object 2: INNER_HOLE_NOT_UNAMBIGUOUS []",
+      "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "A088.jpg": [
+      "object 2: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 2: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "A091.jpg": [
+      "object 0: INNER_HOLE_NOT_UNAMBIGUOUS []",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "A136.jpg": [
+      "object 1: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 1: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "A164.jpg": [
+      "object 0: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "A165.jpg": [
+      "object 0: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "A207.jpg": [
+      "object 0: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "A208.jpg": [
+      "object 0: ELLIPSE_SUPPORT_DEGENERATE []",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "H018.jpg": [
+      "object 0: SHAFT_EXTERIOR_EDGES_UNSUPPORTED []",
+      "object 1: CIRCULAR_EDGE_ANGULAR_COVERAGE_LOW []",
+      "object 2: BORDERLINE_MEASUREMENT ['thread_major_diameter']",
+      "object 0: NO_TRUSTED_GEOMETRIC_SUPPORT; object 1: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "H020.jpg": [
+      "object 3: SHAFT_EXTERIOR_TRACK_DISCONTINUOUS []",
+      "object 4: BORDERLINE_MEASUREMENT ['thread_major_diameter']",
+      "object 3: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "H021.jpg": [
+      "object 2: BORDERLINE_MEASUREMENT ['thread_major_diameter']",
+      "object 3: SHAFT_EXTERIOR_EDGES_UNSUPPORTED []",
+      "object 3: NO_TRUSTED_GEOMETRIC_SUPPORT; UNMATCHED_FOREGROUND"
+    ],
+    "H039.jpg": [
+      "object 4: BORDERLINE_MEASUREMENT ['across_flats']"
+    ],
+    "H040.jpg": [
+      "object 3: BORDERLINE_MEASUREMENT ['thread_major_diameter']",
+      "object 4: BORDERLINE_MEASUREMENT ['across_flats']"
+    ],
+    "H059.jpg": [
+      "UNMATCHED_FOREGROUND"
+    ]
+  },
+  "stage3_reserved": "NOT_ACCESSED"
+}

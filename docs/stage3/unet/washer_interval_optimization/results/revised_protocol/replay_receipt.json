@@ -1,0 +1,44 @@
+{
+  "freeze_sha256": "bbb7f588707ec1187af405277c490b5d0e9cf12bc7e301b9f57ed3a9bf0b1000",
+  "implementation_parity": {
+    "development_out_of_fold": 32,
+    "development_frozen": 32,
+    "quarantine_frozen": 1,
+    "holdout_frozen": 12
+  },
+  "policy_D_prediction_changes": {
+    "development": 0,
+    "holdout": 0
+  },
+  "val80": [
+    {
+      "candidate": "B3_C5_ORIGINAL",
+      "washer_size_reviews": 9,
+      "pure_size_pass": 9,
+      "dimension_pass_after_conflict_boundary_guard": 8,
+      "recoverable_even_without_NOT_FIT_gate": 0,
+      "actual_recoveries": 0
+    },
+    {
+      "candidate": "B3_C5_NEW",
+      "washer_size_reviews": 9,
+      "pure_size_pass": 8,
+      "dimension_pass_after_conflict_boundary_guard": 5,
+      "recoverable_even_without_NOT_FIT_gate": 0,
+      "actual_recoveries": 0
+    }
+  ],
+  "independent_test": "NOT_AVAILABLE",
+  "unchanged_protected_files": true,
+  "parameter_selection_or_refitting": false,
+  "inputs": {
+    "outputs/stage3/unet/interval_feasibility/20261206T065511406031Z/development.json": "d8388b462c7c8fc89cb0057a6cd6064a1ed4c85bf89f5f1bdd9f52501520b182",
+    "outputs/stage3/unet/interval_feasibility/20261206T065511406031Z/retained_scene_validation.json": "93d60ba666b243b3da411a4637196b68ccbbd3d3aa4ca8b771da4686b68ec950",
+    "docs/stage3/unet/geometry_aware_optimization/runs/geo-20261206/measurements_cache.json": "6e9a40e66d55b77c1c40ab118ece26287557c988a6efa7facdb0c154e353273a",
+    "docs/stage3/unet/geometry_aware_optimization/scripts/geometry.py": "942c35499ecff4eec5fe78526aa0204ba0a876f81e8bb391be004ecda6f2db16",
+    "docs/stage3/unet/geometry_aware_optimization/scripts/matrix.py": "1432ddca634009c603a00cd5569b01073a37af4984af4d62e18c204e5be6b521",
+    "docs/stage3/unet/washer_interval_optimization/results/development_predictions.json": "8342aaa8257f8f6481fcb084cbb4759684f9dd53b1316b6f34cf66bf154fd762",
+    "docs/stage3/unet/washer_interval_optimization/results/holdout_predictions.json": "e524d0c5e4ec0c30e8f956f9af5daf2cce0d9803b249d031f833972087f59e92",
+    "docs/stage3/unet/washer_interval_optimization/results/val80_washer_evidence.json": "30b07e15f31cae02f3bf687a12fde628967609133f60fdf0ebe46b1ea868db3f"
+  }
+}

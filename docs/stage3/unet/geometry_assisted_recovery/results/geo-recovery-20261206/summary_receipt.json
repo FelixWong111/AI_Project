@@ -1,0 +1,10 @@
+{
+  "annotated_development_targets": 32,
+  "development_false_accept_in_queried_dimension_gate": 0,
+  "development_wrong_targets": 15,
+  "annotated_development_mask_metrics": 64,
+  "nine_case_rows": 27,
+  "png_or_jpeg_artifacts": 63,
+  "shape_thresholds_changed_after_freeze": false,
+  "notes": "The A/B/C replay does not train or replace any production model. Polygon errors are projected dimensions."
+}

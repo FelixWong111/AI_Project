@@ -1,0 +1,14 @@
+{
+  "verification": "PASS",
+  "software_tests_passed": 46,
+  "software_tests_wall_seconds": 11.88,
+  "software_test_command": ".\\.venv311\\Scripts\\python.exe -B -m pytest -q -p no:cacheprovider docs/stage3/unet/foreground_guard_optimization/scripts/test_foreground_guard.py tests/test_baseline3_geometry_repair.py tests/test_baseline3_size_integration.py tests/improvements/test_unet_system_ablation.py",
+  "protected_inputs_match": 30,
+  "frozen_replay_predictions": 320,
+  "visually_inspected_cases": 9,
+  "original_images_hashed": 9,
+  "generated_pngs_verified": 72,
+  "formal_system_unchanged": true,
+  "reserved90": "NOT_ACCESSED",
+  "independent_test": "NOT_AVAILABLE"
+}

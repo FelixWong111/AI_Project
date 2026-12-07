@@ -1,0 +1,11 @@
+{
+  "nominal_mm": {"5": [15, 5], "0": [8, 4]},
+  "dimensions": ["outer_diameter", "inner_diameter"],
+  "declared_holdout": "retained_scene_validation",
+  "near_duplicate_phash_max_hamming": 8,
+  "fit_policy": "Holdout membership fixed. Exclude any development component that connects to holdout by scene ID, byte hash, oriented pixel hash or pHash.",
+  "offset_policy": "C5 follows W1-D-minor and W2-B. Fit independent medians of nominal minus raw measurement on development ID5 rows with accepted polygons.",
+  "interval_policy": "Five fixed rules. Robust legal envelope and observed class gap. Development leave-component-out acceptance, rejection and threshold stability only.",
+  "weight_policy": "Joint distance uses equal inverse robust legal dispersion; normalized separation projection is reported separately. Neither is tuned on the holdout.",
+  "system_policy": "Only REVIEW objects with a washer size issue can receive auxiliary evidence. All existing ID0, quantity, calibration, other part evidence and foreground gates remain in force. An experimental NOT_FIT freezes the action gate closed."
+}

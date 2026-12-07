@@ -1,0 +1,6506 @@
+[
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 11.471123695373535,
+    "inner_mm": 5.088174343109133,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.03224350161919,
+            5.144105184599075
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            11.412569464108929,
+            11.529677926638142
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.471123695373535,
+    "inner_mm": 5.088174343109133,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.058554231264607105,
+        0.05593084148994295
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 11.471123695373535,
+    "inner_mm": 5.088174343109133,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.058554231264607105,
+        0.05593084148994295
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 11.471123695373535,
+    "inner_mm": 5.088174343109133,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.058554231264607105,
+        0.05593084148994295
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 11.471123695373535,
+    "inner_mm": 5.088174343109133,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.058554231264607105,
+        0.05593084148994295
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.471123695373535,
+    "inner_mm": 5.088174343109133,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.058554231264607105,
+        0.05593084148994295
+      ],
+      "joint_score": -7.315201516144884,
+      "joint_margin": 0.15295988303786745
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.471123695373535,
+    "inner_mm": 5.088174343109133,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.058554231264607105,
+        0.05593084148994295
+      ],
+      "joint_score": 7.405518903582466,
+      "joint_margin": 0.6602498491038271
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 12.288674354553223,
+    "inner_mm": 4.908492565155032,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.852561723665089,
+            4.964423406644975
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            12.225946944475503,
+            12.351401764630943
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.288674354553223,
+    "inner_mm": 4.908492565155032,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0627274100777208,
+        0.05593084148994295
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 12.288674354553223,
+    "inner_mm": 4.908492565155032,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0627274100777208,
+        0.05593084148994295
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 12.288674354553223,
+    "inner_mm": 4.908492565155032,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0627274100777208,
+        0.05593084148994295
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 12.288674354553223,
+    "inner_mm": 4.908492565155032,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0627274100777208,
+        0.05593084148994295
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.288674354553223,
+    "inner_mm": 4.908492565155032,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0627274100777208,
+        0.05593084148994295
+      ],
+      "joint_score": -9.018719412681433,
+      "joint_margin": 0.21106646510039898
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_47_IMG_3445.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.288674354553223,
+    "inner_mm": 4.908492565155032,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0627274100777208,
+        0.05593084148994295
+      ],
+      "joint_score": 9.097399643734509,
+      "joint_margin": 0.6979355596814385
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3453.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3453.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3456.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3456.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 11.617658615112301,
+    "inner_mm": 5.221181392669676,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.143538948935675,
+            5.298823836403677
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            11.545513822457455,
+            11.689803407767148
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.617658615112301,
+    "inner_mm": 5.221181392669676,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0721447926548471,
+        0.077642443734001
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 11.617658615112301,
+    "inner_mm": 5.221181392669676,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0721447926548471,
+        0.077642443734001
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 11.617658615112301,
+    "inner_mm": 5.221181392669676,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0721447926548471,
+        0.077642443734001
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 11.617658615112301,
+    "inner_mm": 5.221181392669676,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0721447926548471,
+        0.077642443734001
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.617658615112301,
+    "inner_mm": 5.221181392669676,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0721447926548471,
+        0.077642443734001
+      ],
+      "joint_score": -6.955532111218173,
+      "joint_margin": 0.18920159940436693
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.617658615112301,
+    "inner_mm": 5.221181392669676,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0721447926548471,
+        0.077642443734001
+      ],
+      "joint_score": 6.965886653345367,
+      "joint_margin": 0.9116347770195007
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 12.44333267211914,
+    "inner_mm": 5.041499614715575,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.96652915865747,
+            5.116470070773681
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            12.366060505213017,
+            12.520604839025264
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.44333267211914,
+    "inner_mm": 5.041499614715575,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07727216690612339,
+        0.07497045605810584
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 12.44333267211914,
+    "inner_mm": 5.041499614715575,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07727216690612339,
+        0.07497045605810584
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 12.44333267211914,
+    "inner_mm": 5.041499614715575,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07727216690612339,
+        0.07497045605810584
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 12.44333267211914,
+    "inner_mm": 5.041499614715575,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07727216690612339,
+        0.07497045605810584
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.44333267211914,
+    "inner_mm": 5.041499614715575,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07727216690612339,
+        0.07497045605810584
+      ],
+      "joint_score": -8.51807405380184,
+      "joint_margin": 0.26044958457447204
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3458.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.44333267211914,
+    "inner_mm": 5.041499614715575,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07727216690612339,
+        0.07497045605810584
+      ],
+      "joint_score": 8.527193381734389,
+      "joint_margin": 0.9291067712846913
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3460.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3460.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_48_IMG_3463.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3463.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "MISSING_OR_AMBIGUOUS_TARGET",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "MISSING_OR_AMBIGUOUS_TARGET",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 11.978672027587889,
+    "inner_mm": 5.24301290512085,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.158991075778995,
+            5.327034734462704
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            11.897221277071186,
+            12.060122778104592
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.978672027587889,
+    "inner_mm": 5.24301290512085,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0814507505167033,
+        0.08402182934185495
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 11.978672027587889,
+    "inner_mm": 5.24301290512085,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0814507505167033,
+        0.08402182934185495
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 11.978672027587889,
+    "inner_mm": 5.24301290512085,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0814507505167033,
+        0.08402182934185495
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 11.978672027587889,
+    "inner_mm": 5.24301290512085,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0814507505167033,
+        0.08402182934185495
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.978672027587889,
+    "inner_mm": 5.24301290512085,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0814507505167033,
+        0.08402182934185495
+      ],
+      "joint_score": -6.043521045849996,
+      "joint_margin": 0.2132987809491829
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.978672027587889,
+    "inner_mm": 5.24301290512085,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.0814507505167033,
+        0.08402182934185495
+      ],
+      "joint_score": 6.077054468410915,
+      "joint_margin": 0.988286754454636
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 12.458385467529297,
+    "inner_mm": 5.063331127166749,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.9821887856225215,
+            5.144473468710976
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            12.373672834591387,
+            12.543098100467207
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.458385467529297,
+    "inner_mm": 5.063331127166749,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08471263293790897,
+        0.08114234154422716
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 12.458385467529297,
+    "inner_mm": 5.063331127166749,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08471263293790897,
+        0.08114234154422716
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 12.458385467529297,
+    "inner_mm": 5.063331127166749,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08471263293790897,
+        0.08114234154422716
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 12.458385467529297,
+    "inner_mm": 5.063331127166749,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08471263293790897,
+        0.08114234154422716
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.458385467529297,
+    "inner_mm": 5.063331127166749,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08471263293790897,
+        0.08114234154422716
+      ],
+      "joint_score": -8.46999444637897,
+      "joint_margin": 0.28545170210699045
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3465.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3465.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.458385467529297,
+    "inner_mm": 5.063331127166749,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08471263293790897,
+        0.08114234154422716
+      ],
+      "joint_score": 8.495261919405404,
+      "joint_margin": 1.0065778614798822
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3466.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3466.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 11.386431694030763,
+    "inner_mm": 5.131172657012939,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.0490618745139155,
+            5.213283439511962
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            11.307625449939062,
+            11.465237938122465
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.386431694030763,
+    "inner_mm": 5.131172657012939,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07880624409170099,
+        0.08211078249902273
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 11.386431694030763,
+    "inner_mm": 5.131172657012939,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07880624409170099,
+        0.08211078249902273
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 11.386431694030763,
+    "inner_mm": 5.131172657012939,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07880624409170099,
+        0.08211078249902273
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 11.386431694030763,
+    "inner_mm": 5.131172657012939,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07880624409170099,
+        0.08211078249902273
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.386431694030763,
+    "inner_mm": 5.131172657012939,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07880624409170099,
+        0.08211078249902273
+      ],
+      "joint_score": -7.533230531800921,
+      "joint_margin": 0.2064426841951427
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.386431694030763,
+    "inner_mm": 5.131172657012939,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07880624409170099,
+        0.08211078249902273
+      ],
+      "joint_score": 7.562088870828008,
+      "joint_margin": 0.9653922586199133
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 12.260457992553711,
+    "inner_mm": 4.951490879058838,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.87225542591917,
+            5.030726332198506
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            12.17560255485379,
+            12.345313430253633
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.260457992553711,
+    "inner_mm": 4.951490879058838,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08485543769992106,
+        0.07923545313966812
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 12.260457992553711,
+    "inner_mm": 4.951490879058838,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08485543769992106,
+        0.07923545313966812
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 12.260457992553711,
+    "inner_mm": 4.951490879058838,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08485543769992106,
+        0.07923545313966812
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 12.260457992553711,
+    "inner_mm": 4.951490879058838,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08485543769992106,
+        0.07923545313966812
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.260457992553711,
+    "inner_mm": 4.951490879058838,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08485543769992106,
+        0.07923545313966812
+      ],
+      "joint_score": -9.114963071365635,
+      "joint_margin": 0.28578389805222437
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3470.png",
+    "scene_component": "D_2026_11_25_21_48_IMG_3458.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.260457992553711,
+    "inner_mm": 4.951490879058838,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08485543769992106,
+        0.07923545313966812
+      ],
+      "joint_score": 9.140445967392814,
+      "joint_margin": 0.984901240059609
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 11.289452552795412,
+    "inner_mm": 5.006388187408446,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.9348730816510855,
+            5.077903293165807
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            11.206414271709276,
+            11.372490833881548
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.289452552795412,
+    "inner_mm": 5.006388187408446,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08303828108613516,
+        0.07151510575736067
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 11.289452552795412,
+    "inner_mm": 5.006388187408446,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08303828108613516,
+        0.07151510575736067
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 11.289452552795412,
+    "inner_mm": 5.006388187408446,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08303828108613516,
+        0.07151510575736067
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 11.289452552795412,
+    "inner_mm": 5.006388187408446,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08303828108613516,
+        0.07151510575736067
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.289452552795412,
+    "inner_mm": 5.006388187408446,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08303828108613516,
+        0.07151510575736067
+      ],
+      "joint_score": -7.768152135021599,
+      "joint_margin": 0.2162581284005128
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.289452552795412,
+    "inner_mm": 5.006388187408446,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08303828108613516,
+        0.07151510575736067
+      ],
+      "joint_score": 8.046278054895854,
+      "joint_margin": 0.8490998424086206
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 12.020075798034668,
+    "inner_mm": 4.826706409454346,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.757758016638937,
+            4.895654802269754
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            11.93166350097012,
+            12.108488095099215
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.020075798034668,
+    "inner_mm": 4.826706409454346,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08841229706454672,
+        0.06894839281540843
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 12.020075798034668,
+    "inner_mm": 4.826706409454346,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08841229706454672,
+        0.06894839281540843
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 12.020075798034668,
+    "inner_mm": 4.826706409454346,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08841229706454672,
+        0.06894839281540843
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 12.020075798034668,
+    "inner_mm": 4.826706409454346,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08841229706454672,
+        0.06894839281540843
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.020075798034668,
+    "inner_mm": 4.826706409454346,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08841229706454672,
+        0.06894839281540843
+      ],
+      "joint_score": -9.899080413912351,
+      "joint_margin": 0.2967708198184308
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3471.png",
+    "scene_component": "D_2026_11_25_21_49_IMG_3471.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.020075798034668,
+    "inner_mm": 4.826706409454346,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08841229706454672,
+        0.06894839281540843
+      ],
+      "joint_score": 10.134982183768274,
+      "joint_margin": 0.8719248229245455
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_49_IMG_3473.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "HISTORICAL_FOREGROUND_DIAGNOSTIC",
+    "measurement_quality": "UNMEASURABLE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "REVIEW",
+    "reason": "OUTER_CONTOUR_OUTSIDE_DETECTION",
+    "outer_mm": null,
+    "inner_mm": null,
+    "trace": {}
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 11.46166515350342,
+    "inner_mm": 5.029138565063474,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.9562145588692825,
+            5.102062571257665
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            11.38579092597534,
+            11.5375393810315
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.46166515350342,
+    "inner_mm": 5.029138565063474,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07587422752808137,
+        0.07292400619419102
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 11.46166515350342,
+    "inner_mm": 5.029138565063474,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07587422752808137,
+        0.07292400619419102
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 11.46166515350342,
+    "inner_mm": 5.029138565063474,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07587422752808137,
+        0.07292400619419102
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 11.46166515350342,
+    "inner_mm": 5.029138565063474,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07587422752808137,
+        0.07292400619419102
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.46166515350342,
+    "inner_mm": 5.029138565063474,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07587422752808137,
+        0.07292400619419102
+      ],
+      "joint_score": -7.334144450980766,
+      "joint_margin": 0.19824255628065546
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 11.46166515350342,
+    "inner_mm": 5.029138565063474,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.07587422752808137,
+        0.07292400619419102
+      ],
+      "joint_score": 7.559569906216057,
+      "joint_margin": 0.8605835365861296
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_DEVELOPMENT_BAND",
+    "outer_mm": 12.133913040161133,
+    "inner_mm": 4.849456787109373,
+    "trace": {
+      "dimensions": [
+        "outer_diameter"
+      ],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.779138220180573,
+            4.9197753540381735
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            12.053588648680046,
+            12.21423743164222
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.133913040161133,
+    "inner_mm": 4.849456787109373,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08032439148108679,
+        0.0703185669288001
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 12.133913040161133,
+    "inner_mm": 4.849456787109373,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08032439148108679,
+        0.0703185669288001
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 12.133913040161133,
+    "inner_mm": 4.849456787109373,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08032439148108679,
+        0.0703185669288001
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "FAIL",
+    "reason": "DIMENSION_OUTSIDE_WITH_MARGIN",
+    "outer_mm": 12.133913040161133,
+    "inner_mm": 4.849456787109373,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08032439148108679,
+        0.0703185669288001
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.133913040161133,
+    "inner_mm": 4.849456787109373,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08032439148108679,
+        0.0703185669288001
+      ],
+      "joint_score": -9.525097938921517,
+      "joint_margin": 0.27018217192860094
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_50_IMG_3483.png",
+    "scene_component": "D_2026_11_25_21_50_IMG_3483.png",
+    "truth_id": "0",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-05",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "FAIL",
+    "reason": "OUTSIDE_LEGAL_ENVELOPE",
+    "outer_mm": 12.133913040161133,
+    "inner_mm": 4.849456787109373,
+    "trace": {
+      "outer": [
+        "FAIL",
+        "OUTSIDE_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.08032439148108679,
+        0.0703185669288001
+      ],
+      "joint_score": 9.712854655908792,
+      "joint_margin": 0.8789152423118052
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 14.306299209594723,
+    "inner_mm": 5.312832355499268,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.2213061318288005,
+            5.404358579169735
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            14.19024802826462,
+            14.422350390924827
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.306299209594723,
+    "inner_mm": 5.312832355499268,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.11605118133010402,
+        0.09152622367046744
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 14.306299209594723,
+    "inner_mm": 5.312832355499268,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.11605118133010402,
+        0.09152622367046744
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.306299209594723,
+    "inner_mm": 5.312832355499268,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.11605118133010402,
+        0.09152622367046744
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.306299209594723,
+    "inner_mm": 5.312832355499268,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.11605118133010402,
+        0.09152622367046744
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.306299209594723,
+    "inner_mm": 5.312832355499268,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.11605118133010402,
+        0.09152622367046744
+      ],
+      "joint_score": -0.15733853472220546,
+      "joint_margin": 0.3015210309998342
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.306299209594723,
+    "inner_mm": 5.312832355499268,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.11605118133010402,
+        0.09152622367046744
+      ],
+      "joint_score": 1.4923715830095292,
+      "joint_margin": 1.0930826484824985
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 15.088966369628906,
+    "inner_mm": 5.133150577545167,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.044719801556483,
+            5.221581353533851
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            14.96656627533539,
+            15.211366463922422
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.088966369628906,
+    "inner_mm": 5.133150577545167,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.12240009429351585,
+        0.08843077598868399
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 15.088966369628906,
+    "inner_mm": 5.133150577545167,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.12240009429351585,
+        0.08843077598868399
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 15.088966369628906,
+    "inner_mm": 5.133150577545167,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.12240009429351585,
+        0.08843077598868399
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 15.088966369628906,
+    "inner_mm": 5.133150577545167,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.12240009429351585,
+        0.08843077598868399
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.088966369628906,
+    "inner_mm": 5.133150577545167,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.12240009429351585,
+        0.08843077598868399
+      ],
+      "joint_score": 0.2053310047076349,
+      "joint_margin": 0.41034455265354364
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3506.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3506.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.088966369628906,
+    "inner_mm": 5.133150577545167,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.12240009429351585,
+        0.08843077598868399
+      ],
+      "joint_score": 1.553497904536142,
+      "joint_margin": 1.1285910377006207
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 13.877936363220217,
+    "inner_mm": 5.033209323883056,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.949705443807433,
+            5.116713203958678
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            13.781422826569635,
+            13.974449899870798
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 13.877936363220217,
+    "inner_mm": 5.033209323883056,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.09651353665058157,
+        0.08350388007562255
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 13.877936363220217,
+    "inner_mm": 5.033209323883056,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.09651353665058157,
+        0.08350388007562255
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 13.877936363220217,
+    "inner_mm": 5.033209323883056,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.09651353665058157,
+        0.08350388007562255
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 13.877936363220217,
+    "inner_mm": 5.033209323883056,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.09651353665058157,
+        0.08350388007562255
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 13.877936363220217,
+    "inner_mm": 5.033209323883056,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.09651353665058157,
+        0.08350388007562255
+      ],
+      "joint_score": -1.2180019677961806,
+      "joint_margin": 0.2513844643427367
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 13.877936363220217,
+    "inner_mm": 5.033209323883056,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.09651353665058157,
+        0.08350388007562255
+      ],
+      "joint_score": 2.1243227221114593,
+      "joint_margin": 0.9911642851408717
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 14.532195091247559,
+    "inner_mm": 4.853527545928955,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.773004691412285,
+            4.934050400445625
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            14.431131539229145,
+            14.633258643265972
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.532195091247559,
+    "inner_mm": 4.853527545928955,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10106355201841237,
+        0.08052285451666996
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 14.532195091247559,
+    "inner_mm": 4.853527545928955,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10106355201841237,
+        0.08052285451666996
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.532195091247559,
+    "inner_mm": 4.853527545928955,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10106355201841237,
+        0.08052285451666996
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.532195091247559,
+    "inner_mm": 4.853527545928955,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10106355201841237,
+        0.08052285451666996
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.532195091247559,
+    "inner_mm": 4.853527545928955,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10106355201841237,
+        0.08052285451666996
+      ],
+      "joint_score": -1.611520676231787,
+      "joint_margin": 0.33936145413788005
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3507.png",
+    "scene_component": "D_2026_11_25_21_47_IMG_3445.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.532195091247559,
+    "inner_mm": 4.853527545928955,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10106355201841237,
+        0.08052285451666996
+      ],
+      "joint_score": 2.4186794791111392,
+      "joint_margin": 1.0159000922821242
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 14.543532371520994,
+    "inner_mm": 5.256711006164553,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.170022761869812,
+            5.343399250459293
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            14.438694315372192,
+            14.648370427669796
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.543532371520994,
+    "inner_mm": 5.256711006164553,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10483805614880255,
+        0.08668824429474092
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 14.543532371520994,
+    "inner_mm": 5.256711006164553,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10483805614880255,
+        0.08668824429474092
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.543532371520994,
+    "inner_mm": 5.256711006164553,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10483805614880255,
+        0.08668824429474092
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.543532371520994,
+    "inner_mm": 5.256711006164553,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10483805614880255,
+        0.08668824429474092
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.543532371520994,
+    "inner_mm": 5.256711006164553,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10483805614880255,
+        0.08668824429474092
+      ],
+      "joint_score": 0.447940768197598,
+      "joint_margin": 0.2727266478752291
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.543532371520994,
+    "inner_mm": 5.256711006164553,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10483805614880255,
+        0.08668824429474092
+      ],
+      "joint_score": 0.9545371857506465,
+      "joint_margin": 1.0319224097470854
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 15.233072280883789,
+    "inner_mm": 5.077029228210452,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.9933041100689906,
+            5.160754346351913
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            15.123263628741665,
+            15.342880933025913
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.233072280883789,
+    "inner_mm": 5.077029228210452,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10980865214212357,
+        0.08372511814146141
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 15.233072280883789,
+    "inner_mm": 5.077029228210452,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10980865214212357,
+        0.08372511814146141
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 15.233072280883789,
+    "inner_mm": 5.077029228210452,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10980865214212357,
+        0.08372511814146141
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 15.233072280883789,
+    "inner_mm": 5.077029228210452,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10980865214212357,
+        0.08372511814146141
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.233072280883789,
+    "inner_mm": 5.077029228210452,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10980865214212357,
+        0.08372511814146141
+      ],
+      "joint_score": 0.6849449168743533,
+      "joint_margin": 0.3684520985135902
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3509.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3509.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.233072280883789,
+    "inner_mm": 5.077029228210452,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10980865214212357,
+        0.08372511814146141
+      ],
+      "joint_score": 1.1104054866065387,
+      "joint_margin": 1.0615225178041119
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 15.2829122543335,
+    "inner_mm": 5.297888755798337,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.192161454912904,
+            5.40361605668377
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            15.180446783166435,
+            15.385377725500565
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.2829122543335,
+    "inner_mm": 5.297888755798337,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10246547116706446,
+        0.10572730088543292
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 15.2829122543335,
+    "inner_mm": 5.297888755798337,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10246547116706446,
+        0.10572730088543292
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 15.2829122543335,
+    "inner_mm": 5.297888755798337,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10246547116706446,
+        0.10572730088543292
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 15.2829122543335,
+    "inner_mm": 5.297888755798337,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10246547116706446,
+        0.10572730088543292
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.2829122543335,
+    "inner_mm": 5.297888755798337,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10246547116706446,
+        0.10572730088543292
+      ],
+      "joint_score": 2.316100483015559,
+      "joint_margin": 0.2683333053134881
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.2829122543335,
+    "inner_mm": 5.297888755798337,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10246547116706446,
+        0.10572730088543292
+      ],
+      "joint_score": 2.670987985113682,
+      "joint_margin": 1.2435781674649518
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 15.391934394836426,
+    "inner_mm": 5.1182069778442365,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            5.01606549581553,
+            5.220348459872943
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            15.288737976268214,
+            15.495130813404637
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.391934394836426,
+    "inner_mm": 5.1182069778442365,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10319641856821223,
+        0.10214148202870608
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 15.391934394836426,
+    "inner_mm": 5.1182069778442365,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10319641856821223,
+        0.10214148202870608
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 15.391934394836426,
+    "inner_mm": 5.1182069778442365,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10319641856821223,
+        0.10214148202870608
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 15.391934394836426,
+    "inner_mm": 5.1182069778442365,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10319641856821223,
+        0.10214148202870608
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.391934394836426,
+    "inner_mm": 5.1182069778442365,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10319641856821223,
+        0.10214148202870608
+      ],
+      "joint_score": 1.2061573421657432,
+      "joint_margin": 0.34797573693262884
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3511.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3511.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 15.391934394836426,
+    "inner_mm": 5.1182069778442365,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.10319641856821223,
+        0.10214148202870608
+      ],
+      "joint_score": 1.8237259578064438,
+      "joint_margin": 1.263969197441606
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 13.985928535461424,
+    "inner_mm": 5.003478527069093,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.915572389619727,
+            5.091384664518459
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            13.895229618875534,
+            14.076627452047314
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 13.985928535461424,
+    "inner_mm": 5.003478527069093,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0906989165858898,
+        0.08790613744936568
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ACCEPTANCE_EDGE",
+    "outer_mm": 13.985928535461424,
+    "inner_mm": 5.003478527069093,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0906989165858898,
+        0.08790613744936568
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 13.985928535461424,
+    "inner_mm": 5.003478527069093,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0906989165858898,
+        0.08790613744936568
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 13.985928535461424,
+    "inner_mm": 5.003478527069093,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0906989165858898,
+        0.08790613744936568
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 13.985928535461424,
+    "inner_mm": 5.003478527069093,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0906989165858898,
+        0.08790613744936568
+      ],
+      "joint_score": -0.9421152183952831,
+      "joint_margin": 0.2370383432598662
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 13.985928535461424,
+    "inner_mm": 5.003478527069093,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0906989165858898,
+        0.08790613744936568
+      ],
+      "joint_score": 2.2838232204895985,
+      "joint_margin": 1.0369594860570905
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 14.642557144165039,
+    "inner_mm": 4.823796749114992,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.739047441655908,
+            4.908546056574076
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            14.547599983068768,
+            14.73751430526131
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.642557144165039,
+    "inner_mm": 4.823796749114992,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0949571610962714,
+        0.0847493074590845
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ACCEPTANCE_EDGE",
+    "outer_mm": 14.642557144165039,
+    "inner_mm": 4.823796749114992,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0949571610962714,
+        0.0847493074590845
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.642557144165039,
+    "inner_mm": 4.823796749114992,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0949571610962714,
+        0.0847493074590845
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.642557144165039,
+    "inner_mm": 4.823796749114992,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0949571610962714,
+        0.0847493074590845
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.642557144165039,
+    "inner_mm": 4.823796749114992,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0949571610962714,
+        0.0847493074590845
+      ],
+      "joint_score": -1.2451792244984945,
+      "joint_margin": 0.3195196805901896
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_54_IMG_3514.png",
+    "scene_component": "D_2026_11_25_21_54_IMG_3514.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.642557144165039,
+    "inner_mm": 4.823796749114992,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ACCEPTANCE_EDGE"
+      ],
+      "local_uncertainty_mm": [
+        0.0949571610962714,
+        0.0847493074590845
+      ],
+      "joint_score": 2.489464504918708,
+      "joint_margin": 1.0574594166540963
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 14.159552574157717,
+    "inner_mm": 5.035316467285153,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.941620092167811,
+            5.129012842402495
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            14.027262890288792,
+            14.29184225802664
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.159552574157717,
+    "inner_mm": 5.035316467285153,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13228968386892348,
+        0.0936963751173422
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 14.159552574157717,
+    "inner_mm": 5.035316467285153,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13228968386892348,
+        0.0936963751173422
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.159552574157717,
+    "inner_mm": 5.035316467285153,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13228968386892348,
+        0.0936963751173422
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.159552574157717,
+    "inner_mm": 5.035316467285153,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13228968386892348,
+        0.0936963751173422
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.159552574157717,
+    "inner_mm": 5.035316467285153,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13228968386892348,
+        0.0936963751173422
+      ],
+      "joint_score": -0.5053043491356325,
+      "joint_margin": 0.3428105680197633
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C0",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.159552574157717,
+    "inner_mm": 5.035316467285153,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13228968386892348,
+        0.0936963751173422
+      ],
+      "joint_score": 1.7840336103125833,
+      "joint_margin": 1.1286553764429637
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "original",
+    "pred": "PASS",
+    "reason": "WITHIN_DEVELOPMENT_BAND",
+    "outer_mm": 14.9304780960083,
+    "inner_mm": 4.855634689331052,
+    "trace": {
+      "dimensions": [],
+      "uncertainty": {
+        "inner_diameter": {
+          "local_repeatability_interval_mm": [
+            4.765281804415035,
+            4.945987574247069
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        },
+        "outer_diameter": {
+          "local_repeatability_interval_mm": [
+            14.790985819187519,
+            15.069970372829083
+          ],
+          "absolute_physical_error_bound_mm": null,
+          "provisional": true
+        }
+      }
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "A_outer",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.9304780960083,
+    "inner_mm": 4.855634689331052,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13949227682078202,
+        0.09035288491601719
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "B_inner",
+    "pred": "REVIEW",
+    "reason": "ID0_DISTRIBUTION_OVERLAP",
+    "outer_mm": 14.9304780960083,
+    "inner_mm": 4.855634689331052,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13949227682078202,
+        0.09035288491601719
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "C_strict_consensus",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.9304780960083,
+    "inner_mm": 4.855634689331052,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13949227682078202,
+        0.09035288491601719
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "D_assisted_rejection",
+    "pred": "REVIEW",
+    "reason": "BORDERLINE_OR_CONFLICTING_DIMENSIONS",
+    "outer_mm": 14.9304780960083,
+    "inner_mm": 4.855634689331052,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13949227682078202,
+        0.09035288491601719
+      ]
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_joint_projection",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.9304780960083,
+    "inner_mm": 4.855634689331052,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13949227682078202,
+        0.09035288491601719
+      ],
+      "joint_score": -0.2974162387215108,
+      "joint_margin": 0.46688564244939457
+    }
+  },
+  {
+    "image_id": "D_2026_11_25_21_55_IMG_3522.png",
+    "scene_component": "D_2026_11_25_21_55_IMG_3522.png",
+    "truth_id": "5",
+    "partition": "holdout",
+    "specimen_id": "DIM-SPECIMEN-07",
+    "roi_route": "FROZEN_YOLO",
+    "measurement_quality": "MEASURED_CANDIDATE",
+    "method": "C5",
+    "policy": "E_weighted_distance",
+    "pred": "PASS",
+    "reason": "WITHIN_LEGAL_ENVELOPE",
+    "outer_mm": 14.9304780960083,
+    "inner_mm": 4.855634689331052,
+    "trace": {
+      "outer": [
+        "PASS",
+        "WITHIN_LEGAL_ENVELOPE"
+      ],
+      "inner": [
+        "REVIEW",
+        "ID0_DISTRIBUTION_OVERLAP"
+      ],
+      "local_uncertainty_mm": [
+        0.13949227682078202,
+        0.09035288491601719
+      ],
+      "joint_score": 1.7952665190530677,
+      "joint_margin": 1.1710098948735594
+    }
+  }
+]
