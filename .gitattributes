@@ -16,3 +16,8 @@
 
 # CRLF is intentional in byte-frozen Windows artifacts; keep other whitespace checks.
 * whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Required frozen U-Net runtime artifacts (preserve receipt hashes).
+/outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt -text
+/data/stage3/unet/dataset_v002/accepted/instances.json -text
+/data/stage3/unet/dataset_v002/splits/split_v002/* -text
