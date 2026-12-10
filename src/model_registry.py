@@ -3,7 +3,7 @@ from __future__ import annotations
 import copy,hashlib,json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-PRODUCTION_MODELS=('baseline1','baseline2','baseline3')
+PRODUCTION_MODELS=('baseline1','baseline2','baseline3','final')
 
 def portable(value):
     """Repository paths in exported metadata remain usable after cloning."""
@@ -15,7 +15,6 @@ def portable(value):
     return value
 
 def resolve(model,config):
-    if model=='final':raise RuntimeError('final NOT_READY: no independent Stage3 improved model has been delivered')
     value=config.get('model_registry')
     if value is None:return config,[]
     path=ROOT/value

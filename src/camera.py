@@ -45,7 +45,26 @@ class FrameProvider:
         self.rate = Rate()
         self.cap = None
         self.backend = "image"
+        self.lifecycle = dict(open_attempts=0, successful_opens=0, releases=0,
+                              reconnects=0, events=[])
+        self._recovering = False
         self.thread = threading.Thread(target=self._run, name="p07-capture", daemon=True)
+
+    def _event(self, action, **details):
+        self.lifecycle['events'].append(dict(action=action, perf=time.perf_counter(), **details))
+
+    def _retry(self):
+        limit = self.config.get('max_camera_reconnects', 3)
+        if self.lifecycle['reconnects'] >= limit:
+            self.error += '; camera reconnect limit exhausted'
+            self._event('reconnect_exhausted', reason=self.error)
+            return False
+        if self.stop_event.wait(self.config['reconnect_seconds']):
+            return False
+        self.lifecycle['reconnects'] += 1
+        self._recovering = True
+        self._event('reconnect', reason=self.error)
+        return True
 
     def start(self):
         self.thread.start()
@@ -53,27 +72,37 @@ class FrameProvider:
 
     def _open(self):
         if self.kind == "video":
+            self.lifecycle['open_attempts'] += 1
             self.cap = self.factory(str(self.value))
         else:
             choices = {"dshow": [cv2.CAP_DSHOW], "msmf": [cv2.CAP_MSMF], "any": [cv2.CAP_ANY],
                        "auto": [cv2.CAP_DSHOW, cv2.CAP_MSMF, cv2.CAP_ANY]}[self.config["camera_backend"]]
             for backend in choices:
+                self.lifecycle['open_attempts'] += 1
+                self._event('open_attempt', backend=backend)
                 self.cap = self.factory(int(self.value), backend)
                 if self.cap.isOpened():
                     self.cap.set(cv2.CAP_PROP_FRAME_WIDTH, self.config["width"])
                     self.cap.set(cv2.CAP_PROP_FRAME_HEIGHT, self.config["height"])
                     break
-                self.cap.release()
+                self._release()
+            if self.cap is None:
+                raise OSError("Cannot open " + self.kind + ": " + str(self.value))
         if not self.cap.isOpened():
             raise OSError("Cannot open " + self.kind + ": " + str(self.value))
         try:
             self.backend = self.cap.getBackendName()
         except (cv2.error, AttributeError):
             self.backend = self.config["camera_backend"]
+        self.lifecycle['successful_opens'] += 1
+        self._event('opened', backend=self.backend,
+                    width=self.config['width'], height=self.config['height'])
 
     def _release(self):
         if self.cap is not None:
             self.cap.release()
+            self.lifecycle['releases'] += 1
+            self._event('release')
             self.cap = None
 
     def _run(self):
@@ -96,6 +125,7 @@ class FrameProvider:
                     ok, image = self.cap.read()
                     self._publish(ok, image, start)
                     if not ok:
+                        self._event('read_failure')
                         self._release()
                         if self.kind == "video":
                             self.error = "Video EOF or decode failure"
@@ -103,19 +133,22 @@ class FrameProvider:
                         self.error = "Camera disconnected / read failed; reconnecting"
                         self.latest = None
                         self.rate = Rate()
-                        self.stop_event.wait(self.config["reconnect_seconds"])
+                        if not self._retry():
+                            break
                     elif self.kind == "video":
                         # Playback pacing is separate from read-call duration.
                         fps = self.cap.get(cv2.CAP_PROP_FPS)
                         self.stop_event.wait(1.0 / fps if fps and fps > 0 else 1.0 / 30)
                 except (OSError, cv2.error) as exc:
                     self.error = str(exc)
+                    self._event('capture_error', reason=self.error)
                     self._publish(False, None, time.perf_counter())
                     self.latest = None
                     self._release()
                     if self.kind == "video":
                         break
-                    self.stop_event.wait(self.config["reconnect_seconds"])
+                    if not self._retry():
+                        break
         except (OSError, ValueError) as exc:
             self.error = str(exc)
             self._publish(False, None, time.perf_counter())
@@ -128,6 +161,9 @@ class FrameProvider:
         frame_id = self.journal.capture(self.kind, self.value, self.backend, image if ok else None,
                                         (now - start) * 1000, self.rate.tick(now) if ok else 0, ok)
         if ok:
+            if self._recovering:
+                self._event('recovered', backend=self.backend)
+                self._recovering = False
             self.latest = Frame(frame_id, image, now, self.rate.fps, self.kind + ":" + str(self.value))
             self.error = ""
 

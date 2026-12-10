@@ -1,0 +1,9 @@
+﻿model,status,transition_kind,load_ms,elapsed_ms,completed_utc,error
+baseline1,LOADED,COLD_START,1355.011999985436,,2026-12-10T17:40:41.982580+00:00,
+baseline1,FAILED,,,1355.0268999824766,,AttributeError: 'NoneType' object has no attribute 'get'
+baseline2,LOADED,MODEL_SWITCH,1849.4392999855336,,2026-12-10T17:40:43.832756+00:00,
+baseline2,FAILED,,,1849.4567000016104,,AttributeError: 'NoneType' object has no attribute 'get'
+baseline3,LOADED,MODEL_SWITCH,517.6964999991469,,2026-12-10T17:40:44.350225+00:00,
+baseline3,FAILED,,,1021.7379999812692,,ValueError: Baseline3 full-size latency NOT_VERIFIED: capture geometry does not match calibration; do not benchmark a skipped size branch
+final,LOADED,MODEL_SWITCH,533.6074999941047,,2026-12-10T17:40:45.388712+00:00,
+final,FAILED,,,605.5208999896422,,ValueError: Baseline3 full-size latency NOT_VERIFIED: capture geometry does not match calibration; do not benchmark a skipped size branch

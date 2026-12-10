@@ -105,7 +105,7 @@ def export_result(directory: Path, image_id: str, model: str, result: dict, expe
               expected_count=0 if c == 0 else expected[str(c)],
               difference=result["counts"][str(c)]-(0 if c == 0 else expected[str(c)])) for c in range(6)])
     dump(directory / "run_config.json", dict(run_config, per_image_expected_counts={image_id: expected}))
-    if model == 'baseline3':
+    if model in ('baseline3', 'final'):
         write_diagnostics(directory, [(image_id, expected, result)], run_config)
 
 

@@ -1,0 +1,5 @@
+﻿model,requested_frames,acquired_new_frames,successful_frames,failed_frames,processing_errors,capture_failures,capture_timeouts,coverage,processing_coverage,warmup_acquired,median_ms,p95_ms,mean_ms,min_ms,max_ms,std_ms,processing_fps,repeated_pixel_hashes,geometry_measured_frames,geometry_attempted_frames,minimum_20_status,requested_protocol_complete,initialization_skipped_black_frames,initialization_timeouts,live_median_ms,live_p95_ms,observed_sample_fps,live_minimum_20_status,observed_processing_fps,theoretical_serial_capacity_fps,peak_rss_bytes,live_valid_frames,benchmark_mode,physical_acceptance
+baseline1,5,0,0,0,0,0,0,0.0,0.0,0,,,,,,,,0,0,0,INSUFFICIENT,False,0,0,,,,NOT_MEASURED,,,,0,formal,NOT_VERIFIED
+baseline2,5,0,0,0,0,0,0,0.0,0.0,0,,,,,,,,0,0,0,INSUFFICIENT,False,0,0,,,,NOT_MEASURED,,,,0,formal,NOT_VERIFIED
+baseline3,5,0,0,0,0,0,0,0.0,0.0,1,,,,,,,,0,0,0,INSUFFICIENT,False,0,0,,,,NOT_MEASURED,,,,0,formal,NOT_VERIFIED
+final,5,0,0,0,0,0,0,0.0,0.0,1,,,,,,,,0,0,0,INSUFFICIENT,False,0,0,,,,NOT_MEASURED,,,,0,formal,NOT_VERIFIED

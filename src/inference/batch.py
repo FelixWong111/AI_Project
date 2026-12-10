@@ -56,7 +56,7 @@ def main(argv=None):
             timing.append(dict(image_id=case['image_id'],status=result['status'],processing_ms=None if started is None else (time.perf_counter()-started)*1000))
         row=dict(result,image_id=case['image_id'],model_id=args.model)
         rows.append({k:row.get(k) for k in IMAGE_FIELDS})
-        if args.model == 'baseline3':
+        if args.model in ('baseline3','final'):
             diagnostics.append((case['image_id'], case['expected_counts'], result))
         if args.model in ('baseline3','final') and result.get('counts') is not None:
             fields = ('detection_id','class_id','xmin','ymin','xmax','ymax','score')
@@ -82,7 +82,7 @@ def main(argv=None):
                     load_error=load_error,evidence_mode='batch_inference')
     if args.record_timing:metadata['offline_timing']='perf_counter: adapter preprocess/features/classifier/postprocess/result validation + GPU completion sync; excludes image decoding, weight load and export; not live latency'
     (args.output_dir/'run_config.json').write_text(json.dumps(metadata,indent=2,ensure_ascii=False),encoding='utf-8')
-    if args.model == 'baseline3':
+    if args.model in ('baseline3','final'):
         write_diagnostics(args.output_dir, diagnostics, metadata)
     print(f'{args.model}: {len(rows)} rows -> {args.output_dir}')
     return 1 if any(r['status']=='ERROR' for r in rows) else 0

@@ -271,4 +271,7 @@ def load_backend(mode: str, model: str, config: dict) -> Any:
             backend.files.extend(registered_files);backend.signature=file_signature(backend.files)
         elif hasattr(backend.native,'files'):
             backend.native.files.extend(registered_files);backend.native.signature=backend.native._signature()
+    if settings.get('live_calibration'):
+        from src.live_calibration import apply_profile
+        backend = apply_profile(backend, settings['live_calibration'])
     return backend

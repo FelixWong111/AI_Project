@@ -1,0 +1,5 @@
+﻿model,device,unet_device,model_version,model_file_size_bytes,calibration_id,valid_new_frames,requested_frames,failed_attempts,median_latency_ms,p95_latency_ms,observed_fps,status,timing_boundary
+baseline1,cpu,,4a3ecbefa90f10a9d953936072c82bc1be8322684273c55c097defaf3a61b924,,,0,5,0,,,,INCOMPLETE_OR_DIAGNOSTIC,Frame available -> CUDA completion -> P07 render -> imshow + waitKey return
+baseline2,cpu,,a43be66f18066af182e6fc91b51856053e08b7625e75e6be4a853fe3d15990da,,,0,5,0,,,,INCOMPLETE_OR_DIAGNOSTIC,Frame available -> CUDA completion -> P07 render -> imshow + waitKey return
+baseline3,cuda:0,,p07-v2-yolo11n-standard-trial01-1c16259c7b18-size-dev-v1-b6dddfa931-geometry-repair-v2,5494161,ruler10-fixed-collection-size-dev-v1,0,5,0,,,,INCOMPLETE_OR_DIAGNOSTIC,Frame available -> CUDA completion -> P07 render -> imshow + waitKey return
+final,cuda:0,cuda:0,H3+P1 / C seed123,20128012,ruler10-fixed-collection-size-dev-v1,0,5,0,,,,INCOMPLETE_OR_DIAGNOSTIC,Frame available -> CUDA completion -> P07 render -> imshow + waitKey return

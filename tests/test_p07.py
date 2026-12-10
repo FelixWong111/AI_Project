@@ -86,8 +86,8 @@ class MockIntegrationTests(unittest.TestCase):
                 self.backend.infer(invalid, ONES)
 
     def test_real_never_falls_back(self):
-        with self.assertRaisesRegex(RuntimeError, "final NOT_READY"):
-            load_backend("real", "final", CONFIG)
+        with self.assertRaisesRegex(RuntimeError, "Real backend unavailable"):
+            load_backend("real", "final", {"bridge": None})
 
     def test_camera_selection_matches_name_and_backend(self):
         devices = [dict(index=0, name="Camo", backend="dshow"),

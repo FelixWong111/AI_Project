@@ -1,11 +1,17 @@
-# P07操作
+# P07 operation
 
-顶部仅Baseline1/2/3，数字1/2/3等效，L重新校验并加载；加载失败ERROR并清旧结果。Final未交付，不在选择器。生产入口不提供Mock后端。
+Select baseline1, baseline2, baseline3 or final using the top buttons or keys 1-4. L reloads the selected model and verifies its artifacts. Loading errors clear previous decisions; no production Mock fallback is available.
 
-Camera/C、Image/I、Video/V选源，Close/X关源；本机DSHOW Camera0=Camo，需确认手机真实画面。Start/Pause或空格控制检测；Snapshot/S保存图像、课程CSV及诊断；Record/R保存注释视频；Q退出释放源和worker。
+Camera/C, Image/I and Video/V use the same registered inference adapter. Camera0 is Camo on this workstation. Start/Pause or Space controls processing; Snapshot/S exports the course CSVs and diagnostics; Record/R records annotated video; Q releases the source and worker.
 
-右侧Expected可点数字输入或+/−；导入JSON按真实image_id匹配。Baseline1/2仅支持五类各1，其他合法工单UNSUPPORTED_COUNTS、标签/分数N/A，恢复各1自动恢复；无框、实际数量和ID0能力。
+Expected Counts can be edited in the right panel or imported from JSON. Baseline1/2 only support [1,1,1,1,1] and return UNSUPPORTED_COUNTS for other valid orders, with no invented boxes or counts. Baseline3 and Final rejudge cached observations without changing boxes, classes, scores or counts. Confirmed ID0 always forces FAIL.
 
-Baseline3重判不再跑YOLO，框/类别/分数/观测数量不变。确认ID0必须FAIL并警告；尺寸不可信保持非PASS及原因。Sizes / Reasons或D显示测量、实际范围、provisional标记和原因；[、]翻对象。照片尺度不用于其他Camo机位/镜头/变焦。
+Final uses the existing H3 + P1 functions, checkpoint and gates. Evidence recovery uses the common reference order to keep observations independent of the requested order, then applies the current order. Arbitrary legal orders are accepted; uncertain geometry remains REVIEW. D opens size diagnostics; [ and ] page through objects. Dimensions remain provisional under the frozen photo calibration. Camo calibration compatibility and physical acceptance remain unverified; an incompatible frame is not silently treated as physically calibrated.
 
-分数含义明确：分类器概率未校准，对象置信度不是整图PASS概率。当前完整系统NOT_READY，人工标定与现场验收见p07/final_handoff.md。
+Image decisions derived from rules have a null score; object scores are detector confidences, not calibrated PASS probabilities. Offline software checks do not replace a calibrated live camera test.
+
+Start: python app.py --model final
+Batch: python predict.py --input_dir TEST_FOLDER --model final --output_dir NEW_RESULTS --counts_file expected_counts.json
+
+Integration records: outputs/final_production_integration_20261211/
+Compare saved CLI outputs without inference: python scripts/verify_final_production.py

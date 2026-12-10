@@ -5,11 +5,12 @@ from src import model_registry as registry
 from src.p07_dashboard import regions
 
 class RegistryTests(unittest.TestCase):
-    def test_gui_exposes_exactly_the_three_frozen_baselines(self):
+    def test_gui_exposes_four_models(self):
         models=[name.split(':')[1] for name,_ in regions() if name.startswith('model:')]
         self.assertEqual(models,list(registry.PRODUCTION_MODELS))
     def test_final_is_not_an_alias_for_baseline3(self):
-        with self.assertRaisesRegex(RuntimeError,'NOT_READY'):registry.resolve('final',{})
+        config,_=registry.resolve('final',dict(model_registry='config/model_registry.json'))
+        self.assertEqual(config['bridge'], 'src.adapters.final:create_backend')
     def test_hash_mismatch_is_error_and_registry_overrides_stale_model_paths(self):
         with tempfile.TemporaryDirectory() as folder:
             root=Path(folder);weight=root/'frozen.pt';weight.write_bytes(b'frozen')

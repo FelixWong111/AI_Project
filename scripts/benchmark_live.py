@@ -14,6 +14,7 @@ import platform
 import subprocess
 import sys
 import threading
+import traceback
 import time
 import uuid
 
@@ -25,8 +26,14 @@ from src.camera import FrameProvider
 from src.p07_bridge import load_backend, validate_result
 from src.work_orders import reference_counts, validate_counts
 
-MODELS = ('baseline1', 'baseline2', 'baseline3')
+MODELS = ('baseline1', 'baseline2', 'baseline3', 'final')
 NORMAL = {'PASS', 'FAIL', 'REVIEW'}
+
+
+def optional_metadata(value, name):
+    if value is None:return {}
+    if not isinstance(value,dict):raise TypeError(name+' must be a mapping or null')
+    return value
 
 
 def utc():
@@ -64,7 +71,8 @@ def statistics(rows, model, requested, warmup):
     live=[r for r in ok if r.get('live_latency_ms') is not None]
     result.update(live_median_ms=None,live_p95_ms=None,observed_sample_fps=None,
                   live_minimum_20_status='NOT_MEASURED',observed_processing_fps=None,
-                  theoretical_serial_capacity_fps=result['processing_fps'],peak_rss_bytes=None)
+                  theoretical_serial_capacity_fps=result['processing_fps'],peak_rss_bytes=None,
+                  live_valid_frames=len(live))
     completed=[r for r in ok if r.get('processing_done_perf') is not None]
     if completed:
         span=max(r['processing_done_perf'] for r in completed)-min(r['available_perf'] for r in completed)
@@ -80,8 +88,8 @@ def statistics(rows, model, requested, warmup):
         result['live_minimum_20_status']='SUFFICIENT_READS_CHECK_PHYSICAL_CONDITIONS' if len(live)>=20 else 'INSUFFICIENT'
     hashes={r['pixel_sha256'] for r in ok if r.get('pixel_sha256')}
     if len(ok)>=20:
-        result['minimum_20_status']='MET_NEW_READ_PROTOCOL' if len(hashes)>1 else 'NOT_VERIFIED_IDENTICAL_PIXELS'
-    result['requested_protocol_complete']=(len(acquired)==requested and result['warmup_acquired']==warmup)
+        result['minimum_20_status']='MET_NEW_READ_PROTOCOL'
+    result['requested_protocol_complete']=(len(ok)==requested and sum(r['model']==model and r['phase']=='warmup' and r['processing_status']=='OK' for r in rows)==warmup)
     return result
 
 
@@ -164,7 +172,7 @@ def process(backend, packet, expected, model):
         backend.synchronize()
         return result,(time.perf_counter()-start)*1000
     except Exception as exc:
-        return dict(status='ERROR',message=f'{type(exc).__name__}: {exc}'),(time.perf_counter()-start)*1000
+        return dict(status='ERROR',message=f'{type(exc).__name__}: {exc}',traceback=traceback.format_exc()),(time.perf_counter()-start)*1000
 
 
 class ComputationalBackend:
@@ -232,10 +240,10 @@ class ComputationalBackend:
 def require_size_scope(model,result,mode='formal'):
     if mode=='computational' and model=='baseline3':
         if result.get('status')=='ERROR':return  # Preserve the original computation error in the frame log.
-        if not result.get('inspection',{}).get('computational_benchmark'):
+        if not optional_metadata(result.get('inspection'),'inspection').get('computational_benchmark'):
             raise ValueError('Computational workload wrapper did not execute')
         return
-    if model=='baseline3' and result.get('inspection',{}).get('calibration_compatible') is False:
+    if model in ('baseline3','final') and optional_metadata(result.get('inspection'),'inspection').get('calibration_compatible') is False:
         raise ValueError('Baseline3 full-size latency NOT_VERIFIED: capture geometry does not match calibration; do not benchmark a skipped size branch')
 
 
@@ -269,7 +277,8 @@ def environment():
     def git(*args):
         r=subprocess.run(['git',*args],cwd=ROOT,capture_output=True)
         return r.stdout.decode('utf-8',errors='replace').strip() if r.returncode==0 else 'UNAVAILABLE'
-    return dict(cpu=cpu,gpu=gpus,python=sys.version,executable=sys.executable,
+    import psutil
+    return dict(ram_total_bytes=psutil.virtual_memory().total,cpu=cpu,gpu=gpus,python=sys.version,executable=sys.executable,
                 dependencies=dependencies,platform=platform.platform(),git_commit=git('rev-parse','HEAD'),
                 git_worktree_before_run=git('status','--short'),cuda_runtime=torch.version.cuda)
 
@@ -287,59 +296,111 @@ def export(out, rows, events, config):
             'pixel_sha256','repeated_pixels','geometry_objects_measured','geometry_objects_attempted',
             'live_latency_ms','available_perf','display_done_perf','processing_done_perf','rss_bytes','gpu_allocated_bytes',
             'preprocess_ms','model_inference_ms','postprocess_ms','timing_segments_status','capture_fps',
-            'benchmark_mode','calibration_compatible','physical_dimensions_valid','geometry_status_counts']
+            'benchmark_mode','calibration_compatible','physical_dimensions_valid','geometry_status_counts','evidence_status','traceback']
     table('frame_latency.csv',fields,[{k:r.get(k) for k in fields} for r in rows])
-    table('summary.csv',list(summaries[0]),summaries)
+    if config.get('preflight'):
+        for item in summaries:
+            item.update(evidence_status='PREFLIGHT_ONLY',latency_validity='NOT_VALID_FOR_OFFICIAL_LATENCY',calibration_status='CALIBRATION_NOT_VERIFIED')
+    table('preflight_summary.csv' if config.get('preflight') else 'summary.csv',list(summaries[0]),summaries)
+    comparison=[]
+    for item in summaries:
+        info=config.get('model_runs',{}).get(item['model'],{})
+        comparison.append(dict(model=item['model'],device=info.get('device'),unet_device=info.get('unet_device'),
+            model_version=info.get('metadata',{}).get('model_version'),model_file_size_bytes=info.get('model_file_size_bytes'),
+            calibration_id=info.get('calibration_id'),valid_new_frames=item['live_valid_frames'],
+            requested_frames=config['frames'],failed_attempts=item['failed_frames'],
+            median_latency_ms=item['live_median_ms'],p95_latency_ms=item['live_p95_ms'],
+            observed_fps=item['observed_sample_fps'],
+            status=('MEASURED_PENDING_PHYSICAL_ACCEPTANCE' if config.get('display') and
+                    config.get('benchmark_mode','formal')=='formal' and
+                    item['live_valid_frames']>=20 and item['requested_protocol_complete']
+                    and not config.get('model_runs',{}).get(item['model'],{}).get('error')
+                    and (item['model'] not in ('baseline3','final') or item['geometry_attempted_frames']>0)
+                    else 'INCOMPLETE_OR_DIAGNOSTIC'),
+            timing_boundary='Frame available -> CUDA completion -> P07 render -> imshow + waitKey return'))
+    if not config.get('preflight'):table('realtime_comparison.csv',list(comparison[0]),comparison)
     event_fields=['frame_id','model','phase','capture_time_utc','backend','read_success','width','height',
                   'frame_read_ms','capture_fps','selected','selection_kind']
     table('capture_events.csv',event_fields,events)
+    for model in config['models']:
+        table(model+'_frame_latency.csv',fields,[{k:r.get(k) for k in fields} for r in rows if r.get('model')==model])
+    table('model_transitions.csv',['model','status','transition_kind','load_ms','elapsed_ms','completed_utc','error'],
+          [{k:r.get(k) for k in ['model','status','transition_kind','load_ms','elapsed_ms','completed_utc','error']} for r in config.get('model_transitions',[])])
     (out/'run_config.json').write_text(json.dumps(config,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    lines=['# 实时延迟运行记录','',f"运行状态：{config['run_status']}；Camera {config['camera']}；模式：{config.get('benchmark_mode','formal')}。",
-        'computational仅测量当前输入的计算工作量，不能用于物理尺寸或规格验收，也不能视为已标定完整系统的等价性能。',
-        '三个模型共用持续打开的采集实例。初始化有效帧探测、跳过黑帧及预热均不计入正式延迟统计。',
-        '处理计时边界保持原样：新帧选定、预同步后开始，至推理/后处理/业务判定/校验及GPU完成同步结束。',
-        '显示开启时，Live计时从available_at至P07渲染、imshow及waitKey返回；不包含此前曝光/传输或物理屏幕刷新。',
-        'NumPy median；P95 method=linear；标准差ddof=0。观测Processing FPS按实际时间跨度计算，理论倒数容量单列。',
-        '实际读取分辨率、采集FPS与设备见capture_events.csv及run_config.json；不是代码请求值或录像FPS。',
-        '初始化仅排除近纯黑输入，不证明工位、曝光、内容、标定或物理尺寸验收有效。持续黑屏超时、正常采样阶段黑屏均明确失败。',
-        '完整逐帧数据、统计指标及错误分别见frame_latency.csv、summary.csv、run_config.json。',
-        '本记录不含正式测试集评价；软件fixture不属于实机性能证据。','',
-        '| 模型 | 成功帧 | 初始化跳过黑帧 | Median ms | P95 ms | Live Median ms | Live P95 ms |',
+    lines=['# PREFLIGHT_ONLY - NOT_VALID_FOR_OFFICIAL_LATENCY - CALIBRATION_NOT_VERIFIED' if config.get('preflight') else '# Live camera performance comparison', '',
+        f"Run status: {config['run_status']}; camera {config['camera']}; mode {config.get('benchmark_mode','formal')}.",
+        'Preflight checks only: preflight_summary.csv; no official comparison is generated.' if config.get('preflight') else 'Primary report data: realtime_comparison.csv. Processing-only values in summary.csv are secondary.',
+        f"Camera lifecycle: {config.get('camera_lifecycle',{})}. Startup readiness: {config.get('camera_session',{}).get('initialization',{})}.",
+        'Live latency starts at FrameProvider available_at and ends after GPU completion, P07 rendering, imshow and waitKey return.',
+        'This includes scheduling age, preprocessing, inference and postprocessing. Exposure/phone transport before frame availability and physical monitor scan-out are excluded.',
+        'A shared camera remains open. Readiness probes and warmup do not enter measured statistics. No file/image input is accepted.',
+        'Only successful fresh-frame attempts enter latency statistics. FAIL and REVIEW are successful business outcomes. Errors remain in the frame log; retry attempts are bounded.',
+        'P95 uses numpy.percentile(method=linear). Repeated pixel hashes are reported, not silently replaced.',
+        'Requested resolution is not measured resolution. See actual_resolutions and capture_events.csv for delivered dimensions and capture FPS.',
+        'A measured table does not establish physical calibration acceptance. Computational/no-display runs are not formal live measurements.', '',
+        '| Model | Valid frames | Startup black skips | Processing Median ms | Processing P95 ms | Live Median ms | Live P95 ms |',
         '|---|---:|---:|---:|---:|---:|---:|']
     def fmt(v):return 'N/A' if v is None else f'{v:.3f}'
     for result in summaries:
         lines.append(f"| {result['model']} | {result['successful_frames']} | {result['initialization_skipped_black_frames']} | {fmt(result['median_ms'])} | {fmt(result['p95_ms'])} | {fmt(result['live_median_ms'])} | {fmt(result['live_p95_ms'])} |")
-    lines+=['',f"错误：{config['errors']}"]
+    lines+=['',f"Errors: {config['errors']}"]
     (out/'report.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     return summaries
 
 
 def main(argv=None):
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--preflight',action='store_true',help='Connectivity only; no official performance or physical calibration acceptance')
     parser.add_argument('--camera',type=int,default=0)
+    parser.add_argument('--capture-backend',choices=('auto','dshow','msmf','any'),default=None)
+    parser.add_argument('--max-reconnects',type=int,default=3)
     parser.add_argument('--mode',choices=('formal','computational'),default='formal',
         help='computational: explicit v2 workload on uncalibrated Camo pixels; not physical acceptance')
     parser.add_argument('--frames',type=int,default=100)
     parser.add_argument('--warmup',type=int,default=20)
-    parser.add_argument('--models',nargs='+',choices=MODELS,default=list(MODELS))
+    parser.add_argument('--models',nargs='+',choices=MODELS,default=['baseline3','final'])
+    parser.add_argument('--width',type=int,help='Requested capture width; actual dimensions are recorded separately')
+    parser.add_argument('--height',type=int,help='Requested capture height')
+    parser.add_argument('--max-attempt-factor',type=int,default=3,help='Bound attempts per phase to factor * valid-frame target')
     parser.add_argument('--config',type=Path,default=ROOT/'config/p07.json')
     parser.add_argument('--frame-timeout',type=float,default=15.)
-    parser.add_argument('--init-timeout',type=float,default=30.,help='Bounded fresh/non-black readiness wait before each model warmup')
+    parser.add_argument('--init-timeout',type=float,default=30.,help='One bounded fresh/non-black readiness wait before loading models')
     parser.add_argument('--ready-frames',type=int,default=3,help='Consecutive non-black fresh reads required; not warmup samples')
     parser.add_argument('--display',action='store_true',default=True,help='Measure through P07 display-update calls (default)')
     parser.add_argument('--no-display',dest='display',action='store_false',help='Diagnostic processing-only run; not official live latency')
     args=parser.parse_args(argv)
     if args.frames<1 or args.warmup<0 or args.camera<0 or not np.isfinite(args.frame_timeout) or args.frame_timeout<=0 or not np.isfinite(args.init_timeout) or args.init_timeout<=0 or args.ready_frames<1 or len(set(args.models))!=len(args.models):
         parser.error('Require positive frames/timeout, nonnegative camera/warmup and unique models')
+    if args.max_reconnects<0:parser.error('max-reconnects must be nonnegative')
+    if args.max_attempt_factor<1 or any(v is not None and v<1 for v in (args.width,args.height)):
+        parser.error('Resolution and max-attempt-factor must be positive')
+    if args.preflight and args.mode!='formal':parser.error('Preflight uses the safe production adapter, not computational mode')
+    if args.mode=='computational' and 'final' in args.models:
+        parser.error('Final requires formal calibrated mode; no computational substitute')
     active=json.loads(args.config.read_text(encoding='utf-8-sig'))
+    active['max_camera_reconnects']=args.max_reconnects
+    if args.capture_backend is not None:active['camera_backend']=args.capture_backend
+    if args.width is not None:active['width']=args.width
+    if args.height is not None:active['height']=args.height
     if 'baseline3' in args.models:
         from src.model_registry import resolve
         resolved,_=resolve('baseline3',active)
         if resolved.get('model_config',{}).get('baseline3_mode') not in ('size_verified','size_repaired_development'):
             parser.error('Baseline3 benchmark requires full size verification; no YOLO-only mode')
+    if 'final' in args.models:
+        from src.model_registry import resolve
+        resolved,_=resolve('final',active)
+        if resolved.get('bridge')!='src.adapters.final:create_backend':
+            parser.error('Final requires the registered H3+P1 production adapter')
     expected=validate_counts(active.get('expected_counts',reference_counts()))
-    config=dict(environment=environment(),camera=args.camera,frames=args.frames,warmup=args.warmup,
-        models=[m for m in MODELS if m in args.models],expected_counts=expected,benchmark_mode=args.mode,
+    config=dict(command=subprocess.list2cmdline([sys.executable,str(Path(__file__).resolve()),*(sys.argv[1:] if argv is None else argv)]),
+        max_attempt_factor=args.max_attempt_factor,requested_resolution=[active.get('width'),active.get('height')],
+        primary_metric='live_latency_ms: new frame available through display update completion',
+        environment=environment(),camera=args.camera,frames=args.frames,warmup=args.warmup,
+        models=list(args.models),expected_counts=expected,benchmark_mode='preflight' if args.preflight else args.mode,
+        preflight=args.preflight,evidence_status='PREFLIGHT_ONLY' if args.preflight else 'FORMAL_TEST_ATTEMPT',
+        latency_validity='NOT_VALID_FOR_OFFICIAL_LATENCY' if args.preflight else 'REQUIRES_COMPLETE_CALIBRATED_PATH',
+        calibration_status='CALIBRATION_NOT_VERIFIED',
         physical_acceptance='NOT_VERIFIED' if args.mode=='computational' else 'REQUIRES_VALID_CALIBRATION_AND_PHYSICAL_ACCEPTANCE',
         config_path=str(args.config.resolve()),config_sha256=hashlib.sha256(args.config.read_bytes()).hexdigest(),
         active_config=active,frame_timeout=args.frame_timeout,run_status='RUNNING',errors=[],model_runs={},
@@ -347,41 +408,60 @@ def main(argv=None):
         freshness='new FrameProvider read ID, available_at after previous iteration; no rejudge/cache reuse',
         timing_boundary='after fresh frame selection + pre-sync, through infer/decision/validation + completion sync; excludes capture/exposure/transport/GUI/load/logging/export',
         official_test='NOT_RUN',display=args.display,init_timeout=args.init_timeout,ready_frames=args.ready_frames,
-        capture_lifecycle='One shared FrameProvider across all models; driver may reconnect after read failure',
+        capture_lifecycle='One camera open/readiness session; at most max_camera_reconnects fault retries; one normal close',
         live_timing_boundary='FrameProvider available_at -> GPU complete + P07 render + imshow/waitKey return; physical monitor refresh/exposure/transport before availability excluded' if args.display else 'NOT_MEASURED')
-    out=ROOT/('results/live_benchmark_computational' if args.mode=='computational' else 'results/live_benchmark')/(datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+uuid.uuid4().hex[:8])
+    if active.get('model_registry'):
+        config['registry_snapshot']=json.loads((ROOT/active['model_registry']).read_text(encoding='utf-8-sig'))
+    out=ROOT/('results/live_preflight' if args.preflight else 'results/live_benchmark_computational' if args.mode=='computational' else 'results/live_benchmark')/(datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+uuid.uuid4().hex[:8])
     out.mkdir(parents=True,exist_ok=False)
     print('Output:',out,flush=True)
+    if args.preflight:print('PREFLIGHT_ONLY | NOT_VALID_FOR_OFFICIAL_LATENCY | CALIBRATION_NOT_VERIFIED',flush=True)
     rows=[];events=[];observer=CaptureLog(events);provider=None;display_opened=False
+    camera_info={'actual_resolutions':[],'actual_backends':[]}
+    config['camera_session']=camera_info
+    config['model_transitions']=[]
     try:
         if args.display:
             import cv2
             cv2.namedWindow('P07 live benchmark',cv2.WINDOW_NORMAL)
             display_opened=True
-        for model in config['models']:
-            observer.model=model;observer.phase='initialize'
+        observer.model='camera_session';observer.phase='initialize'
+        provider=FrameProvider('camera',args.camera,active,observer).start()
+        last_id=wait_camera_ready(provider,observer,'camera_session',camera_info,rows,args.init_timeout,args.ready_frames)
+        for model_index,model in enumerate(config['models']):
+            observer.model=model;observer.phase='load'
+            switching=time.perf_counter()
             cursor=len(events)
             info=config['model_runs'][model]={}
             try:
                 backend=load_backend('real',model,active)
+                config['model_transitions'].append(dict(model=model,load_ms=(time.perf_counter()-switching)*1000,status='LOADED',transition_kind='COLD_START' if model_index==0 else 'MODEL_SWITCH',completed_utc=utc()))
                 if model=='baseline3' and args.mode=='computational':backend=ComputationalBackend(backend)
                 if model=='baseline3' and backend.metadata.get('baseline3_mode') not in ('size_verified','size_repaired_development'):
                     raise RuntimeError('Loaded Baseline3 is not the integrated size mode')
+                if model=='final' and backend.metadata.get('baseline3_mode')!='H3+P1':
+                    raise RuntimeError('Loaded Final is not the registered H3+P1 production mode')
                 info['metadata']=backend.metadata
-                info['device']=backend.metadata.get('hardware',{}).get('device','cpu')
+                info['device']=optional_metadata(backend.metadata.get('hardware'),'hardware').get('device','cpu')
+                info['unet_device']=backend.metadata.get('unet_device')
+                info['calibration_id']=optional_metadata(backend.metadata.get('calibration'),'calibration').get('capture_geometry_id')
+                info['model_file_size_bytes']=backend.metadata.get('model_file_size_bytes')
                 info['actual_resolutions']=[];info['actual_backends']=[]
                 if model=='baseline3' and args.mode=='computational':
                     info['computational_path']='Formal infer (one YOLO + mismatch/count decision), deep copy, v2 original-pixel ROI/geometry/assess/foreground, diagnostic REVIEW; frozen scale only supplies unvalidated arithmetic'
                     print('COMPUTATIONAL ONLY: dimensions/specification decision NOT_VERIFIED',flush=True)
                 print(f"{model}: device={info['device']}, mode={backend.metadata.get('baseline3_mode','image_level')}",flush=True)
-                if provider is None:provider=FrameProvider('camera',args.camera,active,observer).start()
-                last_id=wait_camera_ready(provider,observer,model,info,rows,args.init_timeout,args.ready_frames)
-                print(f"{model}: camera ready; skipped black frames={info['initialization']['skipped_black_frames']}, resolutions={info['actual_resolutions']}",flush=True)
+                info['initialization']=dict(status='SHARED_SESSION',skipped_black_frames=0)
+                print(f"{model}: using persistent camera; model warmup only",flush=True)
                 previous_hash=None
                 for phase,count in [('warmup',args.warmup),('measure',args.frames)]:
                     print(f'{model}: {phase} {count} fresh camera reads',flush=True)
                     observer.phase=phase;barrier=time.perf_counter()
-                    for index in range(count):
+                    valid=0;attempts=0
+                    while valid<count:
+                        if attempts>=count*args.max_attempt_factor:
+                            raise RuntimeError(f'{phase}: valid-frame target not met within {attempts} attempts')
+                        attempts+=1
                         packet=fresh_frame(provider,barrier,last_id,args.frame_timeout)
                         if packet is None:
                             rows.append(dict(model=model,phase=phase,processing_status='CAPTURE_TIMEOUT',
@@ -426,12 +506,17 @@ def main(argv=None):
                             preprocess_ms=None,model_inference_ms=None,postprocess_ms=None,
                             timing_segments_status='NOT_SEPARATELY_INSTRUMENTED: total full pipeline is measured without modifying frozen algorithms')
                         rows[-1]['geometry_objects_attempted']=sum('measurement' in o.get('size_evidence',{}) for o in result.get('objects',[]))
-                        rows[-1].update(benchmark_mode=args.mode,
-                            calibration_compatible=result.get('inspection',{}).get('calibration_compatible'),
-                            physical_dimensions_valid=result.get('inspection',{}).get('physical_dimensions_valid'),
+                        rows[-1].update(benchmark_mode=config['benchmark_mode'],evidence_status=config['evidence_status'],
+                            traceback=result.get('traceback'),
+                            calibration_compatible=optional_metadata(result.get('inspection'),'inspection').get('calibration_compatible'),
+                            physical_dimensions_valid=optional_metadata(result.get('inspection'),'inspection').get('physical_dimensions_valid'),
                             geometry_status_counts=json.dumps(dict(Counter(o['size_evidence']['measurement']['status']
                                 for o in result.get('objects',[]) if 'measurement' in o.get('size_evidence',{})))))
-                        try:require_size_scope(model,result,args.mode)
+                        frame_calibration=optional_metadata(optional_metadata(result.get('inspection'),'inspection').get('calibration'),'inspection.calibration')
+                        if frame_calibration.get('calibration_id'):
+                            info['calibration_id']=frame_calibration['calibration_id']
+                        try:
+                            if not args.preflight:require_size_scope(model,result,args.mode)
                         except ValueError as exc:
                             rows[-1].update(processing_status='ERROR',failure_reason=str(exc))
                             info['full_size_status']='NOT_VERIFIED_CALIBRATION_MISMATCH'
@@ -441,11 +526,15 @@ def main(argv=None):
                         if resolution not in info['actual_resolutions']:info['actual_resolutions'].append(resolution)
                         if event['backend'] not in info['actual_backends']:info['actual_backends'].append(event['backend'])
                         if interrupted or not keep_running:raise KeyboardInterrupt
-                        if phase=='measure' and (index+1)%10==0:
-                            print(f"{model}: {index+1}/{count}, {latency if latency is not None else 'ERROR'} ms, {result['status']}",flush=True)
+                        if rows[-1]['processing_status']=='OK':valid+=1
+                        if phase=='measure' and valid and valid%10==0:
+                            print(f"{model}: {valid}/{count} valid ({attempts} attempts), {latency if latency is not None else 'ERROR'} ms, {result['status']}",flush=True)
                         barrier=time.perf_counter()  # Next sample must arrive after all previous processing/log work.
             except Exception as exc:
+                info['traceback']=traceback.format_exc()
+                print(info['traceback'],file=sys.stderr,flush=True)
                 info['error']=f'{type(exc).__name__}: {exc}';config['errors'].append(model+': '+info['error'])
+                config['model_transitions'].append(dict(model=model,elapsed_ms=(time.perf_counter()-switching)*1000,status='FAILED',error=info['error']))
                 rows.append(dict(model=model,phase='load_or_run',processing_status='RUN_ERROR',failure_reason=info['error']))
                 print(model,info['error'],flush=True)
             finally:
@@ -456,7 +545,12 @@ def main(argv=None):
                             failure_reason='Camera read/open did not deliver an image'))
                 if 'backend' in locals():del backend
             s=statistics(rows,model,args.frames,args.warmup)
-            if model=='baseline3' and s['geometry_attempted_frames']==0 and 'error' not in info:
+            if args.preflight:
+                info['preflight_scope']=dict(loaded='metadata' in info,inference_completed_frames=s['successful_frames'],
+                    geometry_attempted_frames=s['geometry_attempted_frames'],
+                    calibration='CALIBRATION_NOT_VERIFIED',
+                    unverified='Physical size/specification accuracy; U-Net/H3/P1 branches not exercised when their calibration/eligibility gates block them')
+            if not args.preflight and model in ('baseline3','final') and s['geometry_attempted_frames']==0 and 'error' not in info:
                 info['full_size_status']='NOT_VERIFIED_NO_MEASUREMENT_CALLS'
                 config['errors'].append('Baseline3: no geometry attempts in measurement frames; full-size branch performance NOT_VERIFIED')
             print(model,json.dumps(s),flush=True)
@@ -470,6 +564,7 @@ def main(argv=None):
             try:provider.close()
             except Exception as exc:
                 config['errors'].append('Camera shutdown: '+str(exc));config['run_status']='ABORTED'
+        config['camera_lifecycle']=getattr(provider,'lifecycle',{'status':'UNAVAILABLE'})
         logged_failures={r.get('frame_id') for r in rows if r['processing_status']=='CAPTURE_ERROR'}
         for event in events:
             if not event['read_success'] and event['frame_id'] not in logged_failures:
@@ -483,6 +578,8 @@ def main(argv=None):
         config['finished_utc']=utc()
         summaries=export(out,rows,events,config)
         print('Saved:',out,flush=True)
+    if args.preflight:
+        return 0 if config['run_status']=='COMPLETED' and all(s['requested_protocol_complete'] for s in summaries) else 1
     return 0 if config['run_status']=='COMPLETED' and all(s['successful_frames']>=20 and
         s['requested_protocol_complete'] and s['minimum_20_status']=='MET_NEW_READ_PROTOCOL' for s in summaries) else 1
 

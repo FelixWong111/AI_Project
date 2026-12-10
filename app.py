@@ -144,6 +144,7 @@ def main(argv=None) -> int:
     auto_record = args.record
     clicks = deque()
     requested_model = None
+    model_ready_at = 0.0
     show_diagnostics = False
     diagnostic_page = 0
     title = "P07 Mechanical Component Inspection"
@@ -223,6 +224,7 @@ def main(argv=None) -> int:
                     candidate = future.result()
                     stop_recording()
                     backend, model = candidate, selected
+                    model_ready_at = time.perf_counter()
                     record_load()
                     generation += 1
                     cached = displayed = last_submitted = None
@@ -243,7 +245,7 @@ def main(argv=None) -> int:
                 # The bridge's shared rejudge handles count-only changes without inference.
                 worker.submit(backend, model, cached["packet"], dict(expected), 'pass', generation, cached["result"])
                 dirty_counts = False
-            elif not loading and not requested_model and detecting and latest and not worker.busy and latest.frame_id != last_submitted:
+            elif not loading and not requested_model and detecting and latest and not worker.busy and latest.frame_id != last_submitted and (provider.kind != 'camera' or latest.available_at > model_ready_at):
                 worker.submit(backend, model, latest, dict(expected), 'pass', generation)
                 last_submitted = latest.frame_id
             if not detecting and not cached:
@@ -349,7 +351,7 @@ def main(argv=None) -> int:
                         detecting = not detecting
                     else:
                         message = "Choose Camera, Image or Video before starting"
-                elif key in map(ord, "123l"):
+                elif key in map(ord, "1234l"):
                     selected = model if key == ord("l") else PRODUCTION_MODELS[key-ord("1")]
                     stop_recording()
                     generation += 1

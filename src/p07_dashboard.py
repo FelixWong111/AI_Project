@@ -112,7 +112,7 @@ def render(packet, result, expected, model, mode, state):
     text(canvas, model.upper(), 1112, 273, .95, BLUE, 2)
     capability = "IMAGE LEVEL" if model in MODELS[:2] else "OBJECT LEVEL"
     text(canvas, capability, 1370, 268, .44, MUTED)
-    if model == 'baseline3':
+    if model in ('baseline3', 'final'):
         text(canvas, result.get('baseline3_mode', state.get('model_mode', 'loading')), 1112, 292, .4, AMBER)
     card(canvas, 1094, 310, 482, 104, "Inspection result")
     status = result.get("status", "PREVIEW")
@@ -156,12 +156,12 @@ def render(packet, result, expected, model, mode, state):
     text(canvas, (f"Fixed counts: {fixed_text} | " if model in MODELS[:2] else "") + "Source status: " + str(state.get("source_status") or "Ready"), 24, 926, .5, AMBER, max_width=1040)
     text(canvas, result.get("message") or state.get("message", ""), 24, 950, .46, MUTED, max_width=1040)
     cv2.line(canvas, (24, 963), (1576, 963), (65, 53, 42), 1)
-    text(canvas, "1-3 Models   Space Start/Pause   C Camera   I Image   V Video   S Snapshot   R Record   L Reload   Q Quit", 24, 988, .48, MUTED)
+    text(canvas, "1-4 Models   Space Start/Pause   C Camera   I Image   V Video   S Snapshot   R Record   L Reload   Q Quit", 24, 988, .48, MUTED)
     if state.get("loading"):
         text(canvas, "Loading " + state["loading"] + "...", 730, 109, .47, AMBER)
     if state.get("pending_counts"):
         text(canvas, "Updating counts...", 730, 130, .42, AMBER)
-    if model == 'baseline3' and state.get('show_diagnostics'):
+    if model in ('baseline3', 'final') and state.get('show_diagnostics'):
         draw_diagnostics(canvas, result, state.get('diagnostic_page', 0))
     return canvas
 

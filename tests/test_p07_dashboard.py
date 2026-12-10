@@ -49,7 +49,7 @@ class DashboardTests(unittest.TestCase):
             loaded = []
             # Mouse events are sent through app's registered callback, not directly to handlers.
             schedule = {15: 'model:baseline1', 25: 'snapshot', 35: 'model:baseline2', 45: 'snapshot',
-                        55: 'model:baseline3', 65: 'snapshot', 75: 'model:baseline3', 85: 'snapshot',
+                        55: 'model:baseline3', 65: 'snapshot', 75: 'model:final', 85: 'snapshot',
                         95: 'count+:1', 105: 'snapshot', 115: 'toggle', 120: 'toggle',
                         125: 'record', 140: 'record', 150: 'quit'}
             def register(title, fn):
@@ -72,7 +72,7 @@ class DashboardTests(unittest.TestCase):
                  patch.object(cv2, 'imshow'), patch.object(cv2, 'waitKey', side_effect=wait), \
                  patch.object(cv2, 'getWindowProperty', return_value=1), patch.object(cv2, 'destroyAllWindows'):
                 self.assertEqual(app.main(['--image', str(root/'mock-input.png'), '--output-dir', str(root/'out')]), 0)
-            self.assertEqual(loaded, ['baseline1', *PRODUCTION_MODELS, 'baseline3'])
+            self.assertEqual(loaded, ['baseline1', *PRODUCTION_MODELS])
             exports = list((root/'out').rglob('images.csv'))
             models = set()
             for path in exports:
