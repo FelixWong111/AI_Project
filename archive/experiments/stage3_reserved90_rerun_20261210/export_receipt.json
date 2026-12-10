@@ -1,0 +1,40 @@
+{
+  "git_commit": "d3c819f1616496bc5e6d0acd5b39e43795ccaa2b",
+  "roster_sha256": "6e2602659182e79029ec537f29f01760097043bfdbd258d2d8fd43eb9f0ed722",
+  "source_audit_sha256": "6d6c6d4176a76cc1fefb8ff48e4b8e5accecc674bffee5b71c08e66fd35606fb",
+  "weight_sizes_bytes": {
+    "models/release/baseline3/best.pt": 5494161,
+    "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt": 14633851
+  },
+  "opencv": "4.10.0",
+  "class_support": {
+    "4": 85,
+    "1": 82,
+    "3": 89,
+    "2": 90,
+    "5": 85,
+    "0": 27
+  },
+  "conditions": {
+    "normal": 30,
+    "crowded": 30,
+    "edge": 30
+  },
+  "id0_scenes": 26,
+  "legal_matched_as_ID0": {
+    "A": 18,
+    "C": 18
+  },
+  "changed_cases": [
+    "A179.jpg"
+  ],
+  "detection_changes": 0,
+  "count_changes": 0,
+  "h3_triggered_images": 7,
+  "p1_called_images": 0,
+  "p1_removed_images": 0,
+  "peak_rss_mib": 1555.93359375,
+  "peak_cuda_allocated_mib": 80.6103515625,
+  "peak_cuda_reserved_mib": 94.0,
+  "paired_cpu_ms_median": 765.625
+}

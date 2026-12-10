@@ -1,3 +1,18 @@
+# Current Stage 3 delivery
+
+- Dataset: Stage3 Final38
+- Reference: Frozen Baseline3 v2
+- Improved: H3 + P1
+- Independent Test Protocol: COMPLETED
+- Formal offline evaluation: COMPLETED
+- Output figures and handoff: COMPLETED
+- Next required work: Final GUI/CLI integration, calibrated live acceptance and submission assembly.
+- P1 targeted stress test: optional engineering validation.
+
+[Formal outputs](results/stage3/stage3_final/20261210-seed42/report.md) / [Remaining delivery work](docs/stage3/delivery_readiness.md)
+
+## Historical Stage 2 task
+
 # P07最终系统集成
 
 - audit: COMPLETED

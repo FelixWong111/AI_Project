@@ -1,4 +1,8 @@
-# P07正式系统与P08交接
+# P07 Stage 2 系统与 P08 历史交接
+
+Current Stage 3 delivery uses Final38, Frozen Baseline3 v2 and H3 + P1. Independent Test Protocol and formal offline evaluation are COMPLETED. [Results, figures and output handoff](../../results/stage3/stage3_final/20261210-seed42/report.md).
+
+本文保留 Stage 2 交付时的状态。当前 Stage 3 使用 Stage3 Final38、冻结 Baseline3 v2 和 H3＋P1。 [Stage 3 正式交接](../../results/stage3/stage3_final/20261210-seed42/report.md)
 
 **最终状态：NOT_READY。软件集成与离线共同评价完成；实机延迟未运行，物理尺寸验收和远程Git交付仍未验证。**
 

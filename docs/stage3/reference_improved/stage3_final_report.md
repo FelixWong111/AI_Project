@@ -1,5 +1,7 @@
 # Stage 3 Reference vs Improved 最终对照
 
+Current Stage 3 delivery uses Final38, Frozen Baseline3 v2 and H3 + P1. Independent Test Protocol and formal offline evaluation are COMPLETED. [Results, figures and output handoff](../../../results/stage3/stage3_final/20261210-seed42/report.md).
+
 **Reference 为冻结 Baseline3 v2，Improved 为 H3＋P1。** 两者在原 Reserved90 的复测准确率为 **71.11%（64/90）** 和 **72.22%（65/90）**。唯一变化是普通工况 A179 从 REVIEW 恢复为正确 PASS，来自 H3 的垫片几何证据。P1 在这批场景零触发。该结果显示完整候选的一次放行改善，P1 的额外价值和困难工况改善仍缺直接证据。
 
 ## 证据边界

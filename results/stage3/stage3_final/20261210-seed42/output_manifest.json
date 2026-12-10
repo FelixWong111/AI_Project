@@ -1,0 +1,53 @@
+{
+  "dataset": "Stage3 Final38",
+  "reference": "Frozen Baseline3 v2",
+  "improved": "H3 + P1",
+  "independent_test_protocol": "COMPLETED",
+  "formal_offline_evaluation": "COMPLETED",
+  "record_checks": {
+    "training_and_fitting_member_separation": true,
+    "selection_inputs": true,
+    "selection_excludes_prior_test_scores": true,
+    "frozen_improved": true,
+    "prediction_independent_sampling": true,
+    "same_test_roster": true,
+    "condition_support": true
+  },
+  "optional_engineering_validation": [
+    "P1 hole-residual stress test"
+  ],
+  "inputs_sha256": {
+    "results/stage3/stage3_final/20261210-seed42/metrics_summary.csv": "fff1e3db9f1af3d824565ac3025bc89c78a3f873c1ab1137348fb8ee43fe69b5",
+    "results/stage3/stage3_final/20261210-seed42/object_metrics.csv": "e9ed68e2b46da9d3660e155be4cf611c6d8e6241cfa9b37e040cc3d273decfe2",
+    "results/stage3/stage3_final/20261210-seed42/counting_metrics.csv": "f29fe0031ef33ae078a1132ae7f54bc054f494104772f114fd29d010000cec46",
+    "results/stage3/stage3_final/20261210-seed42/paired_cases.csv": "cfcc70b25064df1eb15c58fb2d4ff79265ad2ccfa41d4c9963cd01cddcf01b51",
+    "results/stage3/stage3_final/20261210-seed42/run_config.json": "a55f347f85fe4d6ab70e3f27d42803a2c68fc0d41cd9fe42dcdc58b65b27670e",
+    "results/stage3/stage3_final/20261210-seed42/execution_receipt.json": "f2375b8f1b62c195e0d8d963f2e9c2164514569b8e435c406afdf2d59886abf4",
+    "results/stage3/stage3_final/20261210-seed42/reference/images.csv": "e6b75e17dcab9126a5718efeede824a8048629e5f04f126b0883fa496ddd1e4c",
+    "results/stage3/stage3_final/20261210-seed42/reference/objects.csv": "9ac0d146fa4d0e062e4693b6e1822c4047e5317bf6817b114d1eaaac047ee9f7",
+    "results/stage3/stage3_final/20261210-seed42/reference/counts.csv": "6f73b3b660ca5a4f27f4e90eb2b6fc06adab504030f69f983f86e811d33554dd",
+    "results/stage3/stage3_final/20261210-seed42/improved/images.csv": "850cc183538e6a01993274c0052cd3743d8ab126374c5caccc6416b3dc018d26",
+    "results/stage3/stage3_final/20261210-seed42/improved/objects.csv": "9ac0d146fa4d0e062e4693b6e1822c4047e5317bf6817b114d1eaaac047ee9f7",
+    "results/stage3/stage3_final/20261210-seed42/improved/counts.csv": "6f73b3b660ca5a4f27f4e90eb2b6fc06adab504030f69f983f86e811d33554dd",
+    "datasets/mechanical_components_v2/manifests/train.csv": "0118dd3f0cc940235f145badec8a2d2ff45a23ce1cf5efbc077b39c37322200e",
+    "datasets/mechanical_components_v2/manifests/validation.csv": "86501a356952bdf8969b2d9e9482866ff11f2960a9ff97331ed99283faa5f509",
+    "data/stage3/unet/dataset_v002/splits/split_v002/train.csv": "a09e562f834dde4135e1eeab4e9b781fe0c3294721ef503126b3c1fa5df38dd2",
+    "data/stage3/unet/dataset_v002/splits/split_v002/val.csv": "3d1e1f9bba868645051a7bc60acc02b6e8dd10a0e9ce7d2917507cf1f2745591",
+    "results/baseline3_v2_experiment/size_repair_v2/dimension_development_values.csv": "163cf7a06edc942e1911b13e570245700d601a40dd48c3238f60904ccfd9f139",
+    "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/development_polygons.csv": "ddb7355c8e35cac808251e826d292d37d8ac8f57662e2f31acf10ecece5e603d",
+    "docs/stage3/unet/semantic_background_subtraction/results/semantic-20261207/development_system.csv": "d8dcd4c6f5dedafa068426c86e19f497de50a27fdf607cd4517779a2564738d2",
+    "docs/stage3/reference_improved/candidate_comparison.csv": "a19ea50eb2f88d76512b877e6b4263080d916d56f01d2995b1ad984ddf587880",
+    "docs/stage3/reference_improved/frozen_improved_manifest.json": "738efb288d827f1b5364634cc036e965edf679aaefa30564cd09eb98ac4e7d2a",
+    "datasets/mechanical_components_v2/stage3_final/freeze.json": "dc74b85f7dd93fcdcb6274500bd0f2846ea9fa4d6a66c560bdcb60fe2b3f591b"
+  },
+  "figures_sha256": {
+    "figures/condition_accuracy.png": "c049058f7a1b428ea6c8889697c7a76e767cb36f1db1c030da1f6022bafa069e",
+    "figures/condition_accuracy.pdf": "9768188d52afb7d9dcdacf28a834791a8a78732a1339840e75218b337cc113a7",
+    "figures/decisions.png": "5627a777bfa296df6b97d50b3cba6778dc320ea793e596428151023b801e1019",
+    "figures/decisions.pdf": "561e0c8c29e0fdd2110b987f8c68eb332ab16c116f6ce2f0be87932eb0890a47",
+    "figures/offline_latency.png": "f4eb65a1889e86d29a184a90960becfa0284105e5dbad8c434e5f9130ff167a8",
+    "figures/offline_latency.pdf": "1e70ee6c69e89557080f913ea62af3caaf78f9697af87fc1dcc63e5346c36895"
+  },
+  "generator": "scripts/stage3/prepare_final_outputs.py",
+  "generator_sha256": "ccfa577f80d68268946069435077e6d478e47d215052bf5dfb8ddb38a1db8741"
+}

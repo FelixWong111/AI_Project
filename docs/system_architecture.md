@@ -1,5 +1,7 @@
 # 系统结构与接口
 
+Current Stage 3 evaluation uses [Final38](../datasets/mechanical_components_v2/stage3_final/README.md), Frozen Baseline3 v2 and H3 + P1. Its Independent Test Protocol and offline evaluation are COMPLETED. Final GUI/CLI integration is the next required implementation. The architecture below records the baseline system.
+
 `app.py`（OpenCV 实时界面）和 `predict.py`（课程批处理入口）共同调用 `src/p07_bridge.py:load_backend`。注册表保留 baseline1、baseline2、baseline3、final 四个 ID；所有生产路径均为真实模型，未配置的检测模型报告 ERROR 和缺失原因。
 
 Baseline3 内置工厂指向 src/adapters/baseline3.py。默认SizeVerifiedBackend接入src/p06_pipeline.py的检测、前景、尺寸及策略证据；FrozenYOLOBackend仅用于显式yolo_frozen对照。config/baseline3.json继续绑定相同真实best.pt与冻结参数。P07 adapter拥有最终业务判定；ObjectBackend识别business_decision_owner并委托重判，不能再用纯数量规则覆盖尺寸FAIL/REVIEW。工单只改变决策，不改变框、类别、计数或测量。Final未配置。当前流程和限制见docs/baseline3_size_integration.md；旧合规审查保留为历史。

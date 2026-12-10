@@ -1,9 +1,11 @@
-# Stage 2原始研究决策缺项
+# Stage 2 Decision Record
 
-记录日期2026-11-26，状态NOT_VERIFIED，原始负责人P05。
+**R-S2-01 | Retrospective reconstruction, 10 December 2026.** This identifier links P05's 22 November draft (`6db5b0a`) to the final decision. The 26 November notice documents the missing original. [P05 draft](../docs/p05/decision_stage2_draft.md) · [26 November notice](decision_stage2_missing_record_20261126.md)
 
-最终集成未找到实施改进之前保存的`review/decision_stage2.md`原件。此文件仅说明当前缺项，**不代替事前研究决策，不证明已事先约定假设、主指标、最小收益或允许代价**。
+**Initial hypothesis and decision rule.** P05 proposed testing CLAHE on the Lab lightness channel if low contrast repeatedly caused missed detections. Local contrast enhancement could make weak part boundaries easier to detect and improve localisation recall. Repeated misses under controlled low light would justify the trial. Class confusion would call for a class-specific error analysis, while usable boxes followed by failed size checks would direct the work towards Geometric Verification. [Original rationale and planned comparison](../docs/p05/decision_stage2_draft.md) · [CLAHE prototype](../src/stage3_clahe.py)
 
-基线和结果可追溯至`config/model_registry.json`、`results/p08_stage2_final/`及`results/baseline3_v2_experiment/`。本次没有实施Stage3研究改进，不将完成尺寸核验重复记作Stage3贡献。
+**Planned verification and trade-offs.** Compare CLAHE on and off using frozen Baseline3, identical images, labels and expected counts, and unchanged weights, thresholds, size rules, ID0 rejection and scoring. Set parameters on development data and use an independent test protocol covering normal and at least two difficult conditions. The primary metric was low-light micro-averaged localisation recall for IDs 1–5 at same-class IoU ≥0.50. Track counts, false detections, valid-part rejection and ID0 outcomes alongside live median and P95 latency. Enhancement could introduce false edges and processing delay. The draft left minimum gain, allowable false rejection, P95 overhead and minimum support open.
 
-请P05提供当时原件及形成时间/版本证据，保留原文与SHA并与此缺项记录分别存档；不得倒填日期、教师确认或计划来伪造顺序。
+**Evidence and revision.** Frozen Baseline3 v2 made 28/30 correct decisions under normal conditions in Stage2 Test30. A084 and A154 required REVIEW despite correct counts. On Val80, v2 made 63/80 correct decisions, with 15 true-PASS scenes sent to REVIEW and two to FAIL. In eight REVIEWs, including A067 and A088, the principal issue was weak washer ellipse or hole evidence after localisation. This supported testing whether stronger local contour evidence could reduce manual review while preserving non-catalogue rejection. A low-light on/off study with repeatable misses would be needed to judge the original CLAHE hypothesis. [Stage 2 decisions](../results/p08_stage2_final/baseline3/metrics/per_image.csv) · [Counts](../results/p08_stage2_final/error_cases/count_differences.csv) · [Val80 failure analysis](../docs/stage3/review_diagnosis/baseline3_review_analysis.md) · [Final decision](decision_final.md)
+
+The formal Stage 3 comparison uses Final38 under the recorded Independent Test Protocol. [Protocol status](../datasets/mechanical_components_v2/stage3_final/README.md)

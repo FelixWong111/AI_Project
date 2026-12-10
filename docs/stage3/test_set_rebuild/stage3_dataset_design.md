@@ -1,4 +1,8 @@
-# 新 Stage 3 测试集设计草案
+# 历史 Stage 3 独立测试集设计草案
+
+Historical design. The current formal independent test set is [Stage3 Final38](../../../datasets/mechanical_components_v2/stage3_final/README.md). No additional test-set collection is scheduled.
+
+此方案未采集执行。当前仓库的正式评估集为 [Stage3 Final38](../../../datasets/mechanical_components_v2/stage3_final/README.md)。
 
 目标为 **90 张主要评估图，90 个新摆放场景组**。Stage 2 的 Normal 占比为 100%，严格同比例将得到 90 Normal、0 困难。建议给每种计划困难条件至少 3 个 PASS 和 3 个 FAIL。按三个条件各 6 个的下限分配，使剩余的 72 张为 Normal。这个下限是本轮规划决定，每组 6 张只能支持探索性分组观察。
 

@@ -1,0 +1,35 @@
+{
+  "dataset": "datasets/mechanical_components_v2/stage3_final",
+  "dataset_version": "stage3_final_v1_seed42",
+  "dataset_freeze_sha256": "dc74b85f7dd93fcdcb6274500bd0f2846ea9fa4d6a66c560bdcb60fe2b3f591b",
+  "scope": "RESTRATIFICATION_OF_PREVIOUSLY_UNBLINDED_RESERVED90",
+  "model_manifests": {
+    "docs/stage3/reference_improved/frozen_reference_manifest.json": "96bd62de14b229fddb30324b1d48d3712aa53e9aa775a87fc8ea0458fb14e314",
+    "docs/stage3/reference_improved/frozen_improved_manifest.json": "738efb288d827f1b5364634cc036e965edf679aaefa30564cd09eb98ac4e7d2a"
+  },
+  "eval_script_sha256": "d392eff7e571408c2dc670608c8c9c74c72affde9b91fe4e17f06744723bdf1b",
+  "git_commit": "d3c819f1616496bc5e6d0acd5b39e43795ccaa2b",
+  "expected_counts": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1
+  },
+  "expected_id0": 0,
+  "iou": 0.5,
+  "command": "C:\\Users\\王以乐\\Desktop\\大三上\\ai\\Project\\.venv311\\Scripts\\python.exe -B scripts/stage3/evaluate_stage3_final.py --output results/stage3/stage3_final/20261210-seed42",
+  "running": false,
+  "images": 38,
+  "changed_cases": [
+    "A179.jpg"
+  ],
+  "h3_trigger_images": 2,
+  "h3_takeover_images": 1,
+  "p1_trigger_images": 0,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.7.1+cu126",
+  "python": "3.11.14",
+  "paired_peak_rss_mib": 1562.11328125,
+  "paired_peak_cuda_mib": 80.6103515625
+}
