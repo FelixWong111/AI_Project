@@ -1,0 +1,32 @@
+{
+  "registry_sha256": "c7032745438eb3661b7bb6029e83cd9bbdd073e7d1c778fad930e2478eed7a5a",
+  "protected_weights_configs_pipeline_verified": 12,
+  "audited_file_hashes_verified": 172,
+  "current_tracked_changes_preexisting": [
+    "docs/live_benchmark.md",
+    "scripts/benchmark_live.py",
+    "tests/test_benchmark_live.py"
+  ],
+  "oracle_overlap": 0,
+  "cross_split_shared_groups_or_pixels": 0,
+  "excluded_partitions_compared_using_existing_provenance": true,
+  "stage3_reserved": "NOT_ACCESSED",
+  "original_rectangle_field_differences": {
+    "A009.jpg#2": [
+      "points"
+    ],
+    "C39.jpg#3": [
+      "points"
+    ],
+    "C39.jpg#5": [
+      "points"
+    ],
+    "C40.jpg#3": [
+      "description"
+    ],
+    "H121.jpg#2": [
+      "points"
+    ]
+  },
+  "training_software_integrated": false
+}

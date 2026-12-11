@@ -1,0 +1,42 @@
+{
+  "scope": "Training-side grouped exploratory CV; known specimens remain in fold training and pilot validation untouched",
+  "folds": [
+    {
+      "fold": 1,
+      "train_instances": 40,
+      "val_instances": 8,
+      "val_groups": [
+        "C36.jpg",
+        "C40.jpg",
+        "H121.jpg"
+      ],
+      "best_epoch": 12,
+      "macro_dice": 0.7777691911906004
+    },
+    {
+      "fold": 2,
+      "train_instances": 40,
+      "val_instances": 8,
+      "val_groups": [
+        "A009.jpg",
+        "E40.jpg",
+        "H085.jpg",
+        "H103.jpg"
+      ],
+      "best_epoch": 33,
+      "macro_dice": 0.8671629428863525
+    },
+    {
+      "fold": 3,
+      "train_instances": 41,
+      "val_instances": 7,
+      "val_groups": [
+        "C39.jpg",
+        "F17.jpg",
+        "H048.jpg"
+      ],
+      "best_epoch": 22,
+      "macro_dice": 0.9050191555704389
+    }
+  ]
+}

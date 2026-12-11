@@ -1,0 +1,125 @@
+{
+  "ID1": {
+    "label": "ID1",
+    "designation": "M4×25",
+    "reference_mm": {
+      "thread_major_diameter": 4,
+      "underhead_length": 25
+    },
+    "length_definition": "Supplier under-head field in P06 extract; verify drawing endpoints",
+    "product": "304大扁头十字螺钉",
+    "source": "User supplier specification attachment plus config/p06_part_specs_candidate.json",
+    "manufacturing_tolerance": "NOT_AVAILABLE",
+    "supplier_image_sha256": "9b0f1efeaf246497728b41fa064502bc2da45ff19f3554d9bcbfa10d7d75f94e",
+    "specimen_link": "NOMINAL_RECORD_NOT_CALIPER",
+    "unet_scope": "PLANAR_LENGTH_OR_DIAMETERS_ONLY"
+  },
+  "ID2": {
+    "label": "ID2",
+    "designation": "M5×10",
+    "reference_mm": {
+      "thread_major_diameter": 5,
+      "underhead_length": 10
+    },
+    "length_definition": "Supplier under-head field in P06 extract; verify drawing endpoints",
+    "product": "304大扁头十字螺钉",
+    "source": "User supplier specification attachment plus config/p06_part_specs_candidate.json",
+    "manufacturing_tolerance": "NOT_AVAILABLE",
+    "supplier_image_sha256": "cca6e57053a8bbf2b436385ad5274743ebe627150f0acc265a6edf91fc392175",
+    "specimen_link": "NOMINAL_RECORD_NOT_CALIPER",
+    "unet_scope": "PLANAR_LENGTH_OR_DIAMETERS_ONLY"
+  },
+  "ID3": {
+    "label": "ID3",
+    "designation": "M4×10",
+    "reference_mm": {
+      "thread_major_diameter": 4,
+      "underhead_length": 10
+    },
+    "length_definition": "Supplier under-head field in P06 extract; verify drawing endpoints",
+    "product": "304大扁头十字螺钉",
+    "source": "User supplier specification attachment plus config/p06_part_specs_candidate.json",
+    "manufacturing_tolerance": "NOT_AVAILABLE",
+    "supplier_image_sha256": "7bf30c53f0f5b1171a85f2cbf5ac737a6a84482bc3b74668a6d48bbd115e533c",
+    "specimen_link": "NOMINAL_RECORD_NOT_CALIPER",
+    "unet_scope": "PLANAR_LENGTH_OR_DIAMETERS_ONLY"
+  },
+  "ID4": {
+    "label": "ID4",
+    "designation": "M4",
+    "reference_mm": {
+      "across_flats": 7,
+      "thickness": 3.1
+    },
+    "length_definition": "N/A",
+    "product": "304六角螺母",
+    "source": "User supplier specification attachment plus config/p06_part_specs_candidate.json",
+    "manufacturing_tolerance": "NOT_AVAILABLE",
+    "supplier_image_sha256": "c041e8ce71a3d0a1b4b0a3ebdccf89b3573c4951ab3b2296080519f732706bd3",
+    "specimen_link": "NOMINAL_RECORD_NOT_CALIPER",
+    "unet_scope": "NO_NUT_CHANNELS"
+  },
+  "ID5": {
+    "label": "ID5",
+    "designation": "5×15×1.2",
+    "reference_mm": {
+      "inner_diameter": 5,
+      "outer_diameter": 15,
+      "thickness": 1.2
+    },
+    "length_definition": "N/A",
+    "product": "304平垫片",
+    "source": "User supplier specification attachment plus config/p06_part_specs_candidate.json",
+    "manufacturing_tolerance": "NOT_AVAILABLE",
+    "supplier_image_sha256": "0fa6c4629a2f004eb4c633940020971f18894f762f6d386c368b494ed155a97e",
+    "specimen_link": "NOMINAL_RECORD_NOT_CALIPER",
+    "unet_scope": "PLANAR_LENGTH_OR_DIAMETERS_ONLY"
+  },
+  "ID0-A": {
+    "label": "ID0-A",
+    "designation": "M6",
+    "reference_mm": {
+      "nominal_thread": 6,
+      "across_flats_approx": 10,
+      "height_approx": 11.7
+    },
+    "length_definition": "N/A",
+    "product": "316盖型螺母",
+    "source": "User supplier specification attachment",
+    "manufacturing_tolerance": "NOT_AVAILABLE",
+    "supplier_image_sha256": null,
+    "specimen_link": "NOMINAL_RECORD_NOT_CALIPER",
+    "unet_scope": "NO_NUT_CHANNELS"
+  },
+  "ID0-B": {
+    "label": "ID0-B",
+    "designation": "4×8×0.5",
+    "reference_mm": {
+      "inner_diameter": 4,
+      "outer_diameter": 8,
+      "thickness": 0.5
+    },
+    "length_definition": "N/A",
+    "product": "304小平垫圈",
+    "source": "User supplier specification attachment",
+    "manufacturing_tolerance": "NOT_AVAILABLE",
+    "supplier_image_sha256": null,
+    "specimen_link": "FAMILY_ONLY_SKU_UNCONFIRMED",
+    "unet_scope": "PLANAR_LENGTH_OR_DIAMETERS_ONLY"
+  },
+  "ID0-C": {
+    "label": "ID0-C",
+    "designation": "M4×40",
+    "reference_mm": {
+      "thread_major_diameter": 4,
+      "supplier_thread_length": 40
+    },
+    "length_definition": "40 mm supplier threaded length; head-under start equivalence unverified",
+    "product": "304十字螺钉",
+    "source": "User supplier specification attachment",
+    "manufacturing_tolerance": "NOT_AVAILABLE",
+    "supplier_image_sha256": null,
+    "specimen_link": "NOMINAL_RECORD_NOT_CALIPER",
+    "unet_scope": "PLANAR_LENGTH_OR_DIAMETERS_ONLY"
+  }
+}

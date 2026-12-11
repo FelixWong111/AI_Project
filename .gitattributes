@@ -29,3 +29,7 @@
 /datasets/mechanical_components_v2/**/*.JPG filter=lfs diff=lfs merge=lfs -text
 /datasets/mechanical_components_v2/**/*.PNG filter=lfs diff=lfs merge=lfs -text
 /data/stage3/unet/archive/*.zip filter=lfs diff=lfs merge=lfs -text
+
+# Preserve provenance and published research bytes on every checkout.
+/data/stage3/unet/** -text
+/outputs/** -text

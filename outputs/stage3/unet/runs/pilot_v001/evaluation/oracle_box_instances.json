@@ -1,0 +1,521 @@
+[
+  {
+    "instance_id": "D45.jpg#2",
+    "family": "id0_washer",
+    "label": "washer_outer",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 664,
+      "top": 785,
+      "width": 829,
+      "height": 862,
+      "dw": 185,
+      "dh": 192,
+      "x_pad": 3,
+      "y_pad": 0,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 19.026641845703125
+    },
+    "iou": 0.9146527990211074,
+    "dice": 0.9554241891675986,
+    "precision": 0.9146527990211074,
+    "recall": 1.0,
+    "boundary_f1": 0.03518778316966031,
+    "boundary_error_px": 8.480544872346357,
+    "hd95_px": 14.7648230602334,
+    "predicted_area_px": 137298,
+    "truth_area_px": 125580
+  },
+  {
+    "instance_id": "D45.jpg#2",
+    "family": "id0_washer",
+    "label": "washer_inner",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 664,
+      "top": 785,
+      "width": 829,
+      "height": 862,
+      "dw": 185,
+      "dh": 192,
+      "x_pad": 3,
+      "y_pad": 0,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 18.035736083984375
+    },
+    "iou": 0.8435867473192191,
+    "dice": 0.9151581812419605,
+    "precision": 0.8504556321679776,
+    "recall": 0.9905165456012913,
+    "boundary_f1": 0.27066693665114255,
+    "boundary_error_px": 18.898532985325005,
+    "hd95_px": 125.86500705120545,
+    "predicted_area_px": 28861,
+    "truth_area_px": 24780
+  },
+  {
+    "instance_id": "D45.jpg#5",
+    "family": "legal_thick_screw",
+    "label": "screw_outer",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 19,
+      "top": 1013,
+      "width": 926,
+      "height": 1153,
+      "dw": 154,
+      "dh": 192,
+      "x_pad": 19,
+      "y_pad": 0,
+      "side": 192
+    },
+    "geometry_error_px": {},
+    "iou": 0.7257735072855684,
+    "dice": 0.8410993727990665,
+    "precision": 0.745978591915787,
+    "recall": 0.9640233475673249,
+    "boundary_f1": 0.286146754797636,
+    "boundary_error_px": 48.849670445146714,
+    "hd95_px": 315.68736005594064,
+    "predicted_area_px": 135276,
+    "truth_area_px": 104679
+  },
+  {
+    "instance_id": "D45.jpg#5",
+    "family": "legal_thick_screw",
+    "label": "screw_shaft",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 19,
+      "top": 1013,
+      "width": 926,
+      "height": 1153,
+      "dw": 154,
+      "dh": 192,
+      "x_pad": 19,
+      "y_pad": 0,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "shaft_rectangle_length_px": 177.58511352539062,
+      "shaft_rectangle_width_px": 143.3603515625
+    },
+    "iou": 0.36400233110682745,
+    "dice": 0.533726846069912,
+    "precision": 0.3744811555703138,
+    "recall": 0.9286139066788655,
+    "boundary_f1": 0.16064013024397153,
+    "boundary_error_px": 71.4081758129322,
+    "hd95_px": 318.4163940503064,
+    "predicted_area_px": 108414,
+    "truth_area_px": 43720
+  },
+  {
+    "instance_id": "E42.jpg#2",
+    "family": "id0_washer",
+    "label": "washer_outer",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 291,
+      "top": 2031,
+      "width": 662,
+      "height": 616,
+      "dw": 192,
+      "dh": 179,
+      "x_pad": 0,
+      "y_pad": 6,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 12.355224609375
+    },
+    "iou": 0.9474672379986221,
+    "dice": 0.9730250856207652,
+    "precision": 0.9474744109987281,
+    "recall": 0.9999920096523399,
+    "boundary_f1": 0.2324917932714169,
+    "boundary_error_px": 5.014649091985984,
+    "hd95_px": 8.94427190999916,
+    "predicted_area_px": 132088,
+    "truth_area_px": 125151
+  },
+  {
+    "instance_id": "E42.jpg#2",
+    "family": "id0_washer",
+    "label": "washer_inner",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 291,
+      "top": 2031,
+      "width": 662,
+      "height": 616,
+      "dw": 192,
+      "dh": 179,
+      "x_pad": 0,
+      "y_pad": 6,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 1.0410919189453125
+    },
+    "iou": 0.9007577609386458,
+    "dice": 0.9477880658436214,
+    "precision": 0.956965312557967,
+    "recall": 0.9387851657750118,
+    "boundary_f1": 0.34468664850136244,
+    "boundary_error_px": 16.014175959741877,
+    "hd95_px": 112.89375536317321,
+    "predicted_area_px": 26955,
+    "truth_area_px": 27477
+  },
+  {
+    "instance_id": "E42.jpg#3",
+    "family": "legal_washer",
+    "label": "washer_outer",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 866,
+      "top": 2374,
+      "width": 998,
+      "height": 904,
+      "dw": 192,
+      "dh": 174,
+      "x_pad": 0,
+      "y_pad": 9,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 10.517730712890625
+    },
+    "iou": 0.9703497419936112,
+    "dice": 0.9849517791819089,
+    "precision": 0.9730548469387755,
+    "recall": 0.9971432249376163,
+    "boundary_f1": 0.5416384313956571,
+    "boundary_error_px": 3.448511380329989,
+    "hd95_px": 8.564416277921309,
+    "predicted_area_px": 206976,
+    "truth_area_px": 201976
+  },
+  {
+    "instance_id": "E42.jpg#3",
+    "family": "legal_washer",
+    "label": "washer_inner",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 866,
+      "top": 2374,
+      "width": 998,
+      "height": 904,
+      "dw": 192,
+      "dh": 174,
+      "x_pad": 0,
+      "y_pad": 9,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 7.4452972412109375
+    },
+    "iou": 0.9194510521500457,
+    "dice": 0.9580354248889398,
+    "precision": 0.9307598266217167,
+    "recall": 0.9869578881206789,
+    "boundary_f1": 0.5430137308007464,
+    "boundary_error_px": 3.430786046635852,
+    "hd95_px": 9.0,
+    "predicted_area_px": 26993,
+    "truth_area_px": 25456
+  },
+  {
+    "instance_id": "E42.jpg#4",
+    "family": "legal_thin_screw",
+    "label": "screw_outer",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 2112,
+      "top": 2439,
+      "width": 700,
+      "height": 854,
+      "dw": 157,
+      "dh": 192,
+      "x_pad": 17,
+      "y_pad": 0,
+      "side": 192
+    },
+    "geometry_error_px": {},
+    "iou": 0.7513492071776778,
+    "dice": 0.8580232932397154,
+    "precision": 0.7630502077855992,
+    "recall": 0.9799989107643711,
+    "boundary_f1": 0.39403070362247716,
+    "boundary_error_px": 37.20542670981834,
+    "hd95_px": 284.0059852977652,
+    "predicted_area_px": 94328,
+    "truth_area_px": 73446
+  },
+  {
+    "instance_id": "E42.jpg#4",
+    "family": "legal_thin_screw",
+    "label": "screw_shaft",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 2112,
+      "top": 2439,
+      "width": 700,
+      "height": 854,
+      "dw": 157,
+      "dh": 192,
+      "x_pad": 17,
+      "y_pad": 0,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "shaft_rectangle_length_px": 113.4818115234375,
+      "shaft_rectangle_width_px": 124.24897766113281
+    },
+    "iou": 0.4886241289147076,
+    "dice": 0.656477507550469,
+    "precision": 0.5062578913174056,
+    "recall": 0.9334584001989015,
+    "boundary_f1": 0.21163636621057685,
+    "boundary_error_px": 50.68766239532213,
+    "hd95_px": 275.44618274122155,
+    "predicted_area_px": 81577,
+    "truth_area_px": 44243
+  },
+  {
+    "instance_id": "E03.jpg#3",
+    "family": "legal_thick_screw",
+    "label": "screw_outer",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 690,
+      "top": 1370,
+      "width": 771,
+      "height": 705,
+      "dw": 192,
+      "dh": 176,
+      "x_pad": 0,
+      "y_pad": 8,
+      "side": 192
+    },
+    "geometry_error_px": {},
+    "iou": 0.6662308770206434,
+    "dice": 0.7996861493911558,
+    "precision": 0.6768396489477237,
+    "recall": 0.9770144163038758,
+    "boundary_f1": 0.36906143354856946,
+    "boundary_error_px": 28.410130766261247,
+    "hd95_px": 207.95546268016656,
+    "predicted_area_px": 136276,
+    "truth_area_px": 94407
+  },
+  {
+    "instance_id": "E03.jpg#3",
+    "family": "legal_thick_screw",
+    "label": "screw_shaft",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 690,
+      "top": 1370,
+      "width": 771,
+      "height": 705,
+      "dw": 192,
+      "dh": 176,
+      "x_pad": 0,
+      "y_pad": 8,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "shaft_rectangle_length_px": 157.224365234375,
+      "shaft_rectangle_width_px": 158.4094696044922
+    },
+    "iou": 0.35010478488279945,
+    "dice": 0.518633499863037,
+    "precision": 0.35611923187159644,
+    "recall": 0.9539805172992946,
+    "boundary_f1": 0.2648277648277648,
+    "boundary_error_px": 73.68954311323961,
+    "hd95_px": 360.75530548988274,
+    "predicted_area_px": 111648,
+    "truth_area_px": 41678
+  },
+  {
+    "instance_id": "E03.jpg#6",
+    "family": "legal_washer",
+    "label": "washer_outer",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 1166,
+      "top": 1767,
+      "width": 745,
+      "height": 705,
+      "dw": 192,
+      "dh": 182,
+      "x_pad": 0,
+      "y_pad": 5,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 162.233642578125
+    },
+    "iou": 0.8096414830438415,
+    "dice": 0.894808712808698,
+    "precision": 0.8096414830438415,
+    "recall": 1.0,
+    "boundary_f1": 0.0,
+    "boundary_error_px": 27.907894791371824,
+    "hd95_px": 175.58416474487584,
+    "predicted_area_px": 223783,
+    "truth_area_px": 181184
+  },
+  {
+    "instance_id": "E03.jpg#6",
+    "family": "legal_washer",
+    "label": "washer_inner",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 1166,
+      "top": 1767,
+      "width": 745,
+      "height": 705,
+      "dw": 192,
+      "dh": 182,
+      "x_pad": 0,
+      "y_pad": 5,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 25.787216186523438
+    },
+    "iou": 0.5002417439196148,
+    "dice": 0.6668815155251654,
+    "precision": 0.5007470067125392,
+    "recall": 0.9979869993709373,
+    "boundary_f1": 0.15368855257945993,
+    "boundary_error_px": 54.79073283849481,
+    "hd95_px": 227.10041766181263,
+    "predicted_area_px": 47523,
+    "truth_area_px": 23845
+  },
+  {
+    "instance_id": "E22.jpg#4",
+    "family": "id0_washer",
+    "label": "washer_outer",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 1928,
+      "top": 1456,
+      "width": 881,
+      "height": 820,
+      "dw": 192,
+      "dh": 179,
+      "x_pad": 0,
+      "y_pad": 6,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 3.200347900390625
+    },
+    "iou": 0.9661099346588334,
+    "dice": 0.9827628838328172,
+    "precision": 0.9743470420568903,
+    "recall": 0.9913253745476681,
+    "boundary_f1": 0.5902082498998799,
+    "boundary_error_px": 2.988358258357551,
+    "hd95_px": 7.615773105863909,
+    "predicted_area_px": 120337,
+    "truth_area_px": 118276
+  },
+  {
+    "instance_id": "E22.jpg#4",
+    "family": "id0_washer",
+    "label": "washer_inner",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 1928,
+      "top": 1456,
+      "width": 881,
+      "height": 820,
+      "dw": 192,
+      "dh": 179,
+      "x_pad": 0,
+      "y_pad": 6,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 1.6031036376953125
+    },
+    "iou": 0.9254181863916489,
+    "dice": 0.9612646155856033,
+    "precision": 0.9506869374219389,
+    "recall": 0.9720803241148493,
+    "boundary_f1": 0.5667690639681966,
+    "boundary_error_px": 2.9806302737586714,
+    "hd95_px": 6.324555320336759,
+    "predicted_area_px": 23219,
+    "truth_area_px": 22708
+  },
+  {
+    "instance_id": "E22.jpg#6",
+    "family": "legal_washer",
+    "label": "washer_outer",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 1676,
+      "top": 2716,
+      "width": 912,
+      "height": 926,
+      "dw": 189,
+      "dh": 192,
+      "x_pad": 1,
+      "y_pad": 0,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 7.481048583984375
+    },
+    "iou": 0.9624024254594493,
+    "dice": 0.9808410476603706,
+    "precision": 0.9625682401067228,
+    "recall": 0.9998210396064917,
+    "boundary_f1": 0.3247380345037784,
+    "boundary_error_px": 4.335590674281424,
+    "hd95_px": 9.219544457292887,
+    "predicted_area_px": 203143,
+    "truth_area_px": 195574
+  },
+  {
+    "instance_id": "E22.jpg#6",
+    "family": "legal_washer",
+    "label": "washer_inner",
+    "box_mode": "oracle_box",
+    "transform": {
+      "left": 1676,
+      "top": 2716,
+      "width": 912,
+      "height": 926,
+      "dw": 189,
+      "dh": 192,
+      "x_pad": 1,
+      "y_pad": 0,
+      "side": 192
+    },
+    "geometry_error_px": {
+      "major_axis_px": 14.501052856445312
+    },
+    "iou": 0.9034174188073748,
+    "dice": 0.9492583286050094,
+    "precision": 0.9096275583517807,
+    "recall": 0.9924996821899233,
+    "boundary_f1": 0.6052138504890752,
+    "boundary_error_px": 4.09964568246397,
+    "hd95_px": 13.92838827718412,
+    "predicted_area_px": 25749,
+    "truth_area_px": 23599
+  }
+]

@@ -1,0 +1,877 @@
+{
+  "key": "ablation_1",
+  "seed": 3407,
+  "oracle_box": {
+    "total": 20,
+    "covered": 20,
+    "unmatched": [],
+    "geometry": {
+      "total": 20,
+      "reliable": 10,
+      "gt_reliable": 20,
+      "by_dimension": {
+        "outer_diameter": {
+          "reference_n": 6,
+          "paired_n": 5,
+          "mae": 6.255157470703011,
+          "rmse": 6.719322079308479,
+          "signed_mean": 6.255157470703011,
+          "max_abs": 10.504272460937557
+        },
+        "inner_diameter": {
+          "reference_n": 6,
+          "paired_n": 5,
+          "mae": 8.609005737304653,
+          "rmse": 9.384140270123094,
+          "signed_mean": 5.1592498779295735,
+          "max_abs": 12.74365234374963
+        },
+        "underhead_length": {
+          "reference_n": 14,
+          "paired_n": 8,
+          "mae": 89.12078973220147,
+          "rmse": 94.6641818786267,
+          "signed_mean": 89.12078973220147,
+          "max_abs": 136.7207621599611
+        },
+        "thread_major_diameter": {
+          "reference_n": 14,
+          "paired_n": 8,
+          "mae": 16.75761098199744,
+          "rmse": 30.48647398569249,
+          "signed_mean": 14.935138638030448,
+          "max_abs": 81.036526219866
+        }
+      }
+    },
+    "all": {
+      "channels": {
+        "washer_outer": {
+          "n": 6,
+          "empty": 0,
+          "iou": 0.9462463207182031,
+          "dice": 0.9715591664188441,
+          "precision": 0.9472679368033895,
+          "recall": 0.9989406377001199,
+          "boundary_f1": 0.5676332510349237,
+          "micro_iou": 0.9397507378817682,
+          "micro_dice": 0.9689396885168737,
+          "micro_precision": 0.9405301461393215,
+          "micro_recall": 0.9991189576055062
+        },
+        "washer_inner": {
+          "n": 6,
+          "empty": 0,
+          "iou": 0.8626245138942381,
+          "dice": 0.9214081528083264,
+          "precision": 0.8790931174034416,
+          "recall": 0.9829126827645261,
+          "boundary_f1": 0.5051993577101418,
+          "micro_iou": 0.8431435212085997,
+          "micro_dice": 0.914897306158478,
+          "micro_precision": 0.856885555686784,
+          "micro_recall": 0.9813343252290941
+        },
+        "screw_outer": {
+          "n": 14,
+          "empty": 0,
+          "iou": 0.8300021695428618,
+          "dice": 0.9036042628103953,
+          "precision": 0.8968319823742238,
+          "recall": 0.9253680020729848,
+          "boundary_f1": 0.47836359144141966,
+          "micro_iou": 0.7920975877793276,
+          "micro_dice": 0.883989346540947,
+          "micro_precision": 0.8341678241634551,
+          "micro_recall": 0.9401401754667299
+        },
+        "screw_shaft": {
+          "n": 14,
+          "empty": 0,
+          "iou": 0.6781633397598119,
+          "dice": 0.8026790035884696,
+          "precision": 0.692427117842881,
+          "recall": 0.9713015795638802,
+          "boundary_f1": 0.3749029673479298,
+          "micro_iou": 0.6648184441901102,
+          "micro_dice": 0.7986678024984599,
+          "micro_precision": 0.6768267913127878,
+          "micro_recall": 0.9740065159256092
+        }
+      },
+      "scenes": {
+        "D45.jpg": {
+          "n": 8,
+          "empty": 0,
+          "iou": 0.8323956456702669,
+          "dice": 0.9035521462930973,
+          "precision": 0.8598893439606607,
+          "recall": 0.9668828406392501,
+          "boundary_f1": 0.45482096432878205,
+          "micro_iou": 0.8338869163921722,
+          "micro_dice": 0.9094202144510501,
+          "micro_precision": 0.8555977609391351,
+          "micro_recall": 0.9704687735194905
+        },
+        "E03.jpg": {
+          "n": 10,
+          "empty": 0,
+          "iou": 0.7032185725083479,
+          "dice": 0.8180193009489051,
+          "precision": 0.7283246616619143,
+          "recall": 0.9614412631321552,
+          "boundary_f1": 0.39229319288417003,
+          "micro_iou": 0.727100446745066,
+          "micro_dice": 0.8419897616440046,
+          "micro_precision": 0.7477048263039784,
+          "micro_recall": 0.963484303410179
+        },
+        "E22.jpg": {
+          "n": 10,
+          "empty": 0,
+          "iou": 0.8678817786107038,
+          "dice": 0.9275605088621818,
+          "precision": 0.9086979203090053,
+          "recall": 0.955090665726738,
+          "boundary_f1": 0.47602242659053273,
+          "micro_iou": 0.8816657580817555,
+          "micro_dice": 0.9371119757002545,
+          "micro_precision": 0.9179420486108784,
+          "micro_recall": 0.9570996542436697
+        },
+        "E42.jpg": {
+          "n": 12,
+          "empty": 0,
+          "iou": 0.7997811217799521,
+          "dice": 0.8801295313742902,
+          "precision": 0.8298710964071642,
+          "recall": 0.9620093376667546,
+          "boundary_f1": 0.505083630512,
+          "micro_iou": 0.7338365575458906,
+          "micro_dice": 0.8464887354602542,
+          "micro_precision": 0.7501800552460672,
+          "micro_recall": 0.9711680164952718
+        }
+      },
+      "overall": {
+        "n": 40,
+        "empty": 0,
+        "iou": 0.7991885534478019,
+        "dice": 0.8811442411236783,
+        "precision": 0.8301948432070112,
+        "recall": 0.9611123516425997,
+        "boundary_f1": 0.459568186888032,
+        "micro_iou": 0.7792767093221662,
+        "micro_dice": 0.8759477435289306,
+        "micro_precision": 0.8012986075949898,
+        "micro_recall": 0.9659343804533992
+      },
+      "macro_channels": {
+        "iou": 0.8292590859787787,
+        "dice": 0.8998126464065088,
+        "precision": 0.853905038605984,
+        "recall": 0.9696307255253778,
+        "boundary_f1": 0.48152479188360375
+      },
+      "shaft_by_family": {
+        "id0_screw": {
+          "n": 3,
+          "empty": 0,
+          "iou": 0.6554860589418592,
+          "dice": 0.7865074610620622,
+          "precision": 0.6680277292057482,
+          "recall": 0.9736285849506953,
+          "boundary_f1": 0.24460480507617577,
+          "micro_iou": 0.639309946954342,
+          "micro_dice": 0.7799744619888505,
+          "micro_precision": 0.65044463836772,
+          "micro_recall": 0.9739216326784575
+        },
+        "legal_long_screw": {
+          "n": 3,
+          "empty": 0,
+          "iou": 0.7444753400895855,
+          "dice": 0.8512800131695442,
+          "precision": 0.7559012737550977,
+          "recall": 0.9812389504250438,
+          "boundary_f1": 0.3974758031327368,
+          "micro_iou": 0.7369273828841372,
+          "micro_dice": 0.8485413842235388,
+          "micro_precision": 0.7475012356861285,
+          "micro_recall": 0.9811661457234718
+        },
+        "legal_thick_screw": {
+          "n": 4,
+          "empty": 0,
+          "iou": 0.6280042162974591,
+          "dice": 0.7641365377317212,
+          "precision": 0.6393612163138501,
+          "recall": 0.9741664907421076,
+          "boundary_f1": 0.38307681615942085,
+          "micro_iou": 0.6109716684435859,
+          "micro_dice": 0.7585132382046994,
+          "micro_precision": 0.6211122512078607,
+          "micro_recall": 0.9739733179890459
+        },
+        "legal_thin_screw": {
+          "n": 4,
+          "empty": 0,
+          "iou": 0.695596423588299,
+          "dice": 0.8168993691542173,
+          "precision": 0.7161869439155994,
+          "recall": 0.9592383861996692,
+          "boundary_f1": 0.44752311340164896,
+          "micro_iou": 0.6908699860200022,
+          "micro_dice": 0.8171769464619612,
+          "micro_precision": 0.7108524387005399,
+          "micro_recall": 0.9609022106554189
+        }
+      }
+    },
+    "matched": {
+      "channels": {
+        "washer_outer": {
+          "n": 6,
+          "empty": 0,
+          "iou": 0.9462463207182031,
+          "dice": 0.9715591664188441,
+          "precision": 0.9472679368033895,
+          "recall": 0.9989406377001199,
+          "boundary_f1": 0.5676332510349237,
+          "micro_iou": 0.9397507378817682,
+          "micro_dice": 0.9689396885168737,
+          "micro_precision": 0.9405301461393215,
+          "micro_recall": 0.9991189576055062
+        },
+        "washer_inner": {
+          "n": 6,
+          "empty": 0,
+          "iou": 0.8626245138942381,
+          "dice": 0.9214081528083264,
+          "precision": 0.8790931174034416,
+          "recall": 0.9829126827645261,
+          "boundary_f1": 0.5051993577101418,
+          "micro_iou": 0.8431435212085997,
+          "micro_dice": 0.914897306158478,
+          "micro_precision": 0.856885555686784,
+          "micro_recall": 0.9813343252290941
+        },
+        "screw_outer": {
+          "n": 14,
+          "empty": 0,
+          "iou": 0.8300021695428618,
+          "dice": 0.9036042628103953,
+          "precision": 0.8968319823742238,
+          "recall": 0.9253680020729848,
+          "boundary_f1": 0.47836359144141966,
+          "micro_iou": 0.7920975877793276,
+          "micro_dice": 0.883989346540947,
+          "micro_precision": 0.8341678241634551,
+          "micro_recall": 0.9401401754667299
+        },
+        "screw_shaft": {
+          "n": 14,
+          "empty": 0,
+          "iou": 0.6781633397598119,
+          "dice": 0.8026790035884696,
+          "precision": 0.692427117842881,
+          "recall": 0.9713015795638802,
+          "boundary_f1": 0.3749029673479298,
+          "micro_iou": 0.6648184441901102,
+          "micro_dice": 0.7986678024984599,
+          "micro_precision": 0.6768267913127878,
+          "micro_recall": 0.9740065159256092
+        }
+      },
+      "scenes": {
+        "D45.jpg": {
+          "n": 8,
+          "empty": 0,
+          "iou": 0.8323956456702669,
+          "dice": 0.9035521462930973,
+          "precision": 0.8598893439606607,
+          "recall": 0.9668828406392501,
+          "boundary_f1": 0.45482096432878205,
+          "micro_iou": 0.8338869163921722,
+          "micro_dice": 0.9094202144510501,
+          "micro_precision": 0.8555977609391351,
+          "micro_recall": 0.9704687735194905
+        },
+        "E03.jpg": {
+          "n": 10,
+          "empty": 0,
+          "iou": 0.7032185725083479,
+          "dice": 0.8180193009489051,
+          "precision": 0.7283246616619143,
+          "recall": 0.9614412631321552,
+          "boundary_f1": 0.39229319288417003,
+          "micro_iou": 0.727100446745066,
+          "micro_dice": 0.8419897616440046,
+          "micro_precision": 0.7477048263039784,
+          "micro_recall": 0.963484303410179
+        },
+        "E22.jpg": {
+          "n": 10,
+          "empty": 0,
+          "iou": 0.8678817786107038,
+          "dice": 0.9275605088621818,
+          "precision": 0.9086979203090053,
+          "recall": 0.955090665726738,
+          "boundary_f1": 0.47602242659053273,
+          "micro_iou": 0.8816657580817555,
+          "micro_dice": 0.9371119757002545,
+          "micro_precision": 0.9179420486108784,
+          "micro_recall": 0.9570996542436697
+        },
+        "E42.jpg": {
+          "n": 12,
+          "empty": 0,
+          "iou": 0.7997811217799521,
+          "dice": 0.8801295313742902,
+          "precision": 0.8298710964071642,
+          "recall": 0.9620093376667546,
+          "boundary_f1": 0.505083630512,
+          "micro_iou": 0.7338365575458906,
+          "micro_dice": 0.8464887354602542,
+          "micro_precision": 0.7501800552460672,
+          "micro_recall": 0.9711680164952718
+        }
+      },
+      "overall": {
+        "n": 40,
+        "empty": 0,
+        "iou": 0.7991885534478019,
+        "dice": 0.8811442411236783,
+        "precision": 0.8301948432070112,
+        "recall": 0.9611123516425997,
+        "boundary_f1": 0.459568186888032,
+        "micro_iou": 0.7792767093221662,
+        "micro_dice": 0.8759477435289306,
+        "micro_precision": 0.8012986075949898,
+        "micro_recall": 0.9659343804533992
+      },
+      "macro_channels": {
+        "iou": 0.8292590859787787,
+        "dice": 0.8998126464065088,
+        "precision": 0.853905038605984,
+        "recall": 0.9696307255253778,
+        "boundary_f1": 0.48152479188360375
+      },
+      "shaft_by_family": {
+        "id0_screw": {
+          "n": 3,
+          "empty": 0,
+          "iou": 0.6554860589418592,
+          "dice": 0.7865074610620622,
+          "precision": 0.6680277292057482,
+          "recall": 0.9736285849506953,
+          "boundary_f1": 0.24460480507617577,
+          "micro_iou": 0.639309946954342,
+          "micro_dice": 0.7799744619888505,
+          "micro_precision": 0.65044463836772,
+          "micro_recall": 0.9739216326784575
+        },
+        "legal_long_screw": {
+          "n": 3,
+          "empty": 0,
+          "iou": 0.7444753400895855,
+          "dice": 0.8512800131695442,
+          "precision": 0.7559012737550977,
+          "recall": 0.9812389504250438,
+          "boundary_f1": 0.3974758031327368,
+          "micro_iou": 0.7369273828841372,
+          "micro_dice": 0.8485413842235388,
+          "micro_precision": 0.7475012356861285,
+          "micro_recall": 0.9811661457234718
+        },
+        "legal_thick_screw": {
+          "n": 4,
+          "empty": 0,
+          "iou": 0.6280042162974591,
+          "dice": 0.7641365377317212,
+          "precision": 0.6393612163138501,
+          "recall": 0.9741664907421076,
+          "boundary_f1": 0.38307681615942085,
+          "micro_iou": 0.6109716684435859,
+          "micro_dice": 0.7585132382046994,
+          "micro_precision": 0.6211122512078607,
+          "micro_recall": 0.9739733179890459
+        },
+        "legal_thin_screw": {
+          "n": 4,
+          "empty": 0,
+          "iou": 0.695596423588299,
+          "dice": 0.8168993691542173,
+          "precision": 0.7161869439155994,
+          "recall": 0.9592383861996692,
+          "boundary_f1": 0.44752311340164896,
+          "micro_iou": 0.6908699860200022,
+          "micro_dice": 0.8171769464619612,
+          "micro_precision": 0.7108524387005399,
+          "micro_recall": 0.9609022106554189
+        }
+      }
+    }
+  },
+  "predicted_box": {
+    "total": 20,
+    "covered": 20,
+    "unmatched": [],
+    "geometry": {
+      "total": 20,
+      "reliable": 11,
+      "gt_reliable": 20,
+      "by_dimension": {
+        "outer_diameter": {
+          "reference_n": 6,
+          "paired_n": 5,
+          "mae": 6.51471557617167,
+          "rmse": 6.8814174366646546,
+          "signed_mean": 6.51471557617167,
+          "max_abs": 9.605438232421875
+        },
+        "inner_diameter": {
+          "reference_n": 6,
+          "paired_n": 5,
+          "mae": 7.123822021484244,
+          "rmse": 7.99246678645104,
+          "signed_mean": 4.3525024414063695,
+          "max_abs": 11.257644653320341
+        },
+        "underhead_length": {
+          "reference_n": 14,
+          "paired_n": 8,
+          "mae": 80.51826164800124,
+          "rmse": 86.51386321168532,
+          "signed_mean": 80.51826164800124,
+          "max_abs": 133.69146003153372
+        },
+        "thread_major_diameter": {
+          "reference_n": 14,
+          "paired_n": 8,
+          "mae": 16.66970126087078,
+          "rmse": 29.518732566874874,
+          "signed_mean": 14.62139544828181,
+          "max_abs": 77.89265864223168
+        }
+      }
+    },
+    "all": {
+      "channels": {
+        "washer_outer": {
+          "n": 6,
+          "empty": 0,
+          "iou": 0.9359059401273657,
+          "dice": 0.9652434098897901,
+          "precision": 0.9364671027507208,
+          "recall": 0.9994147364800464,
+          "boundary_f1": 0.5081179488435982,
+          "micro_iou": 0.9239321274736251,
+          "micro_dice": 0.9604622889549321,
+          "micro_precision": 0.9243928740466768,
+          "micro_recall": 0.9994608231573816
+        },
+        "washer_inner": {
+          "n": 6,
+          "empty": 0,
+          "iou": 0.8577022192067854,
+          "dice": 0.9155915419399713,
+          "precision": 0.872429557934185,
+          "recall": 0.9843981531801421,
+          "boundary_f1": 0.5621303396641284,
+          "micro_iou": 0.8241631134899755,
+          "micro_dice": 0.9036068182665887,
+          "micro_precision": 0.8360568046520456,
+          "micro_recall": 0.9830318195651438
+        },
+        "screw_outer": {
+          "n": 14,
+          "empty": 0,
+          "iou": 0.8195454901488267,
+          "dice": 0.896718915596318,
+          "precision": 0.883897469450209,
+          "recall": 0.9267200658224766,
+          "boundary_f1": 0.4889764376122077,
+          "micro_iou": 0.7817348322167575,
+          "micro_dice": 0.877498512215936,
+          "micro_precision": 0.8213742069243742,
+          "micro_recall": 0.9418552593222289
+        },
+        "screw_shaft": {
+          "n": 14,
+          "empty": 0,
+          "iou": 0.6659057106376317,
+          "dice": 0.7911423402526643,
+          "precision": 0.6806795936080775,
+          "recall": 0.9681300467921616,
+          "boundary_f1": 0.3752872788199473,
+          "micro_iou": 0.6469282936779552,
+          "micro_dice": 0.7856180456202149,
+          "micro_precision": 0.6624173715920862,
+          "micro_recall": 0.9651167020719493
+        }
+      },
+      "scenes": {
+        "D45.jpg": {
+          "n": 8,
+          "empty": 0,
+          "iou": 0.8217334844260001,
+          "dice": 0.8943723341439693,
+          "precision": 0.8442920192887537,
+          "recall": 0.9711812489285013,
+          "boundary_f1": 0.4773747393418458,
+          "micro_iou": 0.8217727963573364,
+          "micro_dice": 0.9021682594014842,
+          "micro_precision": 0.8412164865946379,
+          "micro_recall": 0.9726427455712414
+        },
+        "E03.jpg": {
+          "n": 10,
+          "empty": 0,
+          "iou": 0.6865528363643651,
+          "dice": 0.8048583827364153,
+          "precision": 0.7091765912862539,
+          "recall": 0.9649791699613463,
+          "boundary_f1": 0.37569187878979127,
+          "micro_iou": 0.7164302379347224,
+          "micro_dice": 0.8347909773446545,
+          "micro_precision": 0.733856523157043,
+          "micro_recall": 0.9679182228461776
+        },
+        "E22.jpg": {
+          "n": 10,
+          "empty": 0,
+          "iou": 0.8662554876258021,
+          "dice": 0.9266215315927278,
+          "precision": 0.9109858837704887,
+          "recall": 0.9519147893411593,
+          "boundary_f1": 0.4746958686300961,
+          "micro_iou": 0.8795549132389815,
+          "micro_dice": 0.9359182932551521,
+          "micro_precision": 0.9175805725875235,
+          "micro_recall": 0.9550039142226074
+        },
+        "E42.jpg": {
+          "n": 12,
+          "empty": 0,
+          "iou": 0.7880012209754709,
+          "dice": 0.8704407897017615,
+          "precision": 0.8167914951706656,
+          "recall": 0.95769911084275,
+          "boundary_f1": 0.5165255310135741,
+          "micro_iou": 0.7093184771940823,
+          "micro_dice": 0.8299430289415208,
+          "micro_precision": 0.7299148999316893,
+          "micro_recall": 0.9617407618074991
+        }
+      },
+      "overall": {
+        "n": 40,
+        "empty": 0,
+        "iou": 0.7889491441753831,
+        "dice": 0.8728766823216081,
+        "precision": 0.8189364711731362,
+        "recall": 0.9607694728641516,
+        "boundary_f1": 0.4630295440274132,
+        "micro_iou": 0.7647971488424192,
+        "micro_dice": 0.8667252770031632,
+        "micro_precision": 0.7871823867277039,
+        "micro_recall": 0.9641503556671863
+      },
+      "macro_channels": {
+        "iou": 0.8197648400301524,
+        "dice": 0.8921740519196859,
+        "precision": 0.843368430935798,
+        "recall": 0.9696657505687067,
+        "boundary_f1": 0.48362800123497035
+      },
+      "shaft_by_family": {
+        "id0_screw": {
+          "n": 3,
+          "empty": 0,
+          "iou": 0.650929621431505,
+          "dice": 0.7792180422698776,
+          "precision": 0.6711531756985297,
+          "recall": 0.9477692043232687,
+          "boundary_f1": 0.21470369373046191,
+          "micro_iou": 0.6244733029218569,
+          "micro_dice": 0.7688317213938188,
+          "micro_precision": 0.6463168269351777,
+          "micro_recall": 0.9486579712850187
+        },
+        "legal_long_screw": {
+          "n": 3,
+          "empty": 0,
+          "iou": 0.7358206977859812,
+          "dice": 0.845991457517827,
+          "precision": 0.7436291022478381,
+          "recall": 0.9868425087289049,
+          "boundary_f1": 0.4060913954320838,
+          "micro_iou": 0.7297233422039033,
+          "micro_dice": 0.8437457301976816,
+          "micro_precision": 0.7369197355545478,
+          "micro_recall": 0.9867942498098398
+        },
+        "legal_thick_screw": {
+          "n": 4,
+          "empty": 0,
+          "iou": 0.5850555322094477,
+          "dice": 0.7264587537149608,
+          "precision": 0.5941642416488031,
+          "recall": 0.9778766824713352,
+          "boundary_f1": 0.3832760405064535,
+          "micro_iou": 0.556962832309752,
+          "micro_dice": 0.71544782027134,
+          "micro_precision": 0.5642064151059446,
+          "micro_recall": 0.977468405685911
+        },
+        "legal_thin_screw": {
+          "n": 4,
+          "empty": 0,
+          "iou": 0.7055517156091486,
+          "dice": 0.8236323123285861,
+          "precision": 0.7271276275196923,
+          "recall": 0.9596196965121002,
+          "boundary_f1": 0.4646331184914526,
+          "micro_iou": 0.6998292653182111,
+          "micro_dice": 0.823411244407775,
+          "micro_precision": 0.7201125806148013,
+          "micro_recall": 0.9613090430464567
+        }
+      }
+    },
+    "matched": {
+      "channels": {
+        "washer_outer": {
+          "n": 6,
+          "empty": 0,
+          "iou": 0.9359059401273657,
+          "dice": 0.9652434098897901,
+          "precision": 0.9364671027507208,
+          "recall": 0.9994147364800464,
+          "boundary_f1": 0.5081179488435982,
+          "micro_iou": 0.9239321274736251,
+          "micro_dice": 0.9604622889549321,
+          "micro_precision": 0.9243928740466768,
+          "micro_recall": 0.9994608231573816
+        },
+        "washer_inner": {
+          "n": 6,
+          "empty": 0,
+          "iou": 0.8577022192067854,
+          "dice": 0.9155915419399713,
+          "precision": 0.872429557934185,
+          "recall": 0.9843981531801421,
+          "boundary_f1": 0.5621303396641284,
+          "micro_iou": 0.8241631134899755,
+          "micro_dice": 0.9036068182665887,
+          "micro_precision": 0.8360568046520456,
+          "micro_recall": 0.9830318195651438
+        },
+        "screw_outer": {
+          "n": 14,
+          "empty": 0,
+          "iou": 0.8195454901488267,
+          "dice": 0.896718915596318,
+          "precision": 0.883897469450209,
+          "recall": 0.9267200658224766,
+          "boundary_f1": 0.4889764376122077,
+          "micro_iou": 0.7817348322167575,
+          "micro_dice": 0.877498512215936,
+          "micro_precision": 0.8213742069243742,
+          "micro_recall": 0.9418552593222289
+        },
+        "screw_shaft": {
+          "n": 14,
+          "empty": 0,
+          "iou": 0.6659057106376317,
+          "dice": 0.7911423402526643,
+          "precision": 0.6806795936080775,
+          "recall": 0.9681300467921616,
+          "boundary_f1": 0.3752872788199473,
+          "micro_iou": 0.6469282936779552,
+          "micro_dice": 0.7856180456202149,
+          "micro_precision": 0.6624173715920862,
+          "micro_recall": 0.9651167020719493
+        }
+      },
+      "scenes": {
+        "D45.jpg": {
+          "n": 8,
+          "empty": 0,
+          "iou": 0.8217334844260001,
+          "dice": 0.8943723341439693,
+          "precision": 0.8442920192887537,
+          "recall": 0.9711812489285013,
+          "boundary_f1": 0.4773747393418458,
+          "micro_iou": 0.8217727963573364,
+          "micro_dice": 0.9021682594014842,
+          "micro_precision": 0.8412164865946379,
+          "micro_recall": 0.9726427455712414
+        },
+        "E03.jpg": {
+          "n": 10,
+          "empty": 0,
+          "iou": 0.6865528363643651,
+          "dice": 0.8048583827364153,
+          "precision": 0.7091765912862539,
+          "recall": 0.9649791699613463,
+          "boundary_f1": 0.37569187878979127,
+          "micro_iou": 0.7164302379347224,
+          "micro_dice": 0.8347909773446545,
+          "micro_precision": 0.733856523157043,
+          "micro_recall": 0.9679182228461776
+        },
+        "E22.jpg": {
+          "n": 10,
+          "empty": 0,
+          "iou": 0.8662554876258021,
+          "dice": 0.9266215315927278,
+          "precision": 0.9109858837704887,
+          "recall": 0.9519147893411593,
+          "boundary_f1": 0.4746958686300961,
+          "micro_iou": 0.8795549132389815,
+          "micro_dice": 0.9359182932551521,
+          "micro_precision": 0.9175805725875235,
+          "micro_recall": 0.9550039142226074
+        },
+        "E42.jpg": {
+          "n": 12,
+          "empty": 0,
+          "iou": 0.7880012209754709,
+          "dice": 0.8704407897017615,
+          "precision": 0.8167914951706656,
+          "recall": 0.95769911084275,
+          "boundary_f1": 0.5165255310135741,
+          "micro_iou": 0.7093184771940823,
+          "micro_dice": 0.8299430289415208,
+          "micro_precision": 0.7299148999316893,
+          "micro_recall": 0.9617407618074991
+        }
+      },
+      "overall": {
+        "n": 40,
+        "empty": 0,
+        "iou": 0.7889491441753831,
+        "dice": 0.8728766823216081,
+        "precision": 0.8189364711731362,
+        "recall": 0.9607694728641516,
+        "boundary_f1": 0.4630295440274132,
+        "micro_iou": 0.7647971488424192,
+        "micro_dice": 0.8667252770031632,
+        "micro_precision": 0.7871823867277039,
+        "micro_recall": 0.9641503556671863
+      },
+      "macro_channels": {
+        "iou": 0.8197648400301524,
+        "dice": 0.8921740519196859,
+        "precision": 0.843368430935798,
+        "recall": 0.9696657505687067,
+        "boundary_f1": 0.48362800123497035
+      },
+      "shaft_by_family": {
+        "id0_screw": {
+          "n": 3,
+          "empty": 0,
+          "iou": 0.650929621431505,
+          "dice": 0.7792180422698776,
+          "precision": 0.6711531756985297,
+          "recall": 0.9477692043232687,
+          "boundary_f1": 0.21470369373046191,
+          "micro_iou": 0.6244733029218569,
+          "micro_dice": 0.7688317213938188,
+          "micro_precision": 0.6463168269351777,
+          "micro_recall": 0.9486579712850187
+        },
+        "legal_long_screw": {
+          "n": 3,
+          "empty": 0,
+          "iou": 0.7358206977859812,
+          "dice": 0.845991457517827,
+          "precision": 0.7436291022478381,
+          "recall": 0.9868425087289049,
+          "boundary_f1": 0.4060913954320838,
+          "micro_iou": 0.7297233422039033,
+          "micro_dice": 0.8437457301976816,
+          "micro_precision": 0.7369197355545478,
+          "micro_recall": 0.9867942498098398
+        },
+        "legal_thick_screw": {
+          "n": 4,
+          "empty": 0,
+          "iou": 0.5850555322094477,
+          "dice": 0.7264587537149608,
+          "precision": 0.5941642416488031,
+          "recall": 0.9778766824713352,
+          "boundary_f1": 0.3832760405064535,
+          "micro_iou": 0.556962832309752,
+          "micro_dice": 0.71544782027134,
+          "micro_precision": 0.5642064151059446,
+          "micro_recall": 0.977468405685911
+        },
+        "legal_thin_screw": {
+          "n": 4,
+          "empty": 0,
+          "iou": 0.7055517156091486,
+          "dice": 0.8236323123285861,
+          "precision": 0.7271276275196923,
+          "recall": 0.9596196965121002,
+          "boundary_f1": 0.4646331184914526,
+          "micro_iou": 0.6998292653182111,
+          "micro_dice": 0.823411244407775,
+          "micro_precision": 0.7201125806148013,
+          "micro_recall": 0.9613090430464567
+        }
+      }
+    }
+  },
+  "benchmark": [],
+  "checkpoint": "outputs/stage3/unet/runs/v002_data_ablation/subset_1/seed_3407/best.pt",
+  "checkpoint_sha256": "579038b86fb002c228a278b9dbfd1679fb7b220b02764e181b537efc811793e0",
+  "checkpoint_bytes": 2027041,
+  "conv_macs": 1504641024,
+  "training": {
+    "config": {
+      "side": 192,
+      "padding": 0.18,
+      "base": 16,
+      "batch_size": 8,
+      "epochs": 50,
+      "min_epochs": 25,
+      "patience": 14,
+      "learning_rate": 0.002,
+      "schedule": "cosine",
+      "threshold": 0.5,
+      "isolated_training_rng": true,
+      "checkpoint_selection": "Validation ROI-grid mean Dice over valid instance channels; earliest within 1e-5",
+      "candidate_selection": "Mean across seeds on Frozen YOLO ROI: shaft boundary quality, precision-recall, washer retention and paired geometry; speed and stability break close tradeoffs",
+      "encoder": "tiny",
+      "encoder_weights": null,
+      "train_subset": "outputs/stage3/unet/runs/v002_comparison/configs/ablation_1_train.csv",
+      "seed": 3407
+    },
+    "provenance": {
+      "data/stage3/unet/dataset_v002/splits/split_v002/train.csv": "a09e562f834dde4135e1eeab4e9b781fe0c3294721ef503126b3c1fa5df38dd2",
+      "data/stage3/unet/dataset_v002/splits/split_v002/val.csv": "3d1e1f9bba868645051a7bc60acc02b6e8dd10a0e9ce7d2917507cf1f2745591",
+      "data/stage3/unet/dataset_v002/accepted/instances.json": "0c360667dbce3beeaa1918ed55b2469990521237ed0b5f08b1ed1fab4298a281",
+      "outputs/stage3/unet/runs/v002_comparison/configs/ablation_1_3407.json": "497f1fa4982b4dafb8c499b8e24a2ce80dc678515b61a41fb0f36e97e3b7ad78",
+      "outputs/stage3/unet/runs/v002_comparison/configs/ablation_1_train.csv": "a6ced927735f2cb8d3fcc635d0942b9941638342289caf0e02c5a2493d84e988"
+    },
+    "epochs": 50,
+    "best_epoch": 49,
+    "best_val_macro_dice": 0.8870992064476013,
+    "seconds": 13.704698199988343,
+    "peak_gpu_bytes": 751469568,
+    "parameters": 488052,
+    "trainable_parameters": 488052,
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch": "2.7.1+cu126",
+    "cuda": "12.6",
+    "training_images": 29,
+    "validation_images": 4,
+    "validation_scope": "internal scene-level development",
+    "best_sha256": "579038b86fb002c228a278b9dbfd1679fb7b220b02764e181b537efc811793e0",
+    "last_sha256": "4287ee5fec2cac6ec2d16428adfdf1fc3e43d54053516af7a0a1b88f28c83fcf"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "oracle_box": {
+    "total_instances": 9,
+    "evaluated": 9,
+    "missing_detector_matches": [],
+    "matching": {},
+    "channels": {
+      "washer_outer": {
+        "n": 6,
+        "empty_prediction": 0,
+        "iou": 0.9284372703625774,
+        "dice": 0.9619689497120264,
+        "precision": 0.9302898036943442,
+        "recall": 0.9980469414573528,
+        "boundary_f1": 0.2873773820400654,
+        "boundary_error_px": 8.695924844778855,
+        "hd95_px": 37.44883225936442,
+        "polygon_geometry_mae_px": {
+          "major_axis_px": {
+            "mae": 35.80243937174479,
+            "n": 6
+          }
+        }
+      },
+      "washer_inner": {
+        "n": 6,
+        "empty_prediction": 0,
+        "iou": 0.8321454849210915,
+        "dice": 0.8997310219483832,
+        "precision": 0.8498737123056533,
+        "recall": 0.9798044341954487,
+        "boundary_f1": 0.41400646383166384,
+        "boundary_error_px": 16.702417297736698,
+        "hd95_px": 82.51868727895203,
+        "polygon_geometry_mae_px": {
+          "major_axis_px": {
+            "mae": 11.402249654134115,
+            "n": 6
+          }
+        }
+      },
+      "screw_outer": {
+        "n": 3,
+        "empty_prediction": 0,
+        "iou": 0.7144511971612966,
+        "dice": 0.8329362718099792,
+        "precision": 0.72862281621637,
+        "recall": 0.9736788915451906,
+        "boundary_f1": 0.34974629732289425,
+        "boundary_error_px": 38.1550759737421,
+        "hd95_px": 269.2162693446241,
+        "polygon_geometry_mae_px": {}
+      },
+      "screw_shaft": {
+        "n": 3,
+        "empty_prediction": 0,
+        "iou": 0.4009104149681115,
+        "dice": 0.569612617827806,
+        "precision": 0.412286092919772,
+        "recall": 0.9386842747256873,
+        "boundary_f1": 0.2123680870941044,
+        "boundary_error_px": 65.26179377383131,
+        "hd95_px": 318.20596076047025,
+        "polygon_geometry_mae_px": {
+          "shaft_rectangle_length_px": {
+            "mae": 149.43043009440103,
+            "n": 3
+          },
+          "shaft_rectangle_width_px": {
+            "mae": 142.00626627604166,
+            "n": 3
+          }
+        }
+      }
+    },
+    "latency_ms": {
+      "median": 9.319500008132309,
+      "p95": 17.085320001933724
+    }
+  },
+  "predicted_box": {
+    "total_instances": 9,
+    "evaluated": 9,
+    "missing_detector_matches": [],
+    "matching": {
+      "D45.jpg#2": {
+        "iou": 0.9076094336594713,
+        "detection_id": 2,
+        "raw_detector_class_id": 0,
+        "score": 0.7807875275611877,
+        "box": [
+          772.7003173828125,
+          926.5179443359375,
+          1386.49072265625,
+          1513.583740234375
+        ]
+      },
+      "D45.jpg#5": {
+        "iou": 0.6330363202449738,
+        "detection_id": 3,
+        "raw_detector_class_id": 2,
+        "score": 0.7430605888366699,
+        "box": [
+          303.0074462890625,
+          1175.50732421875,
+          832.2579956054688,
+          1892.4356689453125
+        ]
+      },
+      "E42.jpg#2": {
+        "iou": 0.7228308917895379,
+        "detection_id": 3,
+        "raw_detector_class_id": 0,
+        "score": 0.8046002984046936,
+        "box": [
+          331.7001647949219,
+          2080.81591796875,
+          855.2699584960938,
+          2626.471923828125
+        ]
+      },
+      "E42.jpg#3": {
+        "iou": 0.8316742549632318,
+        "detection_id": 5,
+        "raw_detector_class_id": 5,
+        "score": 0.7777742743492126,
+        "box": [
+          989.8255615234375,
+          2487.054931640625,
+          1660.93701171875,
+          3178.6806640625
+        ]
+      },
+      "E42.jpg#4": {
+        "iou": 0.8639787858950867,
+        "detection_id": 7,
+        "raw_detector_class_id": 3,
+        "score": 0.7560421228408813,
+        "box": [
+          2209.33642578125,
+          2576.291015625,
+          2697.91943359375,
+          3227.611572265625
+        ]
+      },
+      "E03.jpg#3": {
+        "iou": 0.7525825360126116,
+        "detection_id": 2,
+        "raw_detector_class_id": 2,
+        "score": 0.8415737152099609,
+        "box": [
+          891.0090942382812,
+          1469.6163330078125,
+          1359.0601806640625,
+          2027.6693115234375
+        ]
+      },
+      "E03.jpg#6": {
+        "iou": 0.7997107952966653,
+        "detection_id": 1,
+        "raw_detector_class_id": 5,
+        "score": 0.8676939010620117,
+        "box": [
+          1236.79541015625,
+          1837.6339111328125,
+          1796.2784423828125,
+          2424.642333984375
+        ]
+      },
+      "E22.jpg#4": {
+        "iou": 0.8380143883756789,
+        "detection_id": 2,
+        "raw_detector_class_id": 0,
+        "score": 0.7858926653862,
+        "box": [
+          2071.2724609375,
+          1584.83056640625,
+          2655.021240234375,
+          2129.455322265625
+        ]
+      },
+      "E22.jpg#6": {
+        "iou": 0.8700195978096721,
+        "detection_id": 1,
+        "raw_detector_class_id": 5,
+        "score": 0.8037415742874146,
+        "box": [
+          1771.5826416015625,
+          2848.597412109375,
+          2525.99755859375,
+          3521.68359375
+        ]
+      }
+    },
+    "channels": {
+      "washer_outer": {
+        "n": 6,
+        "empty_prediction": 0,
+        "iou": 0.9211843703172442,
+        "dice": 0.9572675068690383,
+        "precision": 0.9225434900091143,
+        "recall": 0.9985690014787494,
+        "boundary_f1": 0.3149802930427245,
+        "boundary_error_px": 9.927100120056513,
+        "hd95_px": 45.57163295145076,
+        "polygon_geometry_mae_px": {
+          "major_axis_px": {
+            "mae": 44.417093912760414,
+            "n": 6
+          }
+        }
+      },
+      "washer_inner": {
+        "n": 6,
+        "empty_prediction": 0,
+        "iou": 0.8257438875474907,
+        "dice": 0.8936611033373811,
+        "precision": 0.8425586343780239,
+        "recall": 0.9812308189370819,
+        "boundary_f1": 0.4245260621660985,
+        "boundary_error_px": 15.775181873146593,
+        "hd95_px": 66.08237942429659,
+        "polygon_geometry_mae_px": {
+          "major_axis_px": {
+            "mae": 12.998194376627604,
+            "n": 6
+          }
+        }
+      },
+      "screw_outer": {
+        "n": 3,
+        "empty_prediction": 0,
+        "iou": 0.6994264934409956,
+        "dice": 0.8210967438732771,
+        "precision": 0.70841819119252,
+        "recall": 0.9822825289646201,
+        "boundary_f1": 0.3639507044909242,
+        "boundary_error_px": 42.06715258771362,
+        "hd95_px": 298.29375286463124,
+        "polygon_geometry_mae_px": {}
+      },
+      "screw_shaft": {
+        "n": 3,
+        "empty_prediction": 0,
+        "iou": 0.3827628857426993,
+        "dice": 0.5501779071684757,
+        "precision": 0.3912061889480136,
+        "recall": 0.9518543403338989,
+        "boundary_f1": 0.23010238838099883,
+        "boundary_error_px": 70.70049785678141,
+        "hd95_px": 343.7849141617298,
+        "polygon_geometry_mae_px": {
+          "shaft_rectangle_length_px": {
+            "mae": 154.81635538736978,
+            "n": 3
+          },
+          "shaft_rectangle_width_px": {
+            "mae": 149.77144368489584,
+            "n": 3
+          }
+        }
+      }
+    },
+    "latency_ms": {
+      "median": 7.629800005815923,
+      "p95": 19.014240003889427
+    }
+  },
+  "scope": "internal scene-level development",
+  "boundary_f1_tolerance_original_px": 3,
+  "timing_scope": "U-Net forward plus sigmoid/threshold/containment and GPU synchronization, after input on device",
+  "geometry_scope": "Pixel geometry proxies relative to manual contours; no caliper error"
+}

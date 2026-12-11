@@ -1,0 +1,36 @@
+{
+  "config": {
+    "seed": 1205,
+    "side": 192,
+    "padding": 0.18,
+    "encoder": "tiny",
+    "base": 16,
+    "encoder_weights": null,
+    "batch_size": 8,
+    "epochs": 55,
+    "patience": 10,
+    "learning_rate": 0.002,
+    "threshold": 0.5
+  },
+  "provenance": {
+    "data/stage3/unet/dataset_v001/splits/split_v001/train.csv": "43018a63ce38e9ef439a5707680ec6d50ad15974f80c5cd95d629099f055ec82",
+    "data/stage3/unet/dataset_v001/splits/split_v001/val.csv": "7a0bc98305d76cf43e5cf59cbedf03d00e55c29559f007d3a82fad069935c0c2",
+    "data/stage3/unet/dataset_v001/accepted/instances.json": "80d05d3ea2278f92af1b0e4f64684205458f6b17b927693bba31c2c1f2d27a64",
+    "config/improvements/unet_pilot.json": "5e3cb78b3bf0dffd1baaac44b6fa6728f61b9986cab3a2126941630eeeed14d1"
+  },
+  "epochs": 24,
+  "best_epoch": 14,
+  "best_val_macro_dice": 0.8595462143421173,
+  "seconds": 12.97311200000695,
+  "peak_gpu_bytes": 466741760,
+  "parameters": 488052,
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "training_images": 35,
+  "validation_images": 4,
+  "validation_scope": "internal scene-level development",
+  "best_sha256": "b53c755a82d7644e4c801e63105267f5209c04694c4f03b108c159925aaf672b",
+  "last_sha256": "534d7f415c46cea9474558cdc7b5b7e6692aa981391311be1af75e795e4381ee"
+}

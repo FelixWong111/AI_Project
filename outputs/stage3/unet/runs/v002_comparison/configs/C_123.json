@@ -1,0 +1,18 @@
+{
+  "side": 192,
+  "padding": 0.18,
+  "base": 16,
+  "batch_size": 8,
+  "epochs": 50,
+  "min_epochs": 25,
+  "patience": 14,
+  "learning_rate": 0.002,
+  "schedule": "cosine",
+  "threshold": 0.5,
+  "isolated_training_rng": true,
+  "checkpoint_selection": "Validation ROI-grid mean Dice over valid instance channels; earliest within 1e-5",
+  "candidate_selection": "Mean across seeds on Frozen YOLO ROI: shaft boundary quality, precision-recall, washer retention and paired geometry; speed and stability break close tradeoffs",
+  "encoder": "resnet18",
+  "encoder_weights": "models/release/baseline2/resnet18-f37072fd.pth",
+  "seed": 123
+}

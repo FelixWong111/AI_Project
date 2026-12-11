@@ -1,0 +1,20 @@
+{
+  "special_unique_images": 220,
+  "exact_image_overlap_v002_special": 32,
+  "exact_image_overlap_v002_val80": 0,
+  "exact_image_overlap_special_val80": 0,
+  "shared_special_specimens": [
+    "DIM-SPECIMEN-01",
+    "DIM-SPECIMEN-02",
+    "DIM-SPECIMEN-03",
+    "DIM-SPECIMEN-04",
+    "DIM-SPECIMEN-05",
+    "DIM-SPECIMEN-06",
+    "DIM-SPECIMEN-07",
+    "DIM-SPECIMEN-08"
+  ],
+  "mapped_v002": {
+    "train": 32
+  },
+  "public_val_target_instances": 399
+}

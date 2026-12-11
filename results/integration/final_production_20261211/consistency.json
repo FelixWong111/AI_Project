@@ -1,0 +1,490 @@
+{
+  "tolerance": {
+    "absolute": 1e-05,
+    "relative": 1e-07
+  },
+  "summary": {
+    "baseline3": {
+      "images": 38,
+      "correct": 34,
+      "false_pass": 0,
+      "false_fail": 1,
+      "review": 3,
+      "exact_count_vectors": 36,
+      "count_vector_accuracy": 0.9473684210526315,
+      "difference_images": 0,
+      "rejudge_checks": 38
+    },
+    "final": {
+      "images": 38,
+      "correct": 35,
+      "false_pass": 0,
+      "false_fail": 1,
+      "review": 2,
+      "exact_count_vectors": 36,
+      "count_vector_accuracy": 0.9473684210526315,
+      "difference_images": 0,
+      "rejudge_checks": 38
+    }
+  },
+  "cases": [
+    {
+      "model": "baseline3",
+      "image_id": "A007.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A013.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A034.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A035.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A046.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A047.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A051.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A138.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A142.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A152.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A155.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A157.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A169.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A179.jpg",
+      "status": "REVIEW",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "A205.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "B17.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "B28.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "B32.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "C11.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "C20.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "C27.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "D05.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "D19.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "D28.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "D47.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "E14.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "E21.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "E24.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "F11.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "G09.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "H003.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "H025.jpg",
+      "status": "REVIEW",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "H071.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "H126.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "H045.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "H053.jpg",
+      "status": "REVIEW",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "H083.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "baseline3",
+      "image_id": "H092.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A007.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A013.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A034.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A035.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A046.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A047.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A051.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A138.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A142.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A152.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A155.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A157.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A169.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A179.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "A205.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "B17.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "B28.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "B32.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "C11.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "C20.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "C27.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "D05.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "D19.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "D28.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "D47.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "E14.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "E21.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "E24.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "F11.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "G09.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "H003.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "H025.jpg",
+      "status": "REVIEW",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "H071.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "H126.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "H045.jpg",
+      "status": "PASS",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "H053.jpg",
+      "status": "REVIEW",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "H083.jpg",
+      "status": "FAIL",
+      "differences": []
+    },
+    {
+      "model": "final",
+      "image_id": "H092.jpg",
+      "status": "FAIL",
+      "differences": []
+    }
+  ],
+  "camera": "NOT_RUN",
+  "metric_scope": "All 38 inputs, including REVIEW; existing evaluator decided-subset rates are separate."
+}

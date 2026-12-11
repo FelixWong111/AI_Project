@@ -1,0 +1,49 @@
+{
+  "python": "3.11.14 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 18:30:03) [MSC v.1929 64 bit (AMD64)]",
+  "torch": "2.7.1+cu126",
+  "torchvision": "0.22.1+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_bytes": 8585216000,
+  "pretrained": "models/release/baseline2/resnet18-f37072fd.pth",
+  "pretrained_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "torchvision_weights": "IMAGENET1K_V1",
+  "pretrained_tensor_verified": true,
+  "identical_seed_decoder_verified": true,
+  "pilot_parameters": 488052,
+  "train": 127,
+  "val": 20,
+  "protocol_sha256": "c39e280c1eb2adc5ab67c08e7ea3b7bea837ccb314b0898994ad69832d465d6b",
+  "ablations": [
+    {
+      "groups": 4,
+      "scenes": 29,
+      "classes": {
+        "legal_washer": 16,
+        "legal_thick_screw": 3,
+        "legal_thin_screw": 4,
+        "legal_long_screw": 2,
+        "id0_washer": 14,
+        "id0_screw": 1
+      }
+    },
+    {
+      "groups": 4,
+      "scenes": 29,
+      "classes": {
+        "legal_long_screw": 2,
+        "legal_washer": 16,
+        "legal_thick_screw": 3,
+        "legal_thin_screw": 4,
+        "id0_washer": 14,
+        "id0_screw": 1
+      }
+    }
+  ],
+  "validation_split_hashes": {
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_audit.md": "02a562406a4722f430610f9a731da2816aac7e1cb0c8b203db2bab2158d72dc0",
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_summary.json": "518f93cb8c0dfd27be15a5119b7d61ec747dcb3bbcf443643c35cc084afbb695",
+    "data/stage3/unet/dataset_v002/splits/split_v002/train.csv": "a09e562f834dde4135e1eeab4e9b781fe0c3294721ef503126b3c1fa5df38dd2",
+    "data/stage3/unet/dataset_v002/splits/split_v002/val.csv": "3d1e1f9bba868645051a7bc60acc02b6e8dd10a0e9ce7d2917507cf1f2745591"
+  }
+}

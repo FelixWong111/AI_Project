@@ -1,0 +1,841 @@
+[
+  {
+    "instance_id": "D45.jpg#1",
+    "family": "id0_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 1385.5029106722359,
+      "thread_major_diameter": 133.35421608156202
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 1524.3262261709424,
+        "thread_major_diameter": 158.74692602869345
+      },
+      "axis": [
+        -0.14794541113367574,
+        0.9889955284653654
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.08917197452229308,
+      "length_endpoints": [
+        [
+          2104.624618385286,
+          1550.91304145583
+        ],
+        [
+          1879.1075481525813,
+          3058.4648630613774
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": 138.8233154987065,
+      "thread_major_diameter": 25.392709947131436
+    },
+    "shaft_axis_error_degrees": 0.09212869916404436,
+    "shoulder_error_px": 129.34001523281592,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "D45.jpg#2",
+    "family": "id0_washer",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "outer_diameter": 399.22427368164057,
+      "inner_diameter": 177.72370910644526
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "outer_diameter": 407.7611389160158,
+        "inner_diameter": 176.85363769531253
+      },
+      "axis": null,
+      "ellipse_rms": [
+        0.008135154511098742,
+        0.01511402192470081
+      ],
+      "diameter_spread": null,
+      "length_endpoints": null
+    },
+    "signed_errors": {
+      "outer_diameter": 8.536865234375227,
+      "inner_diameter": -0.8700714111327272
+    },
+    "shaft_axis_error_degrees": null,
+    "shoulder_error_px": null,
+    "washer_metal_iou": 0.9360034300521033
+  },
+  {
+    "instance_id": "D45.jpg#4",
+    "family": "legal_thin_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 342.3146954333259,
+      "thread_major_diameter": 134.73301003117484
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 321.7339098020356,
+        "thread_major_diameter": 135.6905412315741
+      },
+      "axis": [
+        0.10075851843922821,
+        0.9949109110678865
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.03703703703703721,
+      "length_endpoints": [
+        [
+          1258.2427099519703,
+          2304.0257373094273
+        ],
+        [
+          1225.825277868657,
+          1983.929159986851
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": -20.58078563129027,
+      "thread_major_diameter": 0.9575312003992451
+    },
+    "shaft_axis_error_degrees": 0.19648111474310717,
+    "shoulder_error_px": 21.30524668382973,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "D45.jpg#5",
+    "family": "legal_thick_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 284.25052009332774,
+      "thread_major_diameter": 167.76725924926762
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 297.0802705718861,
+        "thread_major_diameter": 172.3263958215924
+      },
+      "axis": [
+        -0.06151848740594418,
+        0.9981059441298228
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.029069767441860527,
+      "length_endpoints": [
+        [
+          571.7731211807336,
+          1596.5960787338315
+        ],
+        [
+          590.0490500644647,
+          1300.078494792336
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": 12.829750478558367,
+      "thread_major_diameter": 4.559136572324775
+    },
+    "shaft_axis_error_degrees": 1.9547924577520184,
+    "shoulder_error_px": 9.421146282919683,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "E03.jpg#2",
+    "family": "legal_thin_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 279.5401684214092,
+      "thread_major_diameter": 130.59887428747254
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 267.8286756900228,
+        "thread_major_diameter": 130.1024699175917
+      },
+      "axis": [
+        0.12990731571601427,
+        0.9915261415229856
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.031007751937984655,
+      "length_endpoints": [
+        [
+          1717.2100773646935,
+          1057.1114237921286
+        ],
+        [
+          1682.4171730340277,
+          791.5522903959892
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": -11.711492731386386,
+      "thread_major_diameter": -0.49640436988084957
+    },
+    "shaft_axis_error_degrees": 1.5104471121214507,
+    "shoulder_error_px": 12.322350715393885,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "E03.jpg#3",
+    "family": "legal_thick_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 283.3332827507813,
+      "thread_major_diameter": 159.38405916467565
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 298.7944450673109,
+        "thread_major_diameter": 164.14908572647013
+      },
+      "axis": [
+        0.33666202845287463,
+        0.9416255511603302
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.03616143012936396,
+      "length_endpoints": [
+        [
+          1125.8421485924866,
+          1817.4865682936643
+        ],
+        [
+          1025.2494046256747,
+          1536.1340842735126
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": 15.461162316529624,
+      "thread_major_diameter": 4.765026561794485
+    },
+    "shaft_axis_error_degrees": 1.0142368294454989,
+    "shoulder_error_px": 13.365604682239175,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "E03.jpg#4",
+    "family": "legal_long_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 840.3803743311773,
+      "thread_major_diameter": 126.78746099878265
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        3
+      ],
+      "dimensions": {
+        "underhead_length": 858.8086460406811,
+        "thread_major_diameter": 132.21642511144108
+      },
+      "axis": [
+        -0.8765648486204903,
+        0.48128376885465085
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.06821562035884475,
+      "length_endpoints": [
+        [
+          308.98910835609706,
+          2770.6262160251504
+        ],
+        [
+          1061.790579166715,
+          2357.2955541337315
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": 18.428271709503747,
+      "thread_major_diameter": 5.428964112658434
+    },
+    "shaft_axis_error_degrees": 0.011084443671253405,
+    "shoulder_error_px": 10.487796525616234,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "E03.jpg#5",
+    "family": "id0_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 1340.34087516653,
+      "thread_major_diameter": 126.7121782181348
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 1460.507161268499,
+        "thread_major_diameter": 142.7291444220271
+      },
+      "axis": [
+        -0.9878851342588146,
+        0.15518685997997222
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.08510638297872349,
+      "length_endpoints": [
+        [
+          2478.6545938399954,
+          2761.0696645349585
+        ],
+        [
+          1035.8412807443037,
+          2987.7211848704796
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": 120.16628610196904,
+      "thread_major_diameter": 16.01696620389231
+    },
+    "shaft_axis_error_degrees": 0.5019643527653948,
+    "shoulder_error_px": 107.65417464057631,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "E03.jpg#6",
+    "family": "legal_washer",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "outer_diameter": 483.295715332031,
+      "inner_diameter": 173.90417480468778
+    },
+    "prediction_geometry": {
+      "status": "UNMEASURABLE",
+      "reason": "MANUAL_CONTOUR_GEOMETRY_UNRELIABLE",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "outer_diameter": 489.9874267578126,
+        "inner_diameter": 188.1871337890624
+      },
+      "axis": null,
+      "ellipse_rms": [
+        0.009228008870702907,
+        0.035314895956215495
+      ],
+      "diameter_spread": null,
+      "length_endpoints": null
+    },
+    "signed_errors": {
+      "outer_diameter": 6.691711425781591,
+      "inner_diameter": 14.282958984374602
+    },
+    "shaft_axis_error_degrees": null,
+    "shoulder_error_px": null,
+    "washer_metal_iou": 0.9497074086342056
+  },
+  {
+    "instance_id": "E22.jpg#1",
+    "family": "legal_thin_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 333.0097261820167,
+      "thread_major_diameter": 133.9841049942259
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 320.4088692605399,
+        "thread_major_diameter": 132.52448822698727
+      },
+      "axis": [
+        -0.999870155778333,
+        0.01611432852501786
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.04658823719846264,
+      "length_endpoints": [
+        [
+          575.0278510306259,
+          2408.6796000566396
+        ],
+        [
+          895.3951170509215,
+          2403.516426275046
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": -12.600856921476804,
+      "thread_major_diameter": -1.4596167672386287
+    },
+    "shaft_axis_error_degrees": 0.9301205803942427,
+    "shoulder_error_px": 13.914351164145817,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "E22.jpg#2",
+    "family": "legal_thick_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 323.11918292945154,
+      "thread_major_diameter": 176.34997583251737
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 326.0593268184107,
+        "thread_major_diameter": 178.18261352642324
+      },
+      "axis": [
+        -0.9204040548865337,
+        0.39096850991918364
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.036628211328521065,
+      "length_endpoints": [
+        [
+          1027.8384852087283,
+          3154.411499430382
+        ],
+        [
+          1327.944811745967,
+          3026.9325702789356
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": 2.940143888959142,
+      "thread_major_diameter": 1.8326376939058662
+    },
+    "shaft_axis_error_degrees": 1.0933704811291745,
+    "shoulder_error_px": 1.397749951382741,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "E22.jpg#3",
+    "family": "legal_long_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 836.4448881564911,
+      "thread_major_diameter": 129.53341371431253
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 845.390457628532,
+        "thread_major_diameter": 135.61378977420563
+      },
+      "axis": [
+        -0.9954739870095245,
+        -0.09503442106605771
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.05925925925925954,
+      "length_endpoints": [
+        [
+          2611.284276845315,
+          2507.2232089364306
+        ],
+        [
+          1769.7200674100338,
+          2426.8820162209336
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": 8.945569472040916,
+      "thread_major_diameter": 6.080376059893098
+    },
+    "shaft_axis_error_degrees": 0.6937916974613226,
+    "shoulder_error_px": 4.851572610029707,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "E22.jpg#4",
+    "family": "id0_washer",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "outer_diameter": 389.359100341797,
+      "inner_diameter": 170.54226684570307
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "outer_diameter": 390.2345275878903,
+        "inner_diameter": 175.00382995605457
+      },
+      "axis": null,
+      "ellipse_rms": [
+        0.007921173087068441,
+        0.014485231112327768
+      ],
+      "diameter_spread": null,
+      "length_endpoints": null
+    },
+    "signed_errors": {
+      "outer_diameter": 0.8754272460932953,
+      "inner_diameter": 4.461563110351506
+    },
+    "shaft_axis_error_degrees": null,
+    "shoulder_error_px": null,
+    "washer_metal_iou": 0.9640234419256162
+  },
+  {
+    "instance_id": "E22.jpg#6",
+    "family": "legal_washer",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "outer_diameter": 507.6650085449221,
+      "inner_diameter": 174.90620422363298
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "outer_diameter": 512.5955200195315,
+        "inner_diameter": 182.57363891601565
+      },
+      "axis": null,
+      "ellipse_rms": [
+        0.008031304609344604,
+        0.01950427597314694
+      ],
+      "diameter_spread": null,
+      "length_endpoints": null
+    },
+    "signed_errors": {
+      "outer_diameter": 4.930511474609375,
+      "inner_diameter": 7.66743469238267
+    },
+    "shaft_axis_error_degrees": null,
+    "shoulder_error_px": null,
+    "washer_metal_iou": 0.9593291025503371
+  },
+  {
+    "instance_id": "E42.jpg#2",
+    "family": "id0_washer",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "outer_diameter": 400.9284667968752,
+      "inner_diameter": 187.99638366699202
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "outer_diameter": 404.0731811523438,
+        "inner_diameter": 183.2043914794921
+      },
+      "axis": null,
+      "ellipse_rms": [
+        0.012194057842547285,
+        0.01393643676278857
+      ],
+      "diameter_spread": null,
+      "length_endpoints": null
+    },
+    "signed_errors": {
+      "outer_diameter": 3.1447143554685795,
+      "inner_diameter": -4.791992187499915
+    },
+    "shaft_axis_error_degrees": null,
+    "shoulder_error_px": null,
+    "washer_metal_iou": 0.9432678130278974
+  },
+  {
+    "instance_id": "E42.jpg#3",
+    "family": "legal_washer",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "outer_diameter": 511.10745239257795,
+      "inner_diameter": 179.79141235351557
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "outer_diameter": 514.094482421875,
+        "inner_diameter": 185.96739196777352
+      },
+      "axis": null,
+      "ellipse_rms": [
+        0.006469987288680001,
+        0.01589411679977382
+      ],
+      "diameter_spread": null,
+      "length_endpoints": null
+    },
+    "signed_errors": {
+      "outer_diameter": 2.9870300292970455,
+      "inner_diameter": 6.175979614257955
+    },
+    "shaft_axis_error_degrees": null,
+    "shoulder_error_px": null,
+    "washer_metal_iou": 0.9706923868026794
+  },
+  {
+    "instance_id": "E42.jpg#4",
+    "family": "legal_thin_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 346.97103136625407,
+      "thread_major_diameter": 136.4345670328706
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 364.88498680995315,
+        "thread_major_diameter": 138.6899299047157
+      },
+      "axis": [
+        -0.09962176522317549,
+        0.9950253785174621
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.04177057035386928,
+      "length_endpoints": [
+        [
+          2413.638402995428,
+          3013.37026743792
+        ],
+        [
+          2449.9888894848705,
+          2650.3004453220074
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": 17.91395544369908,
+      "thread_major_diameter": 2.255362871845108
+    },
+    "shaft_axis_error_degrees": 1.1431482987261883,
+    "shoulder_error_px": 18.443174822317687,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "E42.jpg#5",
+    "family": "id0_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 1359.245291330205,
+      "thread_major_diameter": 125.18073361725874
+    },
+    "prediction_geometry": {
+      "status": "UNMEASURABLE",
+      "reason": "FRAGMENTED_MASK",
+      "dimensions": {}
+    },
+    "signed_errors": {},
+    "shaft_axis_error_degrees": null,
+    "shoulder_error_px": null,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "E42.jpg#6",
+    "family": "legal_thick_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 334.20033375922844,
+      "thread_major_diameter": 160.67183070158327
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 369.3814102398329,
+        "thread_major_diameter": 166.37846795570968
+      },
+      "axis": [
+        -0.7164158057751414,
+        0.6976735577872756
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.042781049764890965,
+      "length_endpoints": [
+        [
+          2485.653457178344,
+          1492.6112488684585
+        ],
+        [
+          2221.022776523016,
+          1750.3188915309638
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": 35.181076480604474,
+      "thread_major_diameter": 5.706637254126406
+    },
+    "shaft_axis_error_degrees": 0.9757166696549773,
+    "shoulder_error_px": 31.726257022488745,
+    "washer_metal_iou": null
+  },
+  {
+    "instance_id": "E42.jpg#8",
+    "family": "legal_long_screw",
+    "reference_status": "MEASURED_CANDIDATE",
+    "expected_dimensions": {
+      "underhead_length": 814.1444749965725,
+      "thread_major_diameter": 130.6102689313602
+    },
+    "prediction_geometry": {
+      "status": "MEASURED_CANDIDATE",
+      "reason": "",
+      "components": [
+        1,
+        1
+      ],
+      "dimensions": {
+        "underhead_length": 811.1524624627798,
+        "thread_major_diameter": 137.69006879827495
+      },
+      "axis": [
+        0.15619930401049223,
+        0.9877255577470079
+      ],
+      "ellipse_rms": [
+        null,
+        null
+      ],
+      "diameter_spread": 0.058823529411764636,
+      "length_endpoints": [
+        [
+          921.5301857656483,
+          1726.6370309262625
+        ],
+        [
+          794.8287356825651,
+          925.4410125223544
+        ]
+      ]
+    },
+    "signed_errors": {
+      "underhead_length": -2.9920125337927175,
+      "thread_major_diameter": 7.079799866914755
+    },
+    "shaft_axis_error_degrees": 0.01992011983867114,
+    "shoulder_error_px": 2.886472806177311,
+    "washer_metal_iou": null
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "train": 127,
+  "val": 20,
+  "roi_masks": 147,
+  "accepted_instance_content_sha256": "be4eb8a715b55115aaf71b46f5d83ac89dc85fa95ec6d069d4407462908a5da9",
+  "frozen_split_hashes": {
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_audit.md": "02a562406a4722f430610f9a731da2816aac7e1cb0c8b203db2bab2158d72dc0",
+    "data/stage3/unet/dataset_v002/splits/split_v002/split_summary.json": "518f93cb8c0dfd27be15a5119b7d61ec747dcb3bbcf443643c35cc084afbb695",
+    "data/stage3/unet/dataset_v002/splits/split_v002/train.csv": "a09e562f834dde4135e1eeab4e9b781fe0c3294721ef503126b3c1fa5df38dd2",
+    "data/stage3/unet/dataset_v002/splits/split_v002/val.csv": "3d1e1f9bba868645051a7bc60acc02b6e8dd10a0e9ce7d2917507cf1f2745591"
+  },
+  "quarantine": "H100.jpg#1",
+  "boundary_approvals": 11,
+  "historical_pilot_hashes_verified": true,
+  "production_registry_artifacts_verified": 19,
+  "unchanged_vs_head": [
+    "app.py",
+    "predict.py",
+    "config/p07.json",
+    "config/model_registry.json"
+  ],
+  "best_checkpoints": {
+    "outputs/stage3/unet/runs/v002_data_ablation/subset_1/seed_123/best.pt": "b6832eafaa84cbd942854e13c27ba88d550da906f94ce7d730c81bff463b093f",
+    "outputs/stage3/unet/runs/v002_data_ablation/subset_1/seed_3407/best.pt": "579038b86fb002c228a278b9dbfd1679fb7b220b02764e181b537efc811793e0",
+    "outputs/stage3/unet/runs/v002_data_ablation/subset_1/seed_42/best.pt": "83b18499daf673ebf19c375417dbb6c271f8e311bdf2207b2a760aba58e0bf22",
+    "outputs/stage3/unet/runs/v002_data_ablation/subset_2/seed_123/best.pt": "89ecf0c384c271528bb081070d8196b69ac699a5e3e8ff8afb25ac1c61290e80",
+    "outputs/stage3/unet/runs/v002_data_ablation/subset_2/seed_3407/best.pt": "462b40c236bbe15a836be2282a353d922da586762276596c2efc414694f94054",
+    "outputs/stage3/unet/runs/v002_data_ablation/subset_2/seed_42/best.pt": "c6f7601f66a6816bb0853f9e90916105e13614544a692d39f9f58ca895e8f71a",
+    "outputs/stage3/unet/runs/v002_light_unet/seed_123/best.pt": "e225a1ba3c5799eed8c5dc92019fdded2514e70934cdb20e562d3d8a5667879f",
+    "outputs/stage3/unet/runs/v002_light_unet/seed_3407/best.pt": "a5e3c31bd6cc55e1621755681649d95e0f75fc67c9d64a67cf2572dccf618a83",
+    "outputs/stage3/unet/runs/v002_light_unet/seed_42/best.pt": "08eb51ec6ebb77545e832baed4aa0bc147fe20b857273a64e33594292690bfa3",
+    "outputs/stage3/unet/runs/v002_resnet18_random/seed_123/best.pt": "37333b31f0a449d8c26572f1f610ff7ddc7387b88c711b7d8f6f28bd9aab61ae",
+    "outputs/stage3/unet/runs/v002_resnet18_random/seed_3407/best.pt": "a3896778f43dd9807be245b437c3b23bf3eb6f84ed3ee18c45a1fec787b7333d",
+    "outputs/stage3/unet/runs/v002_resnet18_random/seed_42/best.pt": "d40bb7950352caf5dfe03321f15692e003f8dcc526c09df258b459c24718f191",
+    "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt": "961a7b5211e2f812437af57a0b08f024a65fda2e09c0b3c38b49080577c93520",
+    "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_3407/best.pt": "aae37ad0f5ee6fcea5486a8372e84d1da8d474dce4c74720bd7b7b39b80e7e91",
+    "outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_42/best.pt": "d189299a2b517fa3f51b776b499b6d04115fb02392ce97cac9d0983a17b1e56d",
+    "outputs/stage3/unet/runs/pilot_v001/best.pt": "b53c755a82d7644e4c801e63105267f5209c04694c4f03b108c159925aaf672b"
+  },
+  "software_tests": 333,
+  "software_seconds": 15.437,
+  "software_command": ".venv311/Scripts/python.exe -B -m unittest discover -s tests -v",
+  "stage2_test": "NOT_RUN",
+  "stage3_reserved": "NOT_ACCESSED",
+  "independent_unet_test": "NOT_AVAILABLE"
+}

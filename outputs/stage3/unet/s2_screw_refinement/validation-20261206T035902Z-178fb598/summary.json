@@ -1,0 +1,466 @@
+{
+  "modes": {
+    "S0": {
+      "metrics": {
+        "input_cases": 80,
+        "ground_truth_eligible": 80,
+        "completed_eligible": 65,
+        "correct": 63,
+        "wrong_on_completed": 2,
+        "unresolved_eligible": 15,
+        "all_input_correct_fraction": 0.7875,
+        "all_eligible_correct_fraction": 0.7875,
+        "completed_accuracy": 0.9692307692307692,
+        "completed_balanced_accuracy": 0.96,
+        "prediction_coverage": 0.8125,
+        "eligible_coverage": 0.8125,
+        "status_counts": {
+          "REVIEW": 15,
+          "PASS": 23,
+          "FAIL": 42
+        },
+        "confusion_matrix": {
+          "positive_class": "FAIL",
+          "tp": 40,
+          "fp": 2,
+          "fn": 0,
+          "tn": 23,
+          "rows_truth_PASS_FAIL": [
+            [
+              23,
+              2
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        },
+        "fail": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1": 0.975609756097561,
+          "support_all": 40,
+          "support_scored": 40,
+          "recall_all_eligible": 1.0
+        },
+        "passed": {
+          "precision": 1.0,
+          "recall": 0.92,
+          "f1": 0.9583333333333334,
+          "support_all": 40,
+          "support_scored": 25,
+          "recall_all_eligible": 0.575
+        },
+        "false_pass": {
+          "count": 0,
+          "rate": 0.0,
+          "denominator": 40,
+          "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+        },
+        "false_fail": {
+          "count": 2,
+          "rate": 0.05,
+          "denominator": 40,
+          "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+        },
+        "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+      },
+      "id0": {
+        "support": 25,
+        "tp": 25,
+        "fp": 5,
+        "fn": 0,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "count_mae": 0.0625
+      },
+      "triggers": {},
+      "latency": {
+        "yolo_ms": {
+          "median_ms": 34.020549996057525,
+          "p95_ms": 73.17219496471807
+        },
+        "shared_reference_ms": {
+          "median_ms": 444.57449999754317,
+          "p95_ms": 1074.7688899951754
+        },
+        "variant_ms": {
+          "median_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "roi_crop_ms": {
+          "median_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "unet_forward_ms": {
+          "median_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "mask_postprocess_ms": {
+          "median_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "size_verification_ms": {
+          "median_ms": 258.88234993908554,
+          "p95_ms": 658.6977199563988
+        },
+        "local_foreground_ms": {
+          "median_ms": 81.78350000525825,
+          "p95_ms": 164.33675495791246
+        },
+        "global_residual_ms": {
+          "median_ms": 97.54575000260957,
+          "p95_ms": 215.60628503502812
+        },
+        "total_ms": {
+          "median_ms": 480.30950003885664,
+          "p95_ms": 1144.9827649630606
+        }
+      }
+    },
+    "S1": {
+      "metrics": {
+        "input_cases": 80,
+        "ground_truth_eligible": 80,
+        "completed_eligible": 62,
+        "correct": 54,
+        "wrong_on_completed": 8,
+        "unresolved_eligible": 18,
+        "all_input_correct_fraction": 0.675,
+        "all_eligible_correct_fraction": 0.675,
+        "completed_accuracy": 0.8709677419354839,
+        "completed_balanced_accuracy": 0.8181818181818181,
+        "prediction_coverage": 0.775,
+        "eligible_coverage": 0.775,
+        "status_counts": {
+          "REVIEW": 18,
+          "FAIL": 48,
+          "PASS": 14
+        },
+        "confusion_matrix": {
+          "positive_class": "FAIL",
+          "tp": 40,
+          "fp": 8,
+          "fn": 0,
+          "tn": 14,
+          "rows_truth_PASS_FAIL": [
+            [
+              14,
+              8
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        },
+        "fail": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "support_all": 40,
+          "support_scored": 40,
+          "recall_all_eligible": 1.0
+        },
+        "passed": {
+          "precision": 1.0,
+          "recall": 0.6363636363636364,
+          "f1": 0.7777777777777778,
+          "support_all": 40,
+          "support_scored": 22,
+          "recall_all_eligible": 0.35
+        },
+        "false_pass": {
+          "count": 0,
+          "rate": 0.0,
+          "denominator": 40,
+          "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+        },
+        "false_fail": {
+          "count": 8,
+          "rate": 0.2,
+          "denominator": 40,
+          "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+        },
+        "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+      },
+      "id0": {
+        "support": 25,
+        "tp": 25,
+        "fp": 14,
+        "fn": 0,
+        "precision": 0.6410256410256411,
+        "recall": 1.0,
+        "f1": 0.78125,
+        "count_mae": 0.175
+      },
+      "triggers": {
+        "screw_size_applied": 221,
+        "screw_size_fallback": 6,
+        "fallback/screw/size/OUTER_CONTOUR_OUTSIDE_DETECTION": 5,
+        "fallback/screw/size/Less than 60 unambiguous shaft cross-sections": 1
+      },
+      "latency": {
+        "yolo_ms": {
+          "median_ms": 34.020549996057525,
+          "p95_ms": 73.17219496471807
+        },
+        "shared_reference_ms": {
+          "median_ms": 444.57449999754317,
+          "p95_ms": 1074.7688899951754
+        },
+        "variant_ms": {
+          "median_ms": 167.47935002786107,
+          "p95_ms": 336.9100949756102
+        },
+        "roi_crop_ms": {
+          "median_ms": 63.15299999550916,
+          "p95_ms": 121.44032000796868
+        },
+        "unet_forward_ms": {
+          "median_ms": 16.40824999776669,
+          "p95_ms": 30.944264968275075
+        },
+        "mask_postprocess_ms": {
+          "median_ms": 3.4445999772287905,
+          "p95_ms": 10.172894978313707
+        },
+        "size_verification_ms": {
+          "median_ms": 299.43209991324693,
+          "p95_ms": 756.4777248713652
+        },
+        "local_foreground_ms": {
+          "median_ms": 81.78350000525825,
+          "p95_ms": 164.33675495791246
+        },
+        "global_residual_ms": {
+          "median_ms": 97.54575000260957,
+          "p95_ms": 215.60628503502812
+        },
+        "total_ms": {
+          "median_ms": 703.1421999854501,
+          "p95_ms": 1441.512429987779
+        }
+      }
+    },
+    "S2": {
+      "metrics": {
+        "input_cases": 80,
+        "ground_truth_eligible": 80,
+        "completed_eligible": 60,
+        "correct": 55,
+        "wrong_on_completed": 5,
+        "unresolved_eligible": 20,
+        "all_input_correct_fraction": 0.6875,
+        "all_eligible_correct_fraction": 0.6875,
+        "completed_accuracy": 0.9166666666666666,
+        "completed_balanced_accuracy": 0.875,
+        "prediction_coverage": 0.75,
+        "eligible_coverage": 0.75,
+        "status_counts": {
+          "REVIEW": 20,
+          "PASS": 15,
+          "FAIL": 45
+        },
+        "confusion_matrix": {
+          "positive_class": "FAIL",
+          "tp": 40,
+          "fp": 5,
+          "fn": 0,
+          "tn": 15,
+          "rows_truth_PASS_FAIL": [
+            [
+              15,
+              5
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        },
+        "fail": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1": 0.9411764705882353,
+          "support_all": 40,
+          "support_scored": 40,
+          "recall_all_eligible": 1.0
+        },
+        "passed": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "support_all": 40,
+          "support_scored": 20,
+          "recall_all_eligible": 0.375
+        },
+        "false_pass": {
+          "count": 0,
+          "rate": 0.0,
+          "denominator": 40,
+          "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+        },
+        "false_fail": {
+          "count": 5,
+          "rate": 0.125,
+          "denominator": 40,
+          "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+        },
+        "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+      },
+      "id0": {
+        "support": 25,
+        "tp": 25,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.7575757575757576,
+        "recall": 1.0,
+        "f1": 0.8620689655172413,
+        "count_mae": 0.1
+      },
+      "triggers": {
+        "screw_size_applied": 177,
+        "screw_size_unmeasurable": 50
+      },
+      "latency": {
+        "yolo_ms": {
+          "median_ms": 34.020549996057525,
+          "p95_ms": 73.17219496471807
+        },
+        "shared_reference_ms": {
+          "median_ms": 444.57449999754317,
+          "p95_ms": 1074.7688899951754
+        },
+        "variant_ms": {
+          "median_ms": 269.2226000071969,
+          "p95_ms": 1022.0837200118694
+        },
+        "roi_crop_ms": {
+          "median_ms": 56.50645002606325,
+          "p95_ms": 126.08834497223141
+        },
+        "unet_forward_ms": {
+          "median_ms": 14.822550001554191,
+          "p95_ms": 41.86764999467413
+        },
+        "mask_postprocess_ms": {
+          "median_ms": 3.2406499958597124,
+          "p95_ms": 10.719654968124813
+        },
+        "size_verification_ms": {
+          "median_ms": 458.14710002741776,
+          "p95_ms": 1465.405785216717
+        },
+        "local_foreground_ms": {
+          "median_ms": 81.78350000525825,
+          "p95_ms": 164.33675495791246
+        },
+        "global_residual_ms": {
+          "median_ms": 97.54575000260957,
+          "p95_ms": 215.60628503502812
+        },
+        "total_ms": {
+          "median_ms": 889.134449971607,
+          "p95_ms": 2106.5605449461145
+        }
+      }
+    }
+  },
+  "quality": {
+    "S0": {
+      "eligible": 227,
+      "measured": 213
+    },
+    "S1": {
+      "eligible": 227,
+      "measured": 222,
+      "direct_applied": 221
+    },
+    "S2": {
+      "eligible": 227,
+      "measured": 177,
+      "FROZEN_AND_REFINED_GEOMETRY_CONFLICT": 3,
+      "SHOULDER_IMAGE_EDGE_UNSUPPORTED": 15,
+      "SHOULDER_EDGE_TRANSITION_AMBIGUOUS": 3,
+      "TWO_SIDED_THREAD_SUPPORT_INCOMPLETE": 18,
+      "S2_SEED_OUTER_CONTOUR_OUTSIDE_DETECTION": 5,
+      "TIP_IMAGE_EDGE_UNSUPPORTED": 5,
+      "S2_SEED_Less than 60 unambiguous shaft cross-sections": 1
+    }
+  },
+  "historical_parity": {
+    "S0": true,
+    "S1": true
+  },
+  "geometry": {
+    "underhead_length": {
+      "S0": {
+        "available": {
+          "n": 6,
+          "mae_px": 14.789270401651995
+        },
+        "common": {
+          "n": 4,
+          "mae_px": 5.227585430820184
+        }
+      },
+      "S1": {
+        "available": {
+          "n": 9,
+          "mae_px": 7.210057464725019
+        },
+        "common": {
+          "n": 4,
+          "mae_px": 9.029778781627854
+        }
+      },
+      "S2": {
+        "available": {
+          "n": 4,
+          "mae_px": 6.508142343532796
+        },
+        "common": {
+          "n": 4,
+          "mae_px": 6.508142343532796
+        }
+      }
+    },
+    "thread_major_diameter": {
+      "S0": {
+        "available": {
+          "n": 6,
+          "mae_px": 3.720953917218987
+        },
+        "common": {
+          "n": 4,
+          "mae_px": 3.126459165855067
+        }
+      },
+      "S1": {
+        "available": {
+          "n": 9,
+          "mae_px": 7.336589285072732
+        },
+        "common": {
+          "n": 4,
+          "mae_px": 3.2983176774362093
+        }
+      },
+      "S2": {
+        "available": {
+          "n": 4,
+          "mae_px": 3.6940738309635037
+        },
+        "common": {
+          "n": 4,
+          "mae_px": 3.6940738309635037
+        }
+      }
+    }
+  },
+  "reserved": "NOT_ACCESSED",
+  "physical_mae": "NOT_AVAILABLE"
+}

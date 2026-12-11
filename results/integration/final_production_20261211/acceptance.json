@@ -1,0 +1,42 @@
+{
+  "software_tests_passed": 102,
+  "initial_test_harness_error": "GBK read of UTF-8 diagnostics fixed; failing test rerun successfully",
+  "tests": {
+    "registry": 3,
+    "p07": 23,
+    "work_orders": 5,
+    "final_adapter_including_real_runtime": 8,
+    "p07_contract_integration": 9,
+    "geometry_repair": 7,
+    "size_integration": 16,
+    "p06_inference": 19,
+    "p05_bridge": 8,
+    "gui_headless": 4
+  },
+  "custom_order_cli": {
+    "baseline3": {
+      "same_observations": true,
+      "default_status": "REVIEW",
+      "custom_status": "FAIL"
+    },
+    "final": {
+      "same_observations": true,
+      "default_status": "PASS",
+      "custom_status": "FAIL"
+    }
+  },
+  "baseline_registry_entries_unchanged": true,
+  "csv_contract": "PASS",
+  "four_real_models_loaded": true,
+  "real_final_worker_vs_cli": "PASS",
+  "real_camera": "NOT_RUN",
+  "calibration": "NOT_VERIFIED",
+  "profiler_followup": [
+    "Initial GUI load synchronous; later switches use worker pool and clear old predictions.",
+    "Latest-frame capture and single-flight inference; no queued inference jobs.",
+    "One detector/U-Net per backend; explicit selection/reload loads anew.",
+    "Inspect 192/256 ROI forward and CPU/GPU mask transfer.",
+    "Qualified recovery reruns geometry/foreground. Research cache-equivalence replay disabled, algorithm unchanged.",
+    "Worker/CLI CUDA-synchronized processing excludes capture/decode/render; Journal separately records frame-to-display."
+  ]
+}

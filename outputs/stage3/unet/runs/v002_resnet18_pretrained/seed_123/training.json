@@ -1,0 +1,43 @@
+{
+  "config": {
+    "side": 192,
+    "padding": 0.18,
+    "base": 16,
+    "batch_size": 8,
+    "epochs": 50,
+    "min_epochs": 25,
+    "patience": 14,
+    "learning_rate": 0.002,
+    "schedule": "cosine",
+    "threshold": 0.5,
+    "isolated_training_rng": true,
+    "checkpoint_selection": "Validation ROI-grid mean Dice over valid instance channels; earliest within 1e-5",
+    "candidate_selection": "Mean across seeds on Frozen YOLO ROI: shaft boundary quality, precision-recall, washer retention and paired geometry; speed and stability break close tradeoffs",
+    "encoder": "resnet18",
+    "encoder_weights": "models/release/baseline2/resnet18-f37072fd.pth",
+    "seed": 123
+  },
+  "provenance": {
+    "data/stage3/unet/dataset_v002/splits/split_v002/train.csv": "a09e562f834dde4135e1eeab4e9b781fe0c3294721ef503126b3c1fa5df38dd2",
+    "data/stage3/unet/dataset_v002/splits/split_v002/val.csv": "3d1e1f9bba868645051a7bc60acc02b6e8dd10a0e9ce7d2917507cf1f2745591",
+    "data/stage3/unet/dataset_v002/accepted/instances.json": "0c360667dbce3beeaa1918ed55b2469990521237ed0b5f08b1ed1fab4298a281",
+    "outputs/stage3/unet/runs/v002_comparison/configs/C_123.json": "761f633ee595a0a5ca2195233c1d2878524e5a669863cb5671c0f8486d7f1742",
+    "models/release/baseline2/resnet18-f37072fd.pth": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  },
+  "epochs": 50,
+  "best_epoch": 49,
+  "best_val_macro_dice": 0.9798935249447822,
+  "seconds": 35.088476400007494,
+  "peak_gpu_bytes": 548664320,
+  "parameters": 3631940,
+  "trainable_parameters": 3631940,
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "training_images": 55,
+  "validation_images": 4,
+  "validation_scope": "internal scene-level development",
+  "best_sha256": "961a7b5211e2f812437af57a0b08f024a65fda2e09c0b3c38b49080577c93520",
+  "last_sha256": "6db3130e051cf2099474494c8701f33e278923ecbe5c0482443e293f4ce15a73"
+}

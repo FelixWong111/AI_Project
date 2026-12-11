@@ -1,0 +1,189 @@
+{
+  "model_id": "baseline3",
+  "capability": "object_level",
+  "input_cases": 80,
+  "input_scenes": 80,
+  "scored_image_cases": 62,
+  "scored_scenes": 62,
+  "prediction_status_counts": {
+    "REVIEW": 18,
+    "FAIL": 48,
+    "PASS": 14
+  },
+  "image_level": {
+    "positive_class": "FAIL",
+    "tp": 40,
+    "fp": 8,
+    "fn": 0,
+    "tn": 14,
+    "fail_support": 40,
+    "pass_support": 22,
+    "precision": 0.8333333333333334,
+    "recall": 1.0,
+    "f1": 0.9090909090909091,
+    "false_pass": 0,
+    "false_fail": 8
+  },
+  "object_classes": {
+    "0": {
+      "name": "non_catalogue",
+      "support": 25,
+      "tp": 25,
+      "fp": 14,
+      "fn": 0,
+      "ignored_predictions": 0,
+      "precision": 0.6410256410256411,
+      "recall": 1.0,
+      "f1": 0.78125,
+      "count_mae": 0.22580645161290322,
+      "count_image_support": 62
+    },
+    "1": {
+      "name": "long_screw",
+      "support": 54,
+      "tp": 47,
+      "fp": 0,
+      "fn": 7,
+      "ignored_predictions": 0,
+      "precision": 1.0,
+      "recall": 0.8703703703703703,
+      "f1": 0.9306930693069307,
+      "count_mae": 0.11290322580645161,
+      "count_image_support": 62
+    },
+    "2": {
+      "name": "thick_screw",
+      "support": 59,
+      "tp": 53,
+      "fp": 0,
+      "fn": 6,
+      "ignored_predictions": 0,
+      "precision": 1.0,
+      "recall": 0.8983050847457628,
+      "f1": 0.9464285714285714,
+      "count_mae": 0.0967741935483871,
+      "count_image_support": 62
+    },
+    "3": {
+      "name": "thin_screw",
+      "support": 60,
+      "tp": 59,
+      "fp": 5,
+      "fn": 1,
+      "ignored_predictions": 0,
+      "precision": 0.921875,
+      "recall": 0.9833333333333333,
+      "f1": 0.9516129032258065,
+      "count_mae": 0.06451612903225806,
+      "count_image_support": 62
+    },
+    "4": {
+      "name": "hex_nut",
+      "support": 55,
+      "tp": 54,
+      "fp": 1,
+      "fn": 1,
+      "ignored_predictions": 0,
+      "precision": 0.9818181818181818,
+      "recall": 0.9818181818181818,
+      "f1": 0.9818181818181818,
+      "count_mae": 0.0,
+      "count_image_support": 62
+    },
+    "5": {
+      "name": "flat_washer",
+      "support": 56,
+      "tp": 56,
+      "fp": 0,
+      "fn": 0,
+      "ignored_predictions": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "count_mae": 0.0,
+      "count_image_support": 62
+    }
+  },
+  "count_vector_exact_rate": 0.7419354838709677,
+  "count_vector_support": 62,
+  "critical_errors": {
+    "count_difference_error_class_1": 7,
+    "class0_predictions_overlapping_valid_target": 14,
+    "count_difference_error_class_2": 6,
+    "count_difference_error_class_3": 4
+  },
+  "matching": "Same class, score descending, detection_id numeric ascending; highest IoU >= 0.50, object_id lexical tie-break. Unmatched predictions overlapping same-class ignored ground truth at IoU >= 0.50 are neutral.",
+  "exclusions": "REVIEW ground truth and images containing ignored objects are excluded from image and count metrics; REVIEW, ERROR, UNSUPPORTED_COUNTS predictions excluded. Object metrics retain judgeable non-ignored objects in images with ignored objects.",
+  "inputs": {
+    "ground_truth_images": "C:\\Users\\王以乐\\Desktop\\大三上\\ai\\Project\\datasets\\mechanical_components_v2\\public\\validation\\ground_truth_images.csv",
+    "ground_truth_objects": "C:\\Users\\王以乐\\Desktop\\大三上\\ai\\Project\\datasets\\mechanical_components_v2\\public\\validation\\ground_truth_objects.csv",
+    "expected_counts": "C:\\Users\\王以乐\\Desktop\\大三上\\ai\\Project\\datasets\\mechanical_components_v2\\configs\\expected_counts_validation.json",
+    "predictions_dir": "C:\\Users\\王以乐\\Desktop\\大三上\\ai\\Project\\outputs\\stage3\\unet\\s2_screw_refinement\\validation-20261206T035902Z-178fb598\\S1\\predictions"
+  },
+  "note": "Latency and independent test validity require separate evidence; zero-denominator metrics are null.",
+  "image_level_details": {
+    "input_cases": 80,
+    "ground_truth_eligible": 80,
+    "completed_eligible": 62,
+    "correct": 54,
+    "wrong_on_completed": 8,
+    "unresolved_eligible": 18,
+    "all_input_correct_fraction": 0.675,
+    "all_eligible_correct_fraction": 0.675,
+    "completed_accuracy": 0.8709677419354839,
+    "completed_balanced_accuracy": 0.8181818181818181,
+    "prediction_coverage": 0.775,
+    "eligible_coverage": 0.775,
+    "status_counts": {
+      "REVIEW": 18,
+      "FAIL": 48,
+      "PASS": 14
+    },
+    "confusion_matrix": {
+      "positive_class": "FAIL",
+      "tp": 40,
+      "fp": 8,
+      "fn": 0,
+      "tn": 14,
+      "rows_truth_PASS_FAIL": [
+        [
+          14,
+          8
+        ],
+        [
+          0,
+          40
+        ]
+      ]
+    },
+    "fail": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091,
+      "support_all": 40,
+      "support_scored": 40,
+      "recall_all_eligible": 1.0
+    },
+    "passed": {
+      "precision": 1.0,
+      "recall": 0.6363636363636364,
+      "f1": 0.7777777777777778,
+      "support_all": 40,
+      "support_scored": 22,
+      "recall_all_eligible": 0.35
+    },
+    "false_pass": {
+      "count": 0,
+      "rate": 0.0,
+      "denominator": 40,
+      "denominator_definition": "All eligible true FAIL cases, including unresolved predictions"
+    },
+    "false_fail": {
+      "count": 8,
+      "rate": 0.2,
+      "denominator": 40,
+      "denominator_definition": "All eligible true PASS cases, including unresolved predictions"
+    },
+    "note": "Completed accuracy/precision/recall exclude unresolved predictions as in the existing evaluator; all-input correct fraction and coverage retain them explicitly. No REVIEW/ERROR remapping."
+  }
+}

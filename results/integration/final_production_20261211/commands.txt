@@ -1,0 +1,5 @@
+python predict.py --input_dir datasets/mechanical_components_v2/stage3_final/images --model MODEL --output_dir NEW_OUTPUT --counts_file datasets/mechanical_components_v2/stage3_final/expected_counts.json --record-timing
+MODEL: baseline3, final; each executed once on all 38.
+python scripts/verify_final_production.py
+set P07_REAL_FINAL=1
+python -m unittest discover -s tests -p test_final_adapter.py
