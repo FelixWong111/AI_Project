@@ -23,7 +23,7 @@ def compare(a, b, path=''):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output',type=Path,default=ROOT/'outputs/final_production_integration_20261211')
+    parser.add_argument('--output',type=Path,default=ROOT/'results/integration/final_production_20261211')
     args=parser.parse_args()
     original={r['image_id']:r for r in map(json.loads,(ROOT/'results/stage3/stage3_final/20261210-seed42/inference_trace.jsonl').read_text().splitlines())}
     truth={r['image_id']:r for r in csv.DictReader((ROOT/'datasets/mechanical_components_v2/stage3_final/ground_truth_images.csv').open())}

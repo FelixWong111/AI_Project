@@ -1,0 +1,49 @@
+{
+  "seed": 1205,
+  "independent_test": "NOT_AVAILABLE",
+  "near_phash_edges": [
+    [
+      "D_2026_11_25_21_48_IMG_3464.png",
+      "G10.jpg",
+      8
+    ],
+    [
+      "D_2026_11_25_21_49_IMG_3474.png",
+      "D_2026_11_25_21_55_IMG_3515.png",
+      6
+    ]
+  ],
+  "partitions": {
+    "val": {
+      "instances": 9,
+      "images": 4,
+      "groups": 4,
+      "scenes": 4,
+      "known_specimens": [],
+      "unknown_specimen_instances": 9,
+      "families": {
+        "id0_washer": 3,
+        "legal_thick_screw": 2,
+        "legal_washer": 3,
+        "legal_thin_screw": 1
+      }
+    },
+    "train": {
+      "instances": 48,
+      "images": 35,
+      "groups": 11,
+      "scenes": 35,
+      "known_specimens": [
+        "DIM-SPECIMEN-05",
+        "DIM-SPECIMEN-07"
+      ],
+      "unknown_specimen_instances": 24,
+      "families": {
+        "id0_washer": 14,
+        "legal_washer": 24,
+        "legal_thick_screw": 5,
+        "legal_thin_screw": 5
+      }
+    }
+  }
+}

@@ -37,9 +37,17 @@ def implementation():
 class FinalBackend:
     is_mock = False
 
-    def __init__(self):
+    def __init__(self, config=None):
         self.core = implementation()
-        self.study, _ = self.core.hardware()  # one real detector and U-Net per backend
+        # Preserve the frozen hardware settings, using the canonical release weight.
+        import cv2, torch
+        from src.p07_bridge import load_backend
+        from src.improvements.unet_system_ablation import SystemAblation
+        cv2.setNumThreads(2);torch.set_num_threads(4)
+        settings=self.core.load(self.core.SETTINGS)
+        settings['checkpoint']=(config or {}).get('unet_checkpoint','models/release/final/best.pt')
+        native=load_backend('real','baseline3',self.core.load(ROOT/'config/p07.json')).native
+        self.study=SystemAblation(native,ROOT/settings['checkpoint'],settings)
         self.native = self.study.native
         self.cfg, self.h3 = self.core.load(self.core.QC), self.core.load(self.core.H3)
         self.files = list(self.native.files)
@@ -101,4 +109,4 @@ class FinalBackend:
 def create_backend(*, model_id, config):
     if model_id != 'final':
         raise ValueError('H3+P1 backend requires model_id=final')
-    return FinalBackend()
+    return FinalBackend(config)

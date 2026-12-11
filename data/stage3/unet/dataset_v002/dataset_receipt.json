@@ -1,0 +1,77 @@
+{
+  "candidates": 148,
+  "accepted": 147,
+  "quarantined": [
+    "H100.jpg#1"
+  ],
+  "instance_counts": {
+    "legal_long_screw": 28,
+    "legal_washer": 27,
+    "legal_thick_screw": 28,
+    "legal_thin_screw": 30,
+    "id0_screw": 16,
+    "id0_washer": 18
+  },
+  "scene_groups": 59,
+  "dependency_groups": 31,
+  "known_objects": [
+    "DIM-SPECIMEN-01",
+    "DIM-SPECIMEN-02",
+    "DIM-SPECIMEN-03",
+    "DIM-SPECIMEN-05",
+    "DIM-SPECIMEN-06",
+    "DIM-SPECIMEN-07"
+  ],
+  "unknown_object_instances": 115,
+  "split_plan": "PRESERVE_PRIOR_SCENES",
+  "partitions": {
+    "train": {
+      "instances": 127,
+      "images": 55,
+      "groups": 27,
+      "scenes": 55,
+      "known_specimens": [
+        "DIM-SPECIMEN-01",
+        "DIM-SPECIMEN-02",
+        "DIM-SPECIMEN-03",
+        "DIM-SPECIMEN-05",
+        "DIM-SPECIMEN-06",
+        "DIM-SPECIMEN-07"
+      ],
+      "unknown_specimen_instances": 95,
+      "families": {
+        "legal_long_screw": 25,
+        "legal_washer": 24,
+        "legal_thick_screw": 24,
+        "legal_thin_screw": 26,
+        "id0_screw": 13,
+        "id0_washer": 15
+      }
+    },
+    "val": {
+      "instances": 20,
+      "images": 4,
+      "groups": 4,
+      "scenes": 4,
+      "known_specimens": [],
+      "unknown_specimen_instances": 20,
+      "families": {
+        "id0_screw": 3,
+        "id0_washer": 3,
+        "legal_thin_screw": 4,
+        "legal_thick_screw": 4,
+        "legal_long_screw": 3,
+        "legal_washer": 3
+      }
+    }
+  },
+  "independent_test": "NOT_AVAILABLE",
+  "reserved90": "NOT_ACCESSED",
+  "baseline_and_pilot_frozen_sha_verified": true,
+  "original_and_return_sources_sha256_verified": 262,
+  "stage2_and_specialty_regression_excluded": true,
+  "training": "NOT_RUN",
+  "roi_masks_nonempty_and_nested_verified": 147,
+  "historical_non_target_polygons_preserved": true,
+  "active_split": "split_v002"
+}

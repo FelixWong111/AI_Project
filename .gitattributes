@@ -21,3 +21,11 @@
 /outputs/stage3/unet/runs/v002_resnet18_pretrained/seed_123/best.pt -text
 /data/stage3/unet/dataset_v002/accepted/instances.json -text
 /data/stage3/unet/dataset_v002/splits/split_v002/* -text
+
+# Formal dataset images are downloadable LFS assets.
+/datasets/mechanical_components_v2/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+/datasets/mechanical_components_v2/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+/datasets/mechanical_components_v2/**/*.png filter=lfs diff=lfs merge=lfs -text
+/datasets/mechanical_components_v2/**/*.JPG filter=lfs diff=lfs merge=lfs -text
+/datasets/mechanical_components_v2/**/*.PNG filter=lfs diff=lfs merge=lfs -text
+/data/stage3/unet/archive/*.zip filter=lfs diff=lfs merge=lfs -text

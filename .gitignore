@@ -48,3 +48,25 @@ P05_handoff*/
 /venv/
 /.cache/
 /archive/experiments/baseline3_training_checkpoints/
+
+# Formal delivery: canonical images use LFS, metadata stays ordinary Git.
+!/datasets/mechanical_components_v2/stage3_final/images/
+!/datasets/mechanical_components_v2/**/*.jpg
+!/datasets/mechanical_components_v2/**/*.jpeg
+!/datasets/mechanical_components_v2/**/*.png
+!/datasets/mechanical_components_v2/**/*.JPG
+!/datasets/mechanical_components_v2/**/*.PNG
+# Explicit U-Net data versions; do not expose unrelated local /data contents.
+!/data/
+/data/*
+!/data/stage3/
+/data/stage3/*
+!/data/stage3/unet/
+/data/stage3/unet/*
+!/data/stage3/unet/dataset_v001/
+!/data/stage3/unet/dataset_v001/**
+!/data/stage3/unet/dataset_v002/
+!/data/stage3/unet/dataset_v002/**
+.vscode/
+.idea/
+*.tmp

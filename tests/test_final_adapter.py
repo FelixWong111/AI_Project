@@ -68,7 +68,7 @@ class FinalRealRuntimeTests(unittest.TestCase):
         import json
         from pathlib import Path
         from src.p07_bridge import load_backend
-        cls.output=Path('outputs/final_production_integration_20261211')
+        cls.output=Path('results/integration/final_production_20261211')
         cfg=json.loads(Path('config/p07.json').read_text())
         cls.backends={m:load_backend('real',m,cfg) for m in ('baseline1','baseline2','baseline3','final')}
 
