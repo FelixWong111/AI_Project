@@ -12,7 +12,7 @@ size_special/regression_used/        66
 calibration/ruler_images/             10
 ```
 
-Git tracks annotations, ground truth, manifests, class mappings, SHA256 records and configurations. Images are shared separately through cloud storage. Restore them under these paths without renaming or resizing. Baseline3 requires the G01 background in the Train image folder.
+Git tracks annotations, ground truth, manifests, class mappings, SHA256 records and configurations. Formal images are published through this GitHub repository using Git LFS. Run git lfs pull; keep these paths without renaming or resizing. Baseline3 requires the G01 background in the Train image folder.
 
 Each public partition contains ground truth and annotation references. Fixed-order inputs are in `configs/expected_counts_{train,validation,stage2_test}.json`. Final38 uses `stage3_final/expected_counts.json`. Inference reads images and work orders. Evaluation reads the separate ground truth.
 
